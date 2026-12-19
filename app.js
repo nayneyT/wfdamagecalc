@@ -78,6 +78,19 @@
     puncture: 'marrow',
     slash: 'rend',
   };
+  const ROLE_DOT_TYPES = new Set(['slash', 'heat', 'toxin', 'electricity', 'gas', 'blast']);
+  const ROLE_UTILITY_TYPES = new Set([
+    'viral',
+    'corrosive',
+    'magnetic',
+    'radiation',
+    'cold',
+    'tau',
+    'void',
+    'bind',
+    'marrow',
+    'rend',
+  ]);
   const ELEMENT_RECIPES = {
     blast: ['cold', 'heat'],
     radiation: ['electricity', 'heat'],
@@ -7712,6 +7725,7 @@ return module.exports;})();
     rivenQualityFromDisplayed,
     rivenQualityClass,
     weaponBaseAnalysis,
+    analyzeWeaponAttack,
     rivenWeaponForDraft,
     rivenTraitGrade,
     compatibleSplices,
@@ -10244,6 +10258,145 @@ return module.exports;})();
         ? 'Alt-fire mode'
         : 'Base mode';
   }
+  function analyzeWeaponAttack(w, attackId = '') {
+    if (!w || !arr(w.attacks).length) return null;
+    const direct = arr(w.attacks).filter((a) => !a.componentOf),
+      attack =
+        (attackId && w.attacks.find((a) => a.id === attackId)) ||
+        direct.find((a) => !/incarnon/i.test(a.name || '')) ||
+        direct[0] ||
+        w.attacks[0];
+    if (!attack) return null;
+    const parts = [attack, ...w.attacks.filter((p) => p.componentOf === attack.id)],
+      critChance = Math.max(0, Number(attack.critChance) || 0),
+      critMultiplier = Math.max(1, Number(attack.critMultiplier) || 1),
+      critScore = critChance * (critMultiplier - 1),
+      statusChance = Math.max(...parts.map((p) => Math.max(0, Number(p.statusChance) || 0))),
+      multishot = Math.max(1, Number(attack.multishot) || 1),
+      fireRate =
+        attack.fireRate > 0 ? attack.fireRate : attack.chargeTime > 0 ? 1 / attack.chargeTime : 1,
+      procsPerShot = parts.reduce(
+        (n, p) =>
+          n +
+          Math.max(0, Number(p.statusChance) || 0) * Math.max(1, Number(p.multishot) || 1) +
+          arr(p.forcedProcs).length,
+        0,
+      ),
+      procsPerSecond = procsPerShot * fireRate,
+      damage = parts.reduce((acc, p) => {
+        for (const [t, v] of Object.entries(p.damage || {})) acc[t] = (acc[t] || 0) + v;
+        return acc;
+      }, {}),
+      baseTotal = sum(damage),
+      dotDamage = Object.entries(damage).reduce(
+        (n, [t, v]) => n + (ROLE_DOT_TYPES.has(t) ? v : 0),
+        0,
+      ),
+      utilityDamage = Object.entries(damage).reduce(
+        (n, [t, v]) => n + (ROLE_UTILITY_TYPES.has(t) ? v : 0),
+        0,
+      ),
+      dotShare = baseTotal > 0 ? dotDamage / baseTotal : 0,
+      utilityShare = baseTotal > 0 ? utilityDamage / baseTotal : 0,
+      hasAoE = parts.some((p) => p.shotType === 'AoE'),
+      forcedUtility = parts.some((p) =>
+        arr(p.forcedProcs).some((f) => ROLE_UTILITY_TYPES.has(PROCS[f] || f)),
+      ),
+      isBeamOrMulti = attack.trigger === 'Held' || multishot >= 3;
+
+    const statusBase =
+      statusChance < 0.12 && procsPerShot < 0.35 && !forcedUtility
+        ? statusChance * 0.5
+        : statusChance + Math.min(0.35, procsPerSecond * 0.03);
+    const critRoleScore = critScore + (critChance >= 0.22 && critMultiplier >= 2.0 ? 0.12 : 0);
+    const dotFactor =
+      0.45 +
+      0.55 * dotShare +
+      (critChance >= 0.14 && critMultiplier >= 2.0 ? 0.22 : 0) -
+      (critChance < 0.1 ? 0.28 : 0) -
+      (utilityShare >= 0.5 ? 0.25 : 0) -
+      (hasAoE && critChance < 0.1 ? 0.2 : 0);
+    const statusDamageScore = statusBase * Math.max(0.15, dotFactor);
+    const primerFactor =
+      0.42 +
+      (utilityShare >= 0.5 ? 0.45 : utilityShare * 0.5) +
+      (hasAoE ? 0.28 : 0) +
+      (forcedUtility ? 0.28 : 0) +
+      (isBeamOrMulti ? 0.12 : 0) +
+      (critChance < 0.12 ? 0.25 : 0) -
+      (dotShare >= 0.65 && critChance >= 0.14 ? 0.35 : 0);
+    const statusPrimerScore = statusBase * Math.max(0.15, primerFactor);
+
+    const ranked = [
+      { key: 'crit', label: 'Crit Weapon', score: critRoleScore },
+      { key: 'status-damage', label: 'Status Damage Weapon', score: statusDamageScore },
+      { key: 'status-primer', label: 'Status Primer', score: statusPrimerScore },
+    ].sort((a, b) => b.score - a.score);
+    const top = ranked[0],
+      runnerUp = ranked[1],
+      secondaryRole =
+        top.score > 0 && (top.score - runnerUp.score) / top.score <= 0.15 ? runnerUp.label : '';
+
+    const drivers = [];
+    if (top.key === 'crit') {
+      drivers.push(
+        pct(critChance) +
+          ' base crit × ' +
+          fmt(critMultiplier, 2) +
+          '× crit damage outscales status (' +
+          pct(statusChance) +
+          ' SC).',
+      );
+    } else if (top.key === 'status-damage') {
+      const dotNames = Object.keys(damage)
+        .filter((t) => ROLE_DOT_TYPES.has(t))
+        .map((t) => t[0].toUpperCase() + t.slice(1));
+      drivers.push(
+        pct(statusChance) +
+          ' status (' +
+          fmt(procsPerSecond, 1) +
+          ' procs/s)' +
+          (dotNames.length ? ' with innate ' + dotNames.join('/') + ' DoT weighting' : '') +
+          ' favors damaging status procs.',
+      );
+    } else {
+      const utilNames = Object.keys(damage)
+        .filter((t) => ROLE_UTILITY_TYPES.has(t))
+        .map((t) => t[0].toUpperCase() + t.slice(1));
+      const traits = [
+        pct(statusChance) + ' status (' + fmt(procsPerSecond, 1) + ' procs/s)',
+        utilNames.length ? 'innate ' + utilNames.join('/') : '',
+        hasAoE ? 'AoE splash' : '',
+        forcedUtility ? 'forced utility procs' : '',
+        critChance < 0.12 ? 'low base crit (' + pct(critChance) + ')' : '',
+      ].filter(Boolean);
+      drivers.push(traits.join(', ') + ' makes it ideal for stacking debuffs.');
+    }
+
+    return {
+      attack,
+      role: top.label,
+      roleKey: top.key,
+      secondaryRole,
+      roleReason: drivers.join(' '),
+      scores: {
+        crit: critRoleScore,
+        statusDamage: statusDamageScore,
+        statusPrimer: statusPrimerScore,
+      },
+      metrics: {
+        critChance,
+        critMultiplier,
+        critScore,
+        statusChance,
+        procsPerShot,
+        procsPerSecond,
+        dotShare,
+        utilityShare,
+        hasAoE,
+      },
+    };
+  }
   function weaponBaseAnalysis(w) {
     const direct = arr(w?.attacks).filter((a) => !a.componentOf && a.shotType !== 'AoE'),
       normal = direct.find((a) => !/incarnon/i.test(a.name || '')) || direct[0],
@@ -10307,8 +10460,56 @@ return module.exports;})();
       base = classify(baseProfiles, 'Base'),
       incarnonMode = classify(incarnonProfiles, 'Incarnon'),
       overall = classify(profiles, 'Overall'),
-      fallback = overall || base || incarnonMode;
-    return { ...fallback, base, incarnon: incarnonMode, profiles };
+      fallback = overall || base || incarnonMode,
+      roleAnalysis = analyzeWeaponAttack(w);
+    return {
+      ...fallback,
+      role: roleAnalysis?.role || '',
+      roleKey: roleAnalysis?.roleKey || '',
+      secondaryRole: roleAnalysis?.secondaryRole || '',
+      roleReason: roleAnalysis?.roleReason || '',
+      roleMetrics: roleAnalysis?.metrics || null,
+      base,
+      incarnon: incarnonMode,
+      profiles,
+    };
+  }
+  function renderWeaponSuggestedUse(w) {
+    const host = $('weapon-suggested-use');
+    if (!host) return;
+    const roleInfo = analyzeWeaponAttack(w, state.attackId);
+    if (!roleInfo) {
+      host.innerHTML = '<strong>Suggested Role:</strong> unavailable';
+      return;
+    }
+    const m = roleInfo.metrics;
+    host.innerHTML =
+      '<div class="suggested-role-head"><strong>Suggested Role:</strong> ' +
+      '<span class="suggested-role suggested-' +
+      escape(roleInfo.roleKey) +
+      '">' +
+      escape(roleInfo.role) +
+      '</span>' +
+      (roleInfo.secondaryRole
+        ? '<span class="suggested-secondary">· Also viable as ' +
+          escape(roleInfo.secondaryRole) +
+          '</span>'
+        : '') +
+      '</div>' +
+      '<div class="suggested-reason">' +
+      escape(roleInfo.roleReason) +
+      '</div>' +
+      '<small>' +
+      escape(roleInfo.attack.name) +
+      ': ' +
+      pct(m.critChance) +
+      ' crit · ' +
+      fmt(m.critMultiplier, 2) +
+      '× crit damage · ' +
+      pct(m.statusChance) +
+      ' status · ' +
+      fmt(m.procsPerSecond, 1) +
+      ' procs/s</small>';
   }
   function shouldShowIncarnonEvolutions(w, incarnonEnabled) {
     return !!incarnonEnabled && hasIncarnonProfile(w);
@@ -10354,28 +10555,7 @@ return module.exports;})();
     ]
       .map((t) => '<span class="badge">' + escape(t) + '</span>')
       .join('');
-    const analysis = weaponBaseAnalysis(w);
-    $('weapon-suggested-use').innerHTML = analysis
-      ? '<strong>Suggested Use:</strong> <span class="suggested-' +
-        (analysis.dual ? 'both' : analysis.use.toLowerCase()) +
-        '">' +
-        analysis.use +
-        '</span> <small>' +
-        analysis.profiles
-          .map(
-            (p) =>
-              escape(p.attack.name) +
-              ': ' +
-              pct(p.critChance) +
-              ' crit · ' +
-              fmt(p.critMultiplier, 2) +
-              '× crit damage · ' +
-              pct(p.statusChance) +
-              ' status',
-          )
-          .join(' | ') +
-        '</small>'
-      : '<strong>Suggested Use:</strong> unavailable';
+    renderWeaponSuggestedUse(w);
     $('weapon-source').innerHTML =
       '<a href="' +
       escape(safeURL(w.wiki)) +
@@ -18171,7 +18351,9 @@ return module.exports;})();
     bindArsenal();
     $('attack-select').onchange = () => {
       state.attackId = $('attack-select').value;
+      renderWeaponSuggestedUse(chosenWeapon());
       renderEvolutionControls();
+      renderMods();
       schedule();
     };
     $('mod-picker-search').oninput = renderModPicker;
