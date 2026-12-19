@@ -1558,6 +1558,43 @@
     );
   }
 
+  function ipsWarningsForMod(m, slot, w, baseDamage) {
+    if (!m || !w) return [];
+    const warnings = [],
+      isProgenitorWeapon = /^(Kuva|Tenet|Coda|Dual Coda) /.test(w.name),
+      modEffects = m.riven
+        ? arr(m.effects)
+        : m.rankEffects?.[slot.rank] ||
+          arr(m.effects).map((e) => ({
+            ...e,
+            value: (e.value * (slot.rank + 1)) / (m.maxRank + 1),
+          }));
+    for (const phys of PHYSICAL) {
+      const hasPos = modEffects.some((e) => e.stat === 'element:' + phys && e.value > 0);
+      if (!hasPos || (baseDamage?.[phys] || 0) > 0) continue;
+      const label = phys[0].toUpperCase() + phys.slice(1);
+      if (phys === 'impact' && isProgenitorWeapon) {
+        warnings.push(
+          m.name +
+            ': ' +
+            w.name +
+            ' has no innate Impact damage, so this +Impact mod will not take effect. Because this is a progenitor weapon, you can add Impact damage/status by changing its progenitor element to Impact on a max-rank weapon with an Elemental Vice applied.',
+        );
+      } else {
+        warnings.push(
+          m.name +
+            ': ' +
+            w.name +
+            ' has no base ' +
+            label +
+            ' damage, so this +' +
+            label +
+            ' mod will not take effect.',
+        );
+      }
+    }
+    return warnings;
+  }
   function calculateWeapon(db, state) {
     const { w, notes, evolutionEffects, evolutionDisplay, unmodded, unmoddedComponents } =
         configureWeapon(db, state),
@@ -1770,6 +1807,13 @@
     const relevantLimits = w.limitations.filter(
       (n) => !n.startsWith('Incarnon charging') || /Incarnon/.test(a.name),
     );
+    const ipsWarnings = [];
+    for (const slot of [...state.slots, ...(hasExilus(w) ? [state.exilus] : [])]) {
+      if (!slot.id) continue;
+      const m = slotMod(db, slot, w);
+      if (!m) continue;
+      ipsWarnings.push(...ipsWarningsForMod(m, slot, w, base));
+    }
     const allNotes = [...notes, ...effects.notes, ...relevantLimits, ...arr(a.limitations)];
     for (const trait of [
       'ammoEfficiency',
@@ -1887,6 +1931,7 @@
       ordinary,
       multiplier,
       forced,
+      ipsWarnings: [...new Set(ipsWarnings)],
       notes: [...new Set(allNotes)],
       burstDps: expected * rate,
       sustainedDps: sustain == null ? null : expected * sustain,
@@ -10562,13 +10607,18 @@ return module.exports;})();
       };
   }
 
+  const TAU_SEARCH_RECIPES = {
+    bind: ['impact', 'tau'],
+    marrow: ['puncture', 'tau'],
+    rend: ['slash', 'tau'],
+  };
   function modMatchesSearch(m, query) {
     const search = String(query || '')
       .trim()
       .toLowerCase();
     if (!search) return true;
     if ((m.name + ' ' + (m.description || '')).toLowerCase().includes(search)) return true;
-    const ingredients = ELEMENT_RECIPES[search];
+    const ingredients = ELEMENT_RECIPES[search] || TAU_SEARCH_RECIPES[search];
     return (
       !!ingredients &&
       arr(m.effects).some(
@@ -11075,9 +11125,27 @@ return module.exports;})();
         escape(m.riven ? 'Riven Mods' : m.wiki ? 'View ' + m.name + ' on Wiki' : 'Mod list') +
         ' ↗</a>'
       : '';
+    const slotAttack = !aura && w ? w.attacks.find((atk) => atk.id === state.attackId) || w.attacks[0] : null,
+      slotBaseDamage = slotAttack
+        ? [slotAttack, ...w.attacks.filter((part) => part.componentOf === slotAttack.id)].reduce(
+            (acc, part) => {
+              for (const [type, val] of Object.entries(part.damage || {}))
+                acc[type] = (acc[type] || 0) + val;
+              return acc;
+            },
+            {},
+          )
+        : null,
+      slotIpsWarnings = !aura && m && slotBaseDamage ? ipsWarningsForMod(m, s, w, slotBaseDamage) : [],
+      ipsWarningHTML = slotIpsWarnings.length
+        ? '<div class="mod-slot-warning" role="alert">' +
+          slotIpsWarnings.map((msg) => '⚠ ' + escape(msg)).join('<br>') +
+          '</div>'
+        : '';
     return (
       '<div class="modslot' +
       (m ? ' equipped' : '') +
+      (slotIpsWarnings.length ? ' has-warning' : '') +
       '" data-slot-index="' +
       i +
       '"' +
@@ -11090,6 +11158,7 @@ return module.exports;})();
       '</span></div>' +
       polarityControl +
       card +
+      ipsWarningHTML +
       rankControls +
       '<div class="mod-slot-cost">' +
       (m
@@ -12508,15 +12577,20 @@ return module.exports;})();
         '</span><span class="badge">Base capacity ' +
         required.baseCapacity +
         '</span>';
-      $('build-errors').innerHTML = w.build.errors.length
-        ? '<div class="error">' + w.build.errors.map(escape).join('<br>') + '</div>'
-        : '';
+      $('build-errors').innerHTML =
+        (w.build.errors.length
+          ? '<div class="error">' + w.build.errors.map(escape).join('<br>') + '</div>'
+          : '') +
+        (arr(w.ipsWarnings).length
+          ? '<div class="warning">' + w.ipsWarnings.map(escape).join('<br>') + '</div>'
+          : '');
       $('metrics').innerHTML =
         metric('Base shot damage', w.baseShot, 'Unmodded attack component') +
         metric('Modded expected hit', w.expected, 'Crits + multishot · before defenses', true) +
         metric('Burst DPS', w.burstDps, 'Before defenses · continuous fire') +
         metric('Sustained DPS', w.sustainedDps, 'Before defenses · reloads included');
       const notice = [];
+      if (arr(w.ipsWarnings).length) notice.push(...w.ipsWarnings);
       if (w.notes.length)
         notice.push(
           'Incomplete mechanics: figures include modeled effects only. Combined enemy totals are withheld where relevant rules are unverified.',
@@ -18178,6 +18252,7 @@ return module.exports;})();
       };
     $('progenitor-element').onchange = (e) => {
       state.progenitor = e.target.value;
+      renderMods();
       schedule();
     };
     $('faction-filter').onchange = schedule;

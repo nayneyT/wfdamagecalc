@@ -4339,3 +4339,17 @@ details.faction-database-panel > summary.faction-database-toggle .badge {
 .warframe-augment-status.locked {
   color: var(--muted);
 }
+
+.mod-slot-warning {
+  margin-top: 6px;
+  padding: 6px 8px;
+  border-left: 3px solid var(--gold, #e6b85c);
+  border-radius: 4px;
+  background: rgba(230, 184, 92, 0.14);
+  color: #f3dfb0;
+  font-size: 11px;
+  line-height: 1.45;
+}
+.modslot.has-warning .mod-card {
+  box-shadow: 0 0 0 1.5px var(--gold, #e6b85c);
+}
