@@ -106,7 +106,7 @@
       "id": "accelerated-blast",
       "name": "Accelerated Blast",
       "type": "Shotgun",
-      "description": "+60% Fire Rate\r\n+60% Puncture",
+      "description": "+90% Puncture\n+60% Fire Rate",
       "maxRank": 3,
       "baseDrain": 6,
       "polarity": "madurai",
@@ -119,52 +119,52 @@
       "maxStacks": 1,
       "effects": [
         {
-          "stat": "fireRate",
-          "value": 0.6
+          "stat": "element:puncture",
+          "value": 0.9
         },
         {
-          "stat": "element:puncture",
+          "stat": "fireRate",
           "value": 0.6
         }
       ],
       "rankEffects": [
         [
           {
-            "stat": "fireRate",
-            "value": 0.15
+            "stat": "element:puncture",
+            "value": 0.225
           },
           {
-            "stat": "element:puncture",
+            "stat": "fireRate",
             "value": 0.15
           }
         ],
         [
+          {
+            "stat": "element:puncture",
+            "value": 0.45
+          },
           {
             "stat": "fireRate",
             "value": 0.3
-          },
-          {
-            "stat": "element:puncture",
-            "value": 0.3
           }
         ],
         [
           {
-            "stat": "fireRate",
-            "value": 0.44999999999999996
+            "stat": "element:puncture",
+            "value": 0.675
           },
           {
-            "stat": "element:puncture",
+            "stat": "fireRate",
             "value": 0.44999999999999996
           }
         ],
         [
           {
-            "stat": "fireRate",
-            "value": 0.6
+            "stat": "element:puncture",
+            "value": 0.9
           },
           {
-            "stat": "element:puncture",
+            "stat": "fireRate",
             "value": 0.6
           }
         ]
@@ -179,10 +179,10 @@
       "image": "images/mods/mod-AcceleratedBlastMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:AcceleratedBlastMod.png",
       "rankDescriptions": [
-        "+15% Fire Rate\n+15% Puncture",
-        "+30% Fire Rate\n+30% Puncture",
-        "+45% Fire Rate\n+45% Puncture",
-        "+60% Fire Rate\n+60% Puncture"
+        "+22.5% Puncture\n+15% Fire Rate",
+        "+45% Puncture\n+30% Fire Rate",
+        "+67.5% Puncture\n+45% Fire Rate",
+        "+90% Puncture\n+60% Fire Rate"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/AcceleratedBlast.png",
@@ -1547,7 +1547,7 @@
       "id": "amar-s-contempt",
       "name": "Amar's Contempt",
       "type": "Dual Daggers",
-      "description": "+90% Melee Damage\r\n+30% Slash",
+      "description": "+90% Melee Damage\n+60% Slash",
       "maxRank": 5,
       "baseDrain": 4,
       "polarity": "madurai",
@@ -1569,7 +1569,7 @@
         },
         {
           "stat": "element:slash",
-          "value": 0.3
+          "value": 0.6
         }
       ],
       "rankEffects": [
@@ -1580,33 +1580,13 @@
           },
           {
             "stat": "element:slash",
-            "value": 0.049999999999999996
-          }
-        ],
-        [
-          {
-            "stat": "damage",
-            "value": 0.3
-          },
-          {
-            "stat": "element:slash",
             "value": 0.09999999999999999
           }
         ],
         [
           {
             "stat": "damage",
-            "value": 0.45
-          },
-          {
-            "stat": "element:slash",
-            "value": 0.15
-          }
-        ],
-        [
-          {
-            "stat": "damage",
-            "value": 0.6
+            "value": 0.3
           },
           {
             "stat": "element:slash",
@@ -1616,11 +1596,31 @@
         [
           {
             "stat": "damage",
+            "value": 0.45
+          },
+          {
+            "stat": "element:slash",
+            "value": 0.3
+          }
+        ],
+        [
+          {
+            "stat": "damage",
+            "value": 0.6
+          },
+          {
+            "stat": "element:slash",
+            "value": 0.39999999999999997
+          }
+        ],
+        [
+          {
+            "stat": "damage",
             "value": 0.75
           },
           {
             "stat": "element:slash",
-            "value": 0.25
+            "value": 0.5
           }
         ],
         [
@@ -1630,7 +1630,7 @@
           },
           {
             "stat": "element:slash",
-            "value": 0.3
+            "value": 0.6
           }
         ]
       ],
@@ -1644,12 +1644,12 @@
       "image": "images/mods/mod-Amar-sContemptMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:Amar'sContemptMod.png",
       "rankDescriptions": [
-        "+15% Melee Damage\n+5% Slash",
-        "+30% Melee Damage\n+10% Slash",
-        "+45% Melee Damage\n+15% Slash",
-        "+60% Melee Damage\n+20% Slash",
-        "+75% Melee Damage\n+25% Slash",
-        "+90% Melee Damage\n+30% Slash"
+        "+15% Damage\n+10% Slash",
+        "+30% Damage\n+20% Slash",
+        "+45% Damage\n+30% Slash",
+        "+60% Damage\n+40% Slash",
+        "+75% Damage\n+50% Slash",
+        "+90% Melee Damage\n+60% Slash"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/Amar_sContempt.png",
@@ -5174,7 +5174,7 @@
       "id": "astral-slash",
       "name": "Astral Slash",
       "type": "Archmelee",
-      "description": "+90% Slash",
+      "description": "+150% Slash",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -5188,32 +5188,20 @@
       "effects": [
         {
           "stat": "element:slash",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:slash",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:slash",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:slash",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:slash",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -5225,7 +5213,19 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.5
           }
         ]
       ],
@@ -5239,12 +5239,12 @@
       "image": "images/mods/mod-AstralSlashMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:AstralSlashMod.png",
       "rankDescriptions": [
-        "+15% Slash",
-        "+30% Slash",
-        "+45% Slash",
-        "+60% Slash",
+        "+25% Slash",
+        "+50% Slash",
         "+75% Slash",
-        "+90% Slash"
+        "+100% Slash",
+        "+125% Slash",
+        "+150% Slash"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/AstralSlash.png",
@@ -5432,7 +5432,7 @@
       "id": "auger-strike",
       "name": "Auger Strike",
       "type": "Melee",
-      "description": "+120% Puncture",
+      "description": "+180% Puncture\n+1 Max Puncture Status Stacks",
       "maxRank": 5,
       "baseDrain": 6,
       "polarity": "naramon",
@@ -5446,20 +5446,14 @@
       "effects": [
         {
           "stat": "element:puncture",
-          "value": 1.2
+          "value": 1.8
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:puncture",
-            "value": 0.19999999999999998
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.39999999999999997
+            "value": 0.3
           }
         ],
         [
@@ -5471,13 +5465,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.7999999999999999
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 1
+            "value": 0.9
           }
         ],
         [
@@ -5485,9 +5473,23 @@
             "stat": "element:puncture",
             "value": 1.2
           }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.5
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.8
+          }
         ]
       ],
-      "limitations": [],
+      "limitations": [
+        "+1 Max Puncture Status stack bonus is not modeled."
+      ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Mods/data",
         "snapshot": "2026-12-19",
@@ -5497,12 +5499,12 @@
       "image": "images/mods/mod-AugerStrikeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:AugerStrikeMod.png",
       "rankDescriptions": [
-        "+20% Puncture",
-        "+40% Puncture",
+        "+30% Puncture",
         "+60% Puncture",
-        "+80% Puncture",
-        "+100% Puncture",
-        "+120% Puncture"
+        "+90% Puncture",
+        "+120% Puncture",
+        "+150% Puncture",
+        "+180% Puncture\n+1 Max Puncture Status Stacks"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/AugerStrike.png",
@@ -9127,7 +9129,7 @@
       "id": "bore",
       "name": "Bore",
       "type": "Pistol",
-      "description": "+120% Puncture",
+      "description": "+180% Puncture\n+1 Max Puncture Status Stacks",
       "maxRank": 5,
       "baseDrain": 6,
       "polarity": "naramon",
@@ -9141,20 +9143,14 @@
       "effects": [
         {
           "stat": "element:puncture",
-          "value": 1.2
+          "value": 1.8
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:puncture",
-            "value": 0.19999999999999998
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.39999999999999997
+            "value": 0.3
           }
         ],
         [
@@ -9166,13 +9162,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.7999999999999999
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 1
+            "value": 0.9
           }
         ],
         [
@@ -9180,9 +9170,23 @@
             "stat": "element:puncture",
             "value": 1.2
           }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.5
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.8
+          }
         ]
       ],
-      "limitations": [],
+      "limitations": [
+        "+1 Max Puncture Status stack bonus is not modeled."
+      ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Mods/data",
         "snapshot": "2026-12-19",
@@ -9192,12 +9196,12 @@
       "image": "images/mods/mod-BoreMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BoreMod.png",
       "rankDescriptions": [
-        "+20% Puncture",
-        "+40% Puncture",
+        "+30% Puncture",
         "+60% Puncture",
-        "+80% Puncture",
-        "+100% Puncture",
-        "+120% Puncture"
+        "+90% Puncture",
+        "+120% Puncture",
+        "+150% Puncture",
+        "+180% Puncture\n+1 Max Puncture Status Stacks"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/Bore.png",
@@ -9566,7 +9570,7 @@
       "id": "breach-loader",
       "name": "Breach Loader",
       "type": "Shotgun",
-      "description": "+120% Puncture",
+      "description": "+180% Puncture\n+1 Max Puncture Status Stacks",
       "maxRank": 5,
       "baseDrain": 6,
       "polarity": "naramon",
@@ -9580,20 +9584,14 @@
       "effects": [
         {
           "stat": "element:puncture",
-          "value": 1.2
+          "value": 1.8
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:puncture",
-            "value": 0.19999999999999998
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.39999999999999997
+            "value": 0.3
           }
         ],
         [
@@ -9605,13 +9603,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.7999999999999999
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 1
+            "value": 0.9
           }
         ],
         [
@@ -9619,9 +9611,23 @@
             "stat": "element:puncture",
             "value": 1.2
           }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.5
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.8
+          }
         ]
       ],
-      "limitations": [],
+      "limitations": [
+        "+1 Max Puncture Status stack bonus is not modeled."
+      ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Mods/data",
         "snapshot": "2026-12-19",
@@ -9631,12 +9637,12 @@
       "image": "images/mods/mod-BreachLoaderMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BreachLoaderMod.png",
       "rankDescriptions": [
-        "+20% Puncture",
-        "+40% Puncture",
+        "+30% Puncture",
         "+60% Puncture",
-        "+80% Puncture",
-        "+100% Puncture",
-        "+120% Puncture"
+        "+90% Puncture",
+        "+120% Puncture",
+        "+150% Puncture",
+        "+180% Puncture\n+1 Max Puncture Status Stacks"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/BreachLoader.png",
@@ -10616,7 +10622,7 @@
       "id": "buzz-kill",
       "name": "Buzz Kill",
       "type": "Melee",
-      "description": "+120% Slash",
+      "description": "+180% Slash\n+45% Status Duration",
       "maxRank": 5,
       "baseDrain": 6,
       "polarity": "naramon",
@@ -10630,44 +10636,72 @@
       "effects": [
         {
           "stat": "element:slash",
-          "value": 1.2
+          "value": 1.8
+        },
+        {
+          "stat": "statusDuration",
+          "value": 0.45
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:slash",
-            "value": 0.19999999999999998
-          }
-        ],
-        [
+            "value": 0.3
+          },
           {
-            "stat": "element:slash",
-            "value": 0.39999999999999997
+            "stat": "statusDuration",
+            "value": 0.075
           }
         ],
         [
           {
             "stat": "element:slash",
             "value": 0.6
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.15
           }
         ],
         [
           {
             "stat": "element:slash",
-            "value": 0.7999999999999999
-          }
-        ],
-        [
+            "value": 0.9
+          },
           {
-            "stat": "element:slash",
-            "value": 1
+            "stat": "statusDuration",
+            "value": 0.225
           }
         ],
         [
           {
             "stat": "element:slash",
             "value": 1.2
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.3
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.5
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.375
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.8
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.45
           }
         ]
       ],
@@ -10681,12 +10715,12 @@
       "image": "images/mods/mod-BuzzKillMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BuzzKillMod.png",
       "rankDescriptions": [
-        "+20% Slash",
-        "+40% Slash",
-        "+60% Slash",
-        "+80% Slash",
-        "+100% Slash",
-        "+120% Slash"
+        "+30% Slash\n+7.5% Status Duration",
+        "+60% Slash\n+15% Status Duration",
+        "+90% Slash\n+22.5% Status Duration",
+        "+120% Slash\n+30% Status Duration",
+        "+150% Slash\n+37.5% Status Duration",
+        "+180% Slash\n+45% Status Duration"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/BuzzKill.png",
@@ -11080,7 +11114,7 @@
       "id": "carnis-mandible",
       "name": "Carnis Mandible",
       "type": "Melee",
-      "description": "+90% Slash\r\n+60% Status Chance",
+      "description": "+120% Slash\n+60% Status Chance",
       "maxRank": 5,
       "baseDrain": 4,
       "polarity": "naramon",
@@ -11097,7 +11131,7 @@
       "effects": [
         {
           "stat": "element:slash",
-          "value": 0.9
+          "value": 1.2
         },
         {
           "stat": "statusChance",
@@ -11108,7 +11142,7 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.15
+            "value": 0.19999999999999998
           },
           {
             "stat": "statusChance",
@@ -11118,7 +11152,7 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.3
+            "value": 0.39999999999999997
           },
           {
             "stat": "statusChance",
@@ -11128,7 +11162,7 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.45
+            "value": 0.6
           },
           {
             "stat": "statusChance",
@@ -11138,7 +11172,7 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.6
+            "value": 0.7999999999999999
           },
           {
             "stat": "statusChance",
@@ -11148,7 +11182,7 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.75
+            "value": 1
           },
           {
             "stat": "statusChance",
@@ -11158,7 +11192,7 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.9
+            "value": 1.2
           },
           {
             "stat": "statusChance",
@@ -11176,12 +11210,12 @@
       "image": "images/mods/mod-CarnisMandibleMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CarnisMandibleMod.png",
       "rankDescriptions": [
-        "+15% Slash\n+10% Status Chance",
-        "+30% Slash\n+20% Status Chance",
-        "+45% Slash\n+30% Status Chance",
-        "+60% Slash\n+40% Status Chance",
-        "+75% Slash\n+50% Status Chance",
-        "+90% Slash\n+60% Status Chance"
+        "+20% Slash\n+10% Status Chance",
+        "+40% Slash\n+20% Status Chance",
+        "+60% Slash\n+30% Status Chance",
+        "+80% Slash\n+40% Status Chance",
+        "+100% Slash\n+50% Status Chance",
+        "+120% Slash\n+60% Status Chance"
       ],
       "rarity": "Common",
       "icon": "images/mods/icons/wiki/CarnisMandible.png",
@@ -11192,7 +11226,7 @@
       "id": "carnis-stinger",
       "name": "Carnis Stinger",
       "type": "Pistol",
-      "description": "+90% Slash\r\n+60% Status Chance",
+      "description": "+120% Slash\n+60% Status Chance",
       "maxRank": 5,
       "baseDrain": 4,
       "polarity": "naramon",
@@ -11206,7 +11240,7 @@
       "effects": [
         {
           "stat": "element:slash",
-          "value": 0.9
+          "value": 1.2
         },
         {
           "stat": "statusChance",
@@ -11217,7 +11251,7 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.15
+            "value": 0.19999999999999998
           },
           {
             "stat": "statusChance",
@@ -11227,7 +11261,7 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.3
+            "value": 0.39999999999999997
           },
           {
             "stat": "statusChance",
@@ -11237,7 +11271,7 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.45
+            "value": 0.6
           },
           {
             "stat": "statusChance",
@@ -11247,7 +11281,7 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.6
+            "value": 0.7999999999999999
           },
           {
             "stat": "statusChance",
@@ -11257,7 +11291,7 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.75
+            "value": 1
           },
           {
             "stat": "statusChance",
@@ -11267,7 +11301,7 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.9
+            "value": 1.2
           },
           {
             "stat": "statusChance",
@@ -11285,12 +11319,12 @@
       "image": "images/mods/mod-CarnisStingerMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CarnisStingerMod.png",
       "rankDescriptions": [
-        "+15% Slash\n+10% Status Chance",
-        "+30% Slash\n+20% Status Chance",
-        "+45% Slash\n+30% Status Chance",
-        "+60% Slash\n+40% Status Chance",
-        "+75% Slash\n+50% Status Chance",
-        "+90% Slash\n+60% Status Chance"
+        "+20% Slash\n+10% Status Chance",
+        "+40% Slash\n+20% Status Chance",
+        "+60% Slash\n+30% Status Chance",
+        "+80% Slash\n+40% Status Chance",
+        "+100% Slash\n+50% Status Chance",
+        "+120% Slash\n+60% Status Chance"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/CarnisStinger.png",
@@ -13486,7 +13520,7 @@
       "id": "collision-force",
       "name": "Collision Force",
       "type": "Melee",
-      "description": "+120% Impact",
+      "description": "+180% Impact\n+60% Melee Damage",
       "maxRank": 5,
       "baseDrain": 6,
       "polarity": "naramon",
@@ -13500,44 +13534,72 @@
       "effects": [
         {
           "stat": "element:impact",
-          "value": 1.2
+          "value": 1.8
+        },
+        {
+          "stat": "damage",
+          "value": 0.6
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:impact",
-            "value": 0.19999999999999998
-          }
-        ],
-        [
+            "value": 0.3
+          },
           {
-            "stat": "element:impact",
-            "value": 0.39999999999999997
+            "stat": "damage",
+            "value": 0.09999999999999999
           }
         ],
         [
           {
             "stat": "element:impact",
             "value": 0.6
+          },
+          {
+            "stat": "damage",
+            "value": 0.19999999999999998
           }
         ],
         [
           {
             "stat": "element:impact",
-            "value": 0.7999999999999999
-          }
-        ],
-        [
+            "value": 0.9
+          },
           {
-            "stat": "element:impact",
-            "value": 1
+            "stat": "damage",
+            "value": 0.3
           }
         ],
         [
           {
             "stat": "element:impact",
             "value": 1.2
+          },
+          {
+            "stat": "damage",
+            "value": 0.39999999999999997
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.5
+          },
+          {
+            "stat": "damage",
+            "value": 0.5
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.8
+          },
+          {
+            "stat": "damage",
+            "value": 0.6
           }
         ]
       ],
@@ -13551,12 +13613,12 @@
       "image": "images/mods/mod-CollisionForceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CollisionForceMod.png",
       "rankDescriptions": [
-        "+20% Impact",
-        "+40% Impact",
-        "+60% Impact",
-        "+80% Impact",
-        "+100% Impact",
-        "+120% Impact"
+        "+30% Impact\n+10% Damage",
+        "+60% Impact\n+20% Damage",
+        "+90% Impact\n+30% Damage",
+        "+120% Impact\n+40% Damage",
+        "+150% Impact\n+50% Damage",
+        "+180% Impact\n+60% Melee Damage"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/CollisionForce.png",
@@ -13996,7 +14058,7 @@
       "id": "comet-blast",
       "name": "Comet Blast",
       "type": "Archgun",
-      "description": "+90% Impact",
+      "description": "+150% Impact",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -14010,32 +14072,20 @@
       "effects": [
         {
           "stat": "element:impact",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:impact",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:impact",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -14047,7 +14097,19 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.5
           }
         ]
       ],
@@ -14061,12 +14123,12 @@
       "image": "images/mods/mod-CometBlastMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CometBlastMod.png",
       "rankDescriptions": [
-        "+15% Impact",
-        "+30% Impact",
-        "+45% Impact",
-        "+60% Impact",
+        "+25% Impact",
+        "+50% Impact",
         "+75% Impact",
-        "+90% Impact"
+        "+100% Impact",
+        "+125% Impact",
+        "+150% Impact"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/CometBlast.png",
@@ -14259,7 +14321,7 @@
       "id": "concussion-rounds",
       "name": "Concussion Rounds",
       "type": "Pistol",
-      "description": "+90% Impact",
+      "description": "+150% Impact",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -14275,32 +14337,20 @@
       "effects": [
         {
           "stat": "element:impact",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:impact",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:impact",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -14312,7 +14362,19 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.5
           }
         ]
       ],
@@ -14326,12 +14388,12 @@
       "image": "images/mods/mod-ConcussionRoundsMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ConcussionRoundsMod.png",
       "rankDescriptions": [
-        "+15% Impact",
-        "+30% Impact",
-        "+45% Impact",
-        "+60% Impact",
+        "+25% Impact",
+        "+50% Impact",
         "+75% Impact",
-        "+90% Impact"
+        "+100% Impact",
+        "+125% Impact",
+        "+150% Impact"
       ],
       "rarity": "Uncommon",
       "icon": "images/mods/icons/wiki/ConcussionRounds.png",
@@ -15956,7 +16018,7 @@
       "id": "crash-course",
       "name": "Crash Course",
       "type": "Rifle",
-      "description": "+120% Impact",
+      "description": "+180% Impact\n+60% Damage",
       "maxRank": 5,
       "baseDrain": 6,
       "polarity": "naramon",
@@ -15970,44 +16032,72 @@
       "effects": [
         {
           "stat": "element:impact",
-          "value": 1.2
+          "value": 1.8
+        },
+        {
+          "stat": "damage",
+          "value": 0.6
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:impact",
-            "value": 0.19999999999999998
-          }
-        ],
-        [
+            "value": 0.3
+          },
           {
-            "stat": "element:impact",
-            "value": 0.39999999999999997
+            "stat": "damage",
+            "value": 0.09999999999999999
           }
         ],
         [
           {
             "stat": "element:impact",
             "value": 0.6
+          },
+          {
+            "stat": "damage",
+            "value": 0.19999999999999998
           }
         ],
         [
           {
             "stat": "element:impact",
-            "value": 0.7999999999999999
-          }
-        ],
-        [
+            "value": 0.9
+          },
           {
-            "stat": "element:impact",
-            "value": 1
+            "stat": "damage",
+            "value": 0.3
           }
         ],
         [
           {
             "stat": "element:impact",
             "value": 1.2
+          },
+          {
+            "stat": "damage",
+            "value": 0.39999999999999997
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.5
+          },
+          {
+            "stat": "damage",
+            "value": 0.5
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.8
+          },
+          {
+            "stat": "damage",
+            "value": 0.6
           }
         ]
       ],
@@ -16021,12 +16111,12 @@
       "image": "images/mods/mod-CrashCourseMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CrashCourseMod.png",
       "rankDescriptions": [
-        "+20% Impact",
-        "+40% Impact",
-        "+60% Impact",
-        "+80% Impact",
-        "+100% Impact",
-        "+120% Impact"
+        "+30% Impact\n+10% Damage",
+        "+60% Impact\n+20% Damage",
+        "+90% Impact\n+30% Damage",
+        "+120% Impact\n+40% Damage",
+        "+150% Impact\n+50% Damage",
+        "+180% Impact\n+60% Damage"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/CrashCourse.png",
@@ -19416,7 +19506,7 @@
       "id": "disruptor",
       "name": "Disruptor",
       "type": "Shotgun",
-      "description": "+90% Impact",
+      "description": "+150% Impact",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -19432,32 +19522,20 @@
       "effects": [
         {
           "stat": "element:impact",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:impact",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:impact",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -19469,7 +19547,19 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.5
           }
         ]
       ],
@@ -19483,12 +19573,12 @@
       "image": "images/mods/mod-DisruptorMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:DisruptorMod.png",
       "rankDescriptions": [
-        "+15% Impact",
-        "+30% Impact",
-        "+45% Impact",
-        "+60% Impact",
+        "+25% Impact",
+        "+50% Impact",
         "+75% Impact",
-        "+90% Impact"
+        "+100% Impact",
+        "+125% Impact",
+        "+150% Impact"
       ],
       "rarity": "Common",
       "icon": "images/mods/icons/wiki/Disruptor.png",
@@ -24076,7 +24166,7 @@
       "id": "fanged-fusillade",
       "name": "Fanged Fusillade",
       "type": "Rifle",
-      "description": "+120% Slash",
+      "description": "+180% Slash\n+45% Status Duration",
       "maxRank": 5,
       "baseDrain": 6,
       "polarity": "naramon",
@@ -24090,44 +24180,72 @@
       "effects": [
         {
           "stat": "element:slash",
-          "value": 1.2
+          "value": 1.8
+        },
+        {
+          "stat": "statusDuration",
+          "value": 0.45
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:slash",
-            "value": 0.19999999999999998
-          }
-        ],
-        [
+            "value": 0.3
+          },
           {
-            "stat": "element:slash",
-            "value": 0.39999999999999997
+            "stat": "statusDuration",
+            "value": 0.075
           }
         ],
         [
           {
             "stat": "element:slash",
             "value": 0.6
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.15
           }
         ],
         [
           {
             "stat": "element:slash",
-            "value": 0.7999999999999999
-          }
-        ],
-        [
+            "value": 0.9
+          },
           {
-            "stat": "element:slash",
-            "value": 1
+            "stat": "statusDuration",
+            "value": 0.225
           }
         ],
         [
           {
             "stat": "element:slash",
             "value": 1.2
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.3
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.5
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.375
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.8
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.45
           }
         ]
       ],
@@ -24141,12 +24259,12 @@
       "image": "images/mods/mod-FangedFusilladeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:FangedFusilladeMod.png",
       "rankDescriptions": [
-        "+20% Slash",
-        "+40% Slash",
-        "+60% Slash",
-        "+80% Slash",
-        "+100% Slash",
-        "+120% Slash"
+        "+30% Slash\n+7.5% Status Duration",
+        "+60% Slash\n+15% Status Duration",
+        "+90% Slash\n+22.5% Status Duration",
+        "+120% Slash\n+30% Status Duration",
+        "+150% Slash\n+37.5% Status Duration",
+        "+180% Slash\n+45% Status Duration"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/FangedFusillade.png",
@@ -32575,7 +32693,7 @@
       "id": "flechette",
       "name": "Flechette",
       "type": "Shotgun",
-      "description": "+90% Puncture",
+      "description": "+150% Puncture",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -32591,32 +32709,20 @@
       "effects": [
         {
           "stat": "element:puncture",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:puncture",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:puncture",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -32628,7 +32734,19 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.5
           }
         ]
       ],
@@ -32642,12 +32760,12 @@
       "image": "images/mods/mod-FlechetteMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:FlechetteMod.png",
       "rankDescriptions": [
-        "+15% Puncture",
-        "+30% Puncture",
-        "+45% Puncture",
-        "+60% Puncture",
+        "+25% Puncture",
+        "+50% Puncture",
         "+75% Puncture",
-        "+90% Puncture"
+        "+100% Puncture",
+        "+125% Puncture",
+        "+150% Puncture"
       ],
       "rarity": "Common",
       "icon": "images/mods/icons/wiki/Flechette.png",
@@ -34197,7 +34315,7 @@
       "id": "full-contact",
       "name": "Full Contact",
       "type": "Shotgun",
-      "description": "+120% Impact",
+      "description": "+180% Impact\n+60% Damage",
       "maxRank": 5,
       "baseDrain": 6,
       "polarity": "naramon",
@@ -34211,44 +34329,72 @@
       "effects": [
         {
           "stat": "element:impact",
-          "value": 1.2
+          "value": 1.8
+        },
+        {
+          "stat": "damage",
+          "value": 0.6
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:impact",
-            "value": 0.19999999999999998
-          }
-        ],
-        [
+            "value": 0.3
+          },
           {
-            "stat": "element:impact",
-            "value": 0.39999999999999997
+            "stat": "damage",
+            "value": 0.09999999999999999
           }
         ],
         [
           {
             "stat": "element:impact",
             "value": 0.6
+          },
+          {
+            "stat": "damage",
+            "value": 0.19999999999999998
           }
         ],
         [
           {
             "stat": "element:impact",
-            "value": 0.7999999999999999
-          }
-        ],
-        [
+            "value": 0.9
+          },
           {
-            "stat": "element:impact",
-            "value": 1
+            "stat": "damage",
+            "value": 0.3
           }
         ],
         [
           {
             "stat": "element:impact",
             "value": 1.2
+          },
+          {
+            "stat": "damage",
+            "value": 0.39999999999999997
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.5
+          },
+          {
+            "stat": "damage",
+            "value": 0.5
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.8
+          },
+          {
+            "stat": "damage",
+            "value": 0.6
           }
         ]
       ],
@@ -34262,12 +34408,12 @@
       "image": "images/mods/mod-FullContactMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:FullContactMod.png",
       "rankDescriptions": [
-        "+20% Impact",
-        "+40% Impact",
-        "+60% Impact",
-        "+80% Impact",
-        "+100% Impact",
-        "+120% Impact"
+        "+30% Impact\n+10% Damage",
+        "+60% Impact\n+20% Damage",
+        "+90% Impact\n+30% Damage",
+        "+120% Impact\n+40% Damage",
+        "+150% Impact\n+50% Damage",
+        "+180% Impact\n+60% Damage"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/FullContact.png",
@@ -39520,7 +39666,7 @@
       "id": "heavy-trauma",
       "name": "Heavy Trauma",
       "type": "Melee",
-      "description": "+90% Impact",
+      "description": "+150% Impact",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -39537,32 +39683,20 @@
       "effects": [
         {
           "stat": "element:impact",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:impact",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:impact",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -39574,7 +39708,19 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.5
           }
         ]
       ],
@@ -39588,12 +39734,12 @@
       "image": "images/mods/mod-HeavyTraumaMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:HeavyTraumaMod.png",
       "rankDescriptions": [
-        "+15% Impact",
-        "+30% Impact",
-        "+45% Impact",
-        "+60% Impact",
+        "+25% Impact",
+        "+50% Impact",
         "+75% Impact",
-        "+90% Impact"
+        "+100% Impact",
+        "+125% Impact",
+        "+150% Impact"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/HeavyTrauma.png",
@@ -44059,7 +44205,7 @@
       "id": "jagged-edge",
       "name": "Jagged Edge",
       "type": "Melee",
-      "description": "+90% Slash",
+      "description": "+150% Slash",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -44075,32 +44221,20 @@
       "effects": [
         {
           "stat": "element:slash",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:slash",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:slash",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:slash",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:slash",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -44112,7 +44246,19 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.5
           }
         ]
       ],
@@ -44126,12 +44272,12 @@
       "image": "images/mods/mod-JaggedEdgeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:JaggedEdgeMod.png",
       "rankDescriptions": [
-        "+15% Slash",
-        "+30% Slash",
-        "+45% Slash",
-        "+60% Slash",
+        "+25% Slash",
+        "+50% Slash",
         "+75% Slash",
-        "+90% Slash"
+        "+100% Slash",
+        "+125% Slash",
+        "+150% Slash"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/JaggedEdge.png",
@@ -44364,7 +44510,7 @@
       "id": "jugulus-barbs",
       "name": "Jugulus Barbs",
       "type": "Melee",
-      "description": "+90% Puncture\r\n+60% Status Chance",
+      "description": "+120% Puncture\n+60% Status Chance",
       "maxRank": 5,
       "baseDrain": 4,
       "polarity": "naramon",
@@ -44381,7 +44527,7 @@
       "effects": [
         {
           "stat": "element:puncture",
-          "value": 0.9
+          "value": 1.2
         },
         {
           "stat": "statusChance",
@@ -44392,7 +44538,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.15
+            "value": 0.19999999999999998
           },
           {
             "stat": "statusChance",
@@ -44402,7 +44548,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.3
+            "value": 0.39999999999999997
           },
           {
             "stat": "statusChance",
@@ -44412,7 +44558,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.45
+            "value": 0.6
           },
           {
             "stat": "statusChance",
@@ -44422,7 +44568,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.6
+            "value": 0.7999999999999999
           },
           {
             "stat": "statusChance",
@@ -44432,7 +44578,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.75
+            "value": 1
           },
           {
             "stat": "statusChance",
@@ -44442,7 +44588,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.9
+            "value": 1.2
           },
           {
             "stat": "statusChance",
@@ -44460,12 +44606,12 @@
       "image": "images/mods/mod-JugulusBarbsMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:JugulusBarbsMod.png",
       "rankDescriptions": [
-        "+15% Puncture\n+10% Status Chance",
-        "+30% Puncture\n+20% Status Chance",
-        "+45% Puncture\n+30% Status Chance",
-        "+60% Puncture\n+40% Status Chance",
-        "+75% Puncture\n+50% Status Chance",
-        "+90% Puncture\n+60% Status Chance"
+        "+20% Puncture\n+10% Status Chance",
+        "+40% Puncture\n+20% Status Chance",
+        "+60% Puncture\n+30% Status Chance",
+        "+80% Puncture\n+40% Status Chance",
+        "+100% Puncture\n+50% Status Chance",
+        "+120% Puncture\n+60% Status Chance"
       ],
       "rarity": "Common",
       "icon": "images/mods/icons/wiki/JugulusBarbs.png",
@@ -44524,7 +44670,7 @@
       "id": "jugulus-spines",
       "name": "Jugulus Spines",
       "type": "Pistol",
-      "description": "+90% Puncture\r\n+60% Status Chance",
+      "description": "+120% Puncture\n+60% Status Chance",
       "maxRank": 5,
       "baseDrain": 4,
       "polarity": "naramon",
@@ -44538,7 +44684,7 @@
       "effects": [
         {
           "stat": "element:puncture",
-          "value": 0.9
+          "value": 1.2
         },
         {
           "stat": "statusChance",
@@ -44549,7 +44695,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.15
+            "value": 0.19999999999999998
           },
           {
             "stat": "statusChance",
@@ -44559,7 +44705,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.3
+            "value": 0.39999999999999997
           },
           {
             "stat": "statusChance",
@@ -44569,7 +44715,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.45
+            "value": 0.6
           },
           {
             "stat": "statusChance",
@@ -44579,7 +44725,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.6
+            "value": 0.7999999999999999
           },
           {
             "stat": "statusChance",
@@ -44589,7 +44735,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.75
+            "value": 1
           },
           {
             "stat": "statusChance",
@@ -44599,7 +44745,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.9
+            "value": 1.2
           },
           {
             "stat": "statusChance",
@@ -44617,12 +44763,12 @@
       "image": "images/mods/mod-JugulusSpinesMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:JugulusSpinesMod.png",
       "rankDescriptions": [
-        "+15% Puncture\n+10% Status Chance",
-        "+30% Puncture\n+20% Status Chance",
-        "+45% Puncture\n+30% Status Chance",
-        "+60% Puncture\n+40% Status Chance",
-        "+75% Puncture\n+50% Status Chance",
-        "+90% Puncture\n+60% Status Chance"
+        "+20% Puncture\n+10% Status Chance",
+        "+40% Puncture\n+20% Status Chance",
+        "+60% Puncture\n+30% Status Chance",
+        "+80% Puncture\n+40% Status Chance",
+        "+100% Puncture\n+50% Status Chance",
+        "+120% Puncture\n+60% Status Chance"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/JugulusSpines.png",
@@ -49299,7 +49445,7 @@
       "id": "maim",
       "name": "Maim",
       "type": "Pistol",
-      "description": "+120% Slash",
+      "description": "+180% Slash\n+45% Status Duration",
       "maxRank": 5,
       "baseDrain": 6,
       "polarity": "naramon",
@@ -49313,44 +49459,72 @@
       "effects": [
         {
           "stat": "element:slash",
-          "value": 1.2
+          "value": 1.8
+        },
+        {
+          "stat": "statusDuration",
+          "value": 0.45
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:slash",
-            "value": 0.19999999999999998
-          }
-        ],
-        [
+            "value": 0.3
+          },
           {
-            "stat": "element:slash",
-            "value": 0.39999999999999997
+            "stat": "statusDuration",
+            "value": 0.075
           }
         ],
         [
           {
             "stat": "element:slash",
             "value": 0.6
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.15
           }
         ],
         [
           {
             "stat": "element:slash",
-            "value": 0.7999999999999999
-          }
-        ],
-        [
+            "value": 0.9
+          },
           {
-            "stat": "element:slash",
-            "value": 1
+            "stat": "statusDuration",
+            "value": 0.225
           }
         ],
         [
           {
             "stat": "element:slash",
             "value": 1.2
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.3
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.5
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.375
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.8
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.45
           }
         ]
       ],
@@ -49364,12 +49538,12 @@
       "image": "images/mods/mod-MaimMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:MaimMod.png",
       "rankDescriptions": [
-        "+20% Slash",
-        "+40% Slash",
-        "+60% Slash",
-        "+80% Slash",
-        "+100% Slash",
-        "+120% Slash"
+        "+30% Slash\n+7.5% Status Duration",
+        "+60% Slash\n+15% Status Duration",
+        "+90% Slash\n+22.5% Status Duration",
+        "+120% Slash\n+30% Status Duration",
+        "+150% Slash\n+37.5% Status Duration",
+        "+180% Slash\n+45% Status Duration"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/Maim.png",
@@ -51657,7 +51831,7 @@
       "id": "meteor-crash",
       "name": "Meteor Crash",
       "type": "Archmelee",
-      "description": "+90% Impact",
+      "description": "+150% Impact",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -51671,32 +51845,20 @@
       "effects": [
         {
           "stat": "element:impact",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:impact",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:impact",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -51708,7 +51870,19 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.5
           }
         ]
       ],
@@ -51722,12 +51896,12 @@
       "image": "images/mods/mod-MeteorCrashMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:MeteorCrashMod.png",
       "rankDescriptions": [
-        "+15% Impact",
-        "+30% Impact",
-        "+45% Impact",
-        "+60% Impact",
+        "+25% Impact",
+        "+50% Impact",
         "+75% Impact",
-        "+90% Impact"
+        "+100% Impact",
+        "+125% Impact",
+        "+150% Impact"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/MeteorCrash.png",
@@ -53119,7 +53293,7 @@
       "id": "nebula-bore",
       "name": "Nebula Bore",
       "type": "Archmelee",
-      "description": "+90% Puncture",
+      "description": "+150% Puncture",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -53133,32 +53307,20 @@
       "effects": [
         {
           "stat": "element:puncture",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:puncture",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:puncture",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -53170,7 +53332,19 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.5
           }
         ]
       ],
@@ -53184,12 +53358,12 @@
       "image": "images/mods/mod-NebulaBoreMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:NebulaBoreMod.png",
       "rankDescriptions": [
-        "+15% Puncture",
-        "+30% Puncture",
-        "+45% Puncture",
-        "+60% Puncture",
+        "+25% Puncture",
+        "+50% Puncture",
         "+75% Puncture",
-        "+90% Puncture"
+        "+100% Puncture",
+        "+125% Puncture",
+        "+150% Puncture"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/NebulaBore.png",
@@ -55318,7 +55492,7 @@
       "id": "no-return",
       "name": "No Return",
       "type": "Pistol",
-      "description": "+90% Puncture",
+      "description": "+150% Puncture",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -55334,32 +55508,20 @@
       "effects": [
         {
           "stat": "element:puncture",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:puncture",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:puncture",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -55371,7 +55533,19 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.5
           }
         ]
       ],
@@ -55385,12 +55559,12 @@
       "image": "images/mods/mod-NoReturnMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:NoReturnMod.png",
       "rankDescriptions": [
-        "+15% Puncture",
-        "+30% Puncture",
-        "+45% Puncture",
-        "+60% Puncture",
+        "+25% Puncture",
+        "+50% Puncture",
         "+75% Puncture",
-        "+90% Puncture"
+        "+100% Puncture",
+        "+125% Puncture",
+        "+150% Puncture"
       ],
       "rarity": "Uncommon",
       "icon": "images/mods/icons/wiki/NoReturn.png",
@@ -57964,7 +58138,7 @@
       "id": "piercing-caliber",
       "name": "Piercing Caliber",
       "type": "Rifle",
-      "description": "+120% Puncture",
+      "description": "+180% Puncture\n+1 Max Puncture Status Stacks",
       "maxRank": 5,
       "baseDrain": 6,
       "polarity": "naramon",
@@ -57978,20 +58152,14 @@
       "effects": [
         {
           "stat": "element:puncture",
-          "value": 1.2
+          "value": 1.8
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:puncture",
-            "value": 0.19999999999999998
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.39999999999999997
+            "value": 0.3
           }
         ],
         [
@@ -58003,13 +58171,7 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.7999999999999999
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 1
+            "value": 0.9
           }
         ],
         [
@@ -58017,9 +58179,23 @@
             "stat": "element:puncture",
             "value": 1.2
           }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.5
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.8
+          }
         ]
       ],
-      "limitations": [],
+      "limitations": [
+        "+1 Max Puncture Status stack bonus is not modeled."
+      ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Mods/data",
         "snapshot": "2026-12-19",
@@ -58029,12 +58205,12 @@
       "image": "images/mods/mod-PiercingCaliberMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:PiercingCaliberMod.png",
       "rankDescriptions": [
-        "+20% Puncture",
-        "+40% Puncture",
+        "+30% Puncture",
         "+60% Puncture",
-        "+80% Puncture",
-        "+100% Puncture",
-        "+120% Puncture"
+        "+90% Puncture",
+        "+120% Puncture",
+        "+150% Puncture",
+        "+180% Puncture\n+1 Max Puncture Status Stacks"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/PiercingCaliber.png",
@@ -58090,7 +58266,7 @@
       "id": "piercing-hit",
       "name": "Piercing Hit",
       "type": "Rifle",
-      "description": "+90% Puncture",
+      "description": "+150% Puncture",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -58106,32 +58282,20 @@
       "effects": [
         {
           "stat": "element:puncture",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:puncture",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:puncture",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -58143,7 +58307,19 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.5
           }
         ]
       ],
@@ -58157,12 +58333,12 @@
       "image": "images/mods/mod-PiercingHitMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:PiercingHitMod.png",
       "rankDescriptions": [
-        "+15% Puncture",
-        "+30% Puncture",
-        "+45% Puncture",
-        "+60% Puncture",
+        "+25% Puncture",
+        "+50% Puncture",
         "+75% Puncture",
-        "+90% Puncture"
+        "+100% Puncture",
+        "+125% Puncture",
+        "+150% Puncture"
       ],
       "rarity": "Common",
       "icon": "images/mods/icons/wiki/PiercingHit.png",
@@ -64892,7 +65068,7 @@
       "id": "primed-heavy-trauma",
       "name": "Primed Heavy Trauma",
       "type": "Melee",
-      "description": "+165% Impact",
+      "description": "+275% Impact",
       "maxRank": 10,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -64909,32 +65085,20 @@
       "effects": [
         {
           "stat": "element:impact",
-          "value": 1.65
+          "value": 2.75
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:impact",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:impact",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 0.44999999999999996
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -64946,25 +65110,13 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.8999999999999999
+            "value": 1
           }
         ],
         [
           {
             "stat": "element:impact",
-            "value": 1.0499999999999998
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 1.2
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 1.3499999999999999
+            "value": 1.25
           }
         ],
         [
@@ -64976,7 +65128,31 @@
         [
           {
             "stat": "element:impact",
-            "value": 1.65
+            "value": 1.75
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 2
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 2.25
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 2.5
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 2.75
           }
         ]
       ],
@@ -64990,17 +65166,17 @@
       "image": "images/mods/mod-PrimedHeavyTraumaMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:PrimedHeavyTraumaMod.png",
       "rankDescriptions": [
-        "+15% Impact",
-        "+30% Impact",
-        "+45% Impact",
-        "+60% Impact",
+        "+25% Impact",
+        "+50% Impact",
         "+75% Impact",
-        "+90% Impact",
-        "+105% Impact",
-        "+120% Impact",
-        "+135% Impact",
+        "+100% Impact",
+        "+125% Impact",
         "+150% Impact",
-        "+165% Impact"
+        "+175% Impact",
+        "+200% Impact",
+        "+225% Impact",
+        "+250% Impact",
+        "+275% Impact"
       ],
       "rarity": "Legendary",
       "icon": "images/mods/icons/wiki/HeavyTrauma.png",
@@ -68924,7 +69100,7 @@
       "id": "pummel",
       "name": "Pummel",
       "type": "Pistol",
-      "description": "+120% Impact",
+      "description": "+180% Impact\n+60% Damage",
       "maxRank": 5,
       "baseDrain": 6,
       "polarity": "naramon",
@@ -68938,44 +69114,72 @@
       "effects": [
         {
           "stat": "element:impact",
-          "value": 1.2
+          "value": 1.8
+        },
+        {
+          "stat": "damage",
+          "value": 0.6
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:impact",
-            "value": 0.19999999999999998
-          }
-        ],
-        [
+            "value": 0.3
+          },
           {
-            "stat": "element:impact",
-            "value": 0.39999999999999997
+            "stat": "damage",
+            "value": 0.09999999999999999
           }
         ],
         [
           {
             "stat": "element:impact",
             "value": 0.6
+          },
+          {
+            "stat": "damage",
+            "value": 0.19999999999999998
           }
         ],
         [
           {
             "stat": "element:impact",
-            "value": 0.7999999999999999
-          }
-        ],
-        [
+            "value": 0.9
+          },
           {
-            "stat": "element:impact",
-            "value": 1
+            "stat": "damage",
+            "value": 0.3
           }
         ],
         [
           {
             "stat": "element:impact",
             "value": 1.2
+          },
+          {
+            "stat": "damage",
+            "value": 0.39999999999999997
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.5
+          },
+          {
+            "stat": "damage",
+            "value": 0.5
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.8
+          },
+          {
+            "stat": "damage",
+            "value": 0.6
           }
         ]
       ],
@@ -68989,12 +69193,12 @@
       "image": "images/mods/mod-PummelMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:PummelMod.png",
       "rankDescriptions": [
-        "+20% Impact",
-        "+40% Impact",
-        "+60% Impact",
-        "+80% Impact",
-        "+100% Impact",
-        "+120% Impact"
+        "+30% Impact\n+10% Damage",
+        "+60% Impact\n+20% Damage",
+        "+90% Impact\n+30% Damage",
+        "+120% Impact\n+40% Damage",
+        "+150% Impact\n+50% Damage",
+        "+180% Impact\n+60% Damage"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/Pummel.png",
@@ -69230,7 +69434,7 @@
       "id": "quasar-drill",
       "name": "Quasar Drill",
       "type": "Archgun",
-      "description": "+90% Puncture",
+      "description": "+150% Puncture",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -69244,32 +69448,20 @@
       "effects": [
         {
           "stat": "element:puncture",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:puncture",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:puncture",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -69281,7 +69473,19 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.5
           }
         ]
       ],
@@ -69295,12 +69499,12 @@
       "image": "images/mods/mod-QuasarDrillMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:QuasarDrillMod.png",
       "rankDescriptions": [
-        "+15% Puncture",
-        "+30% Puncture",
-        "+45% Puncture",
-        "+60% Puncture",
+        "+25% Puncture",
+        "+50% Puncture",
         "+75% Puncture",
-        "+90% Puncture"
+        "+100% Puncture",
+        "+125% Puncture",
+        "+150% Puncture"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/QuasarDrill.png",
@@ -70559,7 +70763,7 @@
       "id": "razor-shot",
       "name": "Razor Shot",
       "type": "Pistol",
-      "description": "+90% Slash",
+      "description": "+150% Slash",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -70575,32 +70779,20 @@
       "effects": [
         {
           "stat": "element:slash",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:slash",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:slash",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:slash",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:slash",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -70612,7 +70804,19 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.5
           }
         ]
       ],
@@ -70626,12 +70830,12 @@
       "image": "images/mods/mod-RazorShotMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RazorShotMod.png",
       "rankDescriptions": [
-        "+15% Slash",
-        "+30% Slash",
-        "+45% Slash",
-        "+60% Slash",
+        "+25% Slash",
+        "+50% Slash",
         "+75% Slash",
-        "+90% Slash"
+        "+100% Slash",
+        "+125% Slash",
+        "+150% Slash"
       ],
       "rarity": "Uncommon",
       "icon": "images/mods/icons/wiki/RazorShot.png",
@@ -72013,7 +72217,7 @@
       "id": "rending-strike",
       "name": "Rending Strike",
       "type": "Melee",
-      "description": "+60% Slash\r\n+80% Puncture",
+      "description": "+110% Puncture\n+90% Slash",
       "maxRank": 3,
       "baseDrain": 6,
       "polarity": "naramon",
@@ -72026,53 +72230,53 @@
       "maxStacks": 1,
       "effects": [
         {
-          "stat": "element:slash",
-          "value": 0.6
+          "stat": "element:puncture",
+          "value": 1.1
         },
         {
-          "stat": "element:puncture",
-          "value": 0.8
+          "stat": "element:slash",
+          "value": 0.9
         }
       ],
       "rankEffects": [
         [
           {
-            "stat": "element:slash",
-            "value": 0.15
+            "stat": "element:puncture",
+            "value": 0.275
           },
           {
-            "stat": "element:puncture",
-            "value": 0.2
+            "stat": "element:slash",
+            "value": 0.225
           }
         ],
         [
           {
-            "stat": "element:slash",
-            "value": 0.3
+            "stat": "element:puncture",
+            "value": 0.55
           },
           {
-            "stat": "element:puncture",
-            "value": 0.4
+            "stat": "element:slash",
+            "value": 0.45
           }
         ],
         [
           {
-            "stat": "element:slash",
-            "value": 0.44999999999999996
+            "stat": "element:puncture",
+            "value": 0.8250000000000001
           },
           {
-            "stat": "element:puncture",
-            "value": 0.6000000000000001
+            "stat": "element:slash",
+            "value": 0.675
           }
         ],
         [
           {
-            "stat": "element:slash",
-            "value": 0.6
+            "stat": "element:puncture",
+            "value": 1.1
           },
           {
-            "stat": "element:puncture",
-            "value": 0.8
+            "stat": "element:slash",
+            "value": 0.9
           }
         ]
       ],
@@ -72086,10 +72290,10 @@
       "image": "images/mods/mod-RendingStrikeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RendingStrikeMod.png",
       "rankDescriptions": [
-        "+15% Slash\n+20% Puncture",
-        "+30% Slash\n+40% Puncture",
-        "+45% Slash\n+60% Puncture",
-        "+60% Slash\n+80% Puncture"
+        "+27.5% Puncture\n+22.5% Slash",
+        "+55% Puncture\n+45% Slash",
+        "+82.5% Puncture\n+67.5% Slash",
+        "+110% Puncture\n+90% Slash"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/RendingStrike.png",
@@ -74486,7 +74690,7 @@
       "id": "rupture",
       "name": "Rupture",
       "type": "Rifle",
-      "description": "+90% Impact",
+      "description": "+150% Impact",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -74502,32 +74706,20 @@
       "effects": [
         {
           "stat": "element:impact",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:impact",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:impact",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:impact",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -74539,7 +74731,19 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:impact",
+            "value": 1.5
           }
         ]
       ],
@@ -74553,12 +74757,12 @@
       "image": "images/mods/mod-RuptureMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RuptureMod.png",
       "rankDescriptions": [
-        "+15% Impact",
-        "+30% Impact",
-        "+45% Impact",
-        "+60% Impact",
+        "+25% Impact",
+        "+50% Impact",
         "+75% Impact",
-        "+90% Impact"
+        "+100% Impact",
+        "+125% Impact",
+        "+150% Impact"
       ],
       "rarity": "Common",
       "icon": "images/mods/icons/wiki/Rupture.png",
@@ -75444,7 +75648,7 @@
       "id": "sawtooth-clip",
       "name": "Sawtooth Clip",
       "type": "Rifle",
-      "description": "+90% Slash",
+      "description": "+150% Slash",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -75460,32 +75664,20 @@
       "effects": [
         {
           "stat": "element:slash",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:slash",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:slash",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:slash",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:slash",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -75497,7 +75689,19 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.5
           }
         ]
       ],
@@ -75511,12 +75715,12 @@
       "image": "images/mods/mod-SawtoothClipMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SawtoothClipMod.png",
       "rankDescriptions": [
-        "+15% Slash",
-        "+30% Slash",
-        "+45% Slash",
-        "+60% Slash",
+        "+25% Slash",
+        "+50% Slash",
         "+75% Slash",
-        "+90% Slash"
+        "+100% Slash",
+        "+125% Slash",
+        "+150% Slash"
       ],
       "rarity": "Common",
       "icon": "images/mods/icons/wiki/SawtoothClip.png",
@@ -75575,7 +75779,7 @@
       "id": "saxum-spittle",
       "name": "Saxum Spittle",
       "type": "Pistol",
-      "description": "+90% Impact\r\n+60% Status Chance",
+      "description": "+120% Impact\n+60% Status Chance",
       "maxRank": 5,
       "baseDrain": 4,
       "polarity": "naramon",
@@ -75589,7 +75793,7 @@
       "effects": [
         {
           "stat": "element:impact",
-          "value": 0.9
+          "value": 1.2
         },
         {
           "stat": "statusChance",
@@ -75600,7 +75804,7 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.15
+            "value": 0.19999999999999998
           },
           {
             "stat": "statusChance",
@@ -75610,7 +75814,7 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.3
+            "value": 0.39999999999999997
           },
           {
             "stat": "statusChance",
@@ -75620,7 +75824,7 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.45
+            "value": 0.6
           },
           {
             "stat": "statusChance",
@@ -75630,7 +75834,7 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.6
+            "value": 0.7999999999999999
           },
           {
             "stat": "statusChance",
@@ -75640,7 +75844,7 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.75
+            "value": 1
           },
           {
             "stat": "statusChance",
@@ -75650,7 +75854,7 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.9
+            "value": 1.2
           },
           {
             "stat": "statusChance",
@@ -75668,12 +75872,12 @@
       "image": "images/mods/mod-SaxumSpittleMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SaxumSpittleMod.png",
       "rankDescriptions": [
-        "+15% Impact\n+10% Status Chance",
-        "+30% Impact\n+20% Status Chance",
-        "+45% Impact\n+30% Status Chance",
-        "+60% Impact\n+40% Status Chance",
-        "+75% Impact\n+50% Status Chance",
-        "+90% Impact\n+60% Status Chance"
+        "+20% Impact\n+10% Status Chance",
+        "+40% Impact\n+20% Status Chance",
+        "+60% Impact\n+30% Status Chance",
+        "+80% Impact\n+40% Status Chance",
+        "+100% Impact\n+50% Status Chance",
+        "+120% Impact\n+60% Status Chance"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/SaxumSpittle.png",
@@ -75684,7 +75888,7 @@
       "id": "saxum-thorax",
       "name": "Saxum Thorax",
       "type": "Melee",
-      "description": "+90% Impact\r\n+60% Status Chance",
+      "description": "+120% Impact\n+60% Status Chance",
       "maxRank": 5,
       "baseDrain": 4,
       "polarity": "naramon",
@@ -75701,7 +75905,7 @@
       "effects": [
         {
           "stat": "element:impact",
-          "value": 0.9
+          "value": 1.2
         },
         {
           "stat": "statusChance",
@@ -75712,7 +75916,7 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.15
+            "value": 0.19999999999999998
           },
           {
             "stat": "statusChance",
@@ -75722,7 +75926,7 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.3
+            "value": 0.39999999999999997
           },
           {
             "stat": "statusChance",
@@ -75732,7 +75936,7 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.45
+            "value": 0.6
           },
           {
             "stat": "statusChance",
@@ -75742,7 +75946,7 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.6
+            "value": 0.7999999999999999
           },
           {
             "stat": "statusChance",
@@ -75752,7 +75956,7 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.75
+            "value": 1
           },
           {
             "stat": "statusChance",
@@ -75762,7 +75966,7 @@
         [
           {
             "stat": "element:impact",
-            "value": 0.9
+            "value": 1.2
           },
           {
             "stat": "statusChance",
@@ -75780,12 +75984,12 @@
       "image": "images/mods/mod-SaxumThoraxMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SaxumThoraxMod.png",
       "rankDescriptions": [
-        "+15% Impact\n+10% Status Chance",
-        "+30% Impact\n+20% Status Chance",
-        "+45% Impact\n+30% Status Chance",
-        "+60% Impact\n+40% Status Chance",
-        "+75% Impact\n+50% Status Chance",
-        "+90% Impact\n+60% Status Chance"
+        "+20% Impact\n+10% Status Chance",
+        "+40% Impact\n+20% Status Chance",
+        "+60% Impact\n+30% Status Chance",
+        "+80% Impact\n+40% Status Chance",
+        "+100% Impact\n+50% Status Chance",
+        "+120% Impact\n+60% Status Chance"
       ],
       "rarity": "Common",
       "icon": "images/mods/icons/wiki/SaxumThorax.png",
@@ -80691,7 +80895,7 @@
       "id": "shredder",
       "name": "Shredder",
       "type": "Shotgun",
-      "description": "+90% Slash",
+      "description": "+150% Slash",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -80707,32 +80911,20 @@
       "effects": [
         {
           "stat": "element:slash",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:slash",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:slash",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:slash",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:slash",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -80744,7 +80936,19 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.5
           }
         ]
       ],
@@ -80758,12 +80962,12 @@
       "image": "images/mods/mod-ShredderMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ShredderMod.png",
       "rankDescriptions": [
-        "+15% Slash",
-        "+30% Slash",
-        "+45% Slash",
-        "+60% Slash",
+        "+25% Slash",
+        "+50% Slash",
         "+75% Slash",
-        "+90% Slash"
+        "+100% Slash",
+        "+125% Slash",
+        "+150% Slash"
       ],
       "rarity": "Common",
       "icon": "images/mods/icons/wiki/Shredder.png",
@@ -85236,7 +85440,7 @@
       "id": "sundering-strike",
       "name": "Sundering Strike",
       "type": "Melee",
-      "description": "+90% Puncture",
+      "description": "+150% Puncture",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -85252,32 +85456,20 @@
       "effects": [
         {
           "stat": "element:puncture",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:puncture",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:puncture",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:puncture",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -85289,7 +85481,19 @@
         [
           {
             "stat": "element:puncture",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:puncture",
+            "value": 1.5
           }
         ]
       ],
@@ -85303,12 +85507,12 @@
       "image": "images/mods/mod-SunderingStrikeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SunderingStrikeMod.png",
       "rankDescriptions": [
-        "+15% Puncture",
-        "+30% Puncture",
-        "+45% Puncture",
-        "+60% Puncture",
+        "+25% Puncture",
+        "+50% Puncture",
         "+75% Puncture",
-        "+90% Puncture"
+        "+100% Puncture",
+        "+125% Puncture",
+        "+150% Puncture"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/SunderingStrike.png",
@@ -85772,7 +85976,7 @@
       "id": "sweeping-serration",
       "name": "Sweeping Serration",
       "type": "Shotgun",
-      "description": "+120% Slash",
+      "description": "+180% Slash\n+45% Status Duration",
       "maxRank": 5,
       "baseDrain": 6,
       "polarity": "naramon",
@@ -85786,44 +85990,72 @@
       "effects": [
         {
           "stat": "element:slash",
-          "value": 1.2
+          "value": 1.8
+        },
+        {
+          "stat": "statusDuration",
+          "value": 0.45
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:slash",
-            "value": 0.19999999999999998
-          }
-        ],
-        [
+            "value": 0.3
+          },
           {
-            "stat": "element:slash",
-            "value": 0.39999999999999997
+            "stat": "statusDuration",
+            "value": 0.075
           }
         ],
         [
           {
             "stat": "element:slash",
             "value": 0.6
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.15
           }
         ],
         [
           {
             "stat": "element:slash",
-            "value": 0.7999999999999999
-          }
-        ],
-        [
+            "value": 0.9
+          },
           {
-            "stat": "element:slash",
-            "value": 1
+            "stat": "statusDuration",
+            "value": 0.225
           }
         ],
         [
           {
             "stat": "element:slash",
             "value": 1.2
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.3
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.5
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.375
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.8
+          },
+          {
+            "stat": "statusDuration",
+            "value": 0.45
           }
         ]
       ],
@@ -85837,12 +86069,12 @@
       "image": "images/mods/mod-SweepingSerrationMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SweepingSerrationMod.png",
       "rankDescriptions": [
-        "+20% Slash",
-        "+40% Slash",
-        "+60% Slash",
-        "+80% Slash",
-        "+100% Slash",
-        "+120% Slash"
+        "+30% Slash\n+7.5% Status Duration",
+        "+60% Slash\n+15% Status Duration",
+        "+90% Slash\n+22.5% Status Duration",
+        "+120% Slash\n+30% Status Duration",
+        "+150% Slash\n+37.5% Status Duration",
+        "+180% Slash\n+45% Status Duration"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/SweepingSerration.png",
@@ -96229,7 +96461,7 @@
       "id": "zodiac-shred",
       "name": "Zodiac Shred",
       "type": "Archgun",
-      "description": "+90% Slash",
+      "description": "+150% Slash",
       "maxRank": 5,
       "baseDrain": 2,
       "polarity": "naramon",
@@ -96243,32 +96475,20 @@
       "effects": [
         {
           "stat": "element:slash",
-          "value": 0.9
+          "value": 1.5
         }
       ],
       "rankEffects": [
         [
           {
             "stat": "element:slash",
-            "value": 0.15
+            "value": 0.25
           }
         ],
         [
           {
             "stat": "element:slash",
-            "value": 0.3
-          }
-        ],
-        [
-          {
-            "stat": "element:slash",
-            "value": 0.45
-          }
-        ],
-        [
-          {
-            "stat": "element:slash",
-            "value": 0.6
+            "value": 0.5
           }
         ],
         [
@@ -96280,7 +96500,19 @@
         [
           {
             "stat": "element:slash",
-            "value": 0.9
+            "value": 1
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.25
+          }
+        ],
+        [
+          {
+            "stat": "element:slash",
+            "value": 1.5
           }
         ]
       ],
@@ -96294,12 +96526,12 @@
       "image": "images/mods/mod-ZodiacShredMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ZodiacShredMod.png",
       "rankDescriptions": [
-        "+15% Slash",
-        "+30% Slash",
-        "+45% Slash",
-        "+60% Slash",
+        "+25% Slash",
+        "+50% Slash",
         "+75% Slash",
-        "+90% Slash"
+        "+100% Slash",
+        "+125% Slash",
+        "+150% Slash"
       ],
       "rarity": "Rare",
       "icon": "images/mods/icons/wiki/ZodiacShred.png",
@@ -98988,7 +99220,8 @@
       ],
       "image": "images/mods/mod-AdaptationMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:AdaptationMod.png",
-      "icon": "images/mods/icons/wiki/Adaptation.png"
+      "icon": "images/mods/icons/wiki/Adaptation.png",
+      "rarity": "Rare"
     },
     "adept-surge": {
       "id": "adept-surge",
@@ -101594,7 +101827,9 @@
         "Consumed in the fusion process to power up existing Mods."
       ],
       "image": "images/mods/mod-UncommonAncientFusionCore.png",
-      "imageSource": "https://wiki.warframe.com/w/File:UncommonAncientFusionCore.png"
+      "imageSource": "https://wiki.warframe.com/w/File:UncommonAncientFusionCore.png",
+      "icon": "images/mods/icons/wiki/AncientFusionCoreCommon.png",
+      "rarity": "Common"
     },
     "ancient-fusion-core-uncommon": {
       "id": "ancient-fusion-core-uncommon",
@@ -101647,7 +101882,8 @@
       ],
       "image": "images/mods/mod-UncommonAncientFusionCore.png",
       "imageSource": "https://wiki.warframe.com/w/File:UncommonAncientFusionCore.png",
-      "icon": "images/mods/icons/wiki/AncientFusionCore_Uncommon_.png"
+      "icon": "images/mods/icons/wiki/AncientFusionCore_Uncommon_.png",
+      "rarity": "Uncommon"
     },
     "ancient-fusion-core-rare": {
       "id": "ancient-fusion-core-rare",
@@ -101699,7 +101935,9 @@
         "Consumed in the fusion process to power up existing Mods."
       ],
       "image": "images/mods/mod-UncommonAncientFusionCore.png",
-      "imageSource": "https://wiki.warframe.com/w/File:UncommonAncientFusionCore.png"
+      "imageSource": "https://wiki.warframe.com/w/File:UncommonAncientFusionCore.png",
+      "icon": "images/mods/icons/wiki/AncientFusionCoreRare.png",
+      "rarity": "Rare"
     },
     "anemic-agility": {
       "id": "anemic-agility",
@@ -102041,7 +102279,8 @@
       ],
       "image": "images/mods/mod-Anti-VMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:Anti-VMod.png",
-      "icon": "images/mods/icons/wiki/Anti-V.png"
+      "icon": "images/mods/icons/wiki/Anti-V.png",
+      "rarity": "Rare"
     },
     "anticipation": {
       "id": "anticipation",
@@ -102754,7 +102993,8 @@
       ],
       "image": "images/mods/mod-ArgentScourgeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ArgentScourgeMod.png",
-      "icon": "images/mods/icons/wiki/ArgentScourge.png"
+      "icon": "images/mods/icons/wiki/ArgentScourge.png",
+      "rarity": "Uncommon"
     },
     "argon-plating": {
       "id": "argon-plating",
@@ -103169,7 +103409,8 @@
       ],
       "image": "images/mods/mod-ArrowMutationMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ArrowMutationMod.png",
-      "icon": "images/mods/icons/wiki/ArrowMutation.png"
+      "icon": "images/mods/icons/wiki/ArrowMutation.png",
+      "rarity": "Rare"
     },
     "artillery-cheap-shot": {
       "id": "artillery-cheap-shot",
@@ -103212,7 +103453,8 @@
       ],
       "image": "images/mods/mod-ArtilleryCheapShotMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ArtilleryCheapShotMod.png",
-      "icon": "images/mods/icons/wiki/ArtilleryCheapShot.png"
+      "icon": "images/mods/icons/wiki/ArtilleryCheapShot.png",
+      "rarity": "Rare"
     },
     "assault-mode": {
       "id": "assault-mode",
@@ -103374,7 +103616,8 @@
       ],
       "image": "images/mods/mod-AstralAutopsyMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:AstralAutopsyMod.png",
-      "icon": "images/mods/icons/wiki/AstralAutopsy.png"
+      "icon": "images/mods/icons/wiki/AstralAutopsy.png",
+      "rarity": "Rare"
     },
     "astral-bond": {
       "id": "astral-bond",
@@ -103540,7 +103783,8 @@
       ],
       "image": "images/mods/mod-AstralTwilightMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:AstralTwilightMod.png",
-      "icon": "images/mods/icons/wiki/AstralTwilight.png"
+      "icon": "images/mods/icons/wiki/AstralTwilight.png",
+      "rarity": "Rare"
     },
     "atlantis-vulcan": {
       "id": "atlantis-vulcan",
@@ -103581,7 +103825,8 @@
       ],
       "image": "images/mods/mod-AtlantisVulcanMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:AtlantisVulcanMod.png",
-      "icon": "images/mods/icons/wiki/AtlantisVulcan.png"
+      "icon": "images/mods/icons/wiki/AtlantisVulcan.png",
+      "rarity": "Uncommon"
     },
     "atomic-fallout": {
       "id": "atomic-fallout",
@@ -105235,7 +105480,8 @@
       ],
       "image": "images/mods/mod-BattleForgeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BattleForgeMod.png",
-      "icon": "images/mods/icons/wiki/BattleForge.png"
+      "icon": "images/mods/icons/wiki/BattleForge.png",
+      "rarity": "Uncommon"
     },
     "battle-stations": {
       "id": "battle-stations",
@@ -105278,7 +105524,8 @@
       ],
       "image": "images/mods/mod-BattleStationsMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BattleStationsMod.png",
-      "icon": "images/mods/icons/wiki/BattleStations.png"
+      "icon": "images/mods/icons/wiki/BattleStations.png",
+      "rarity": "Uncommon"
     },
     "beguiling-lantern": {
       "id": "beguiling-lantern",
@@ -105783,7 +106030,8 @@
       ],
       "image": "images/mods/mod-BitingPiranhaMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BitingPiranhaMod.png",
-      "icon": "images/mods/icons/wiki/BitingPiranha.png"
+      "icon": "images/mods/icons/wiki/BitingPiranha.png",
+      "rarity": "Uncommon"
     },
     "blackout-pulse": {
       "id": "blackout-pulse",
@@ -105836,7 +106084,8 @@
       ],
       "image": "images/mods/mod-BlackoutPulseMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BlackoutPulseMod.png",
-      "icon": "images/mods/icons/wiki/BlackoutPulse.png"
+      "icon": "images/mods/icons/wiki/BlackoutPulse.png",
+      "rarity": "Rare"
     },
     "blade-of-truth": {
       "id": "blade-of-truth",
@@ -105939,9 +106188,10 @@
         null,
         "Stance: Project fierce Shadow Clones of Ash upon groups of distant enemies. Join the fray using Teleport. The Shadow Clones can be upgraded with mods."
       ],
-      "image": "images/placeholder.svg",
+      "image": "images/mods/mod-BladeStormStanceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BladeStormStanceMod.png",
-      "icon": "images/mods/icons/wiki/BladeStormModx256.png"
+      "icon": "images/mods/icons/wiki/BladeStormModx256.png",
+      "rarity": "Common"
     },
     "bladed-rounds": {
       "id": "bladed-rounds",
@@ -106431,7 +106681,8 @@
       ],
       "image": "images/mods/mod-BleedingWillowMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BleedingWillowMod.png",
-      "icon": "images/mods/icons/wiki/BleedingWillow.png"
+      "icon": "images/mods/icons/wiki/BleedingWillow.png",
+      "rarity": "Rare"
     },
     "blending-talons": {
       "id": "blending-talons",
@@ -106513,7 +106764,8 @@
       ],
       "image": "images/mods/mod-BlindJusticeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BlindJusticeMod.png",
-      "icon": "images/mods/icons/wiki/BlindJustice.png"
+      "icon": "images/mods/icons/wiki/BlindJustice.png",
+      "rarity": "Uncommon"
     },
     "blind-rage": {
       "id": "blind-rage",
@@ -107760,7 +108012,8 @@
       ],
       "image": "images/mods/mod-BreachQuantaMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BreachQuantaMod.png",
-      "icon": "images/mods/icons/wiki/BreachQuanta.png"
+      "icon": "images/mods/icons/wiki/BreachQuanta.png",
+      "rarity": "Common"
     },
     "brief-respite": {
       "id": "brief-respite",
@@ -108033,7 +108286,8 @@
       ],
       "image": "images/mods/mod-BrutalTideMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BrutalTideMod.png",
-      "icon": "images/mods/icons/wiki/BrutalTide.png"
+      "icon": "images/mods/icons/wiki/BrutalTide.png",
+      "rarity": "Rare"
     },
     "brute-conditioning": {
       "id": "brute-conditioning",
@@ -108192,7 +108446,8 @@
       ],
       "image": "images/mods/mod-BulletDanceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BulletDanceMod.png",
-      "icon": "images/mods/icons/wiki/BulletDance.png"
+      "icon": "images/mods/icons/wiki/BulletDance.png",
+      "rarity": "Rare"
     },
     "burdened-magazine": {
       "id": "burdened-magazine",
@@ -108553,7 +108808,8 @@
       ],
       "image": "images/mods/mod-BurningWaspMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BurningWaspMod.png",
-      "icon": "images/mods/icons/wiki/BurningWasp.png"
+      "icon": "images/mods/icons/wiki/BurningWasp.png",
+      "rarity": "Uncommon"
     },
     "bursting-mass": {
       "id": "bursting-mass",
@@ -108641,7 +108897,8 @@
       ],
       "image": "images/mods/mod-Butcher-sRevelryMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:Butcher'sRevelryMod.png",
-      "icon": "images/mods/icons/wiki/Butcher_sRevelry.png"
+      "icon": "images/mods/icons/wiki/Butcher_sRevelry.png",
+      "rarity": "Rare"
     },
     "buzz-kill": {
       "id": "buzz-kill",
@@ -108760,7 +109017,8 @@
       ],
       "image": "images/mods/mod-ByteRyteMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ByteRyteMod.png",
-      "icon": "images/mods/icons/wiki/ByteRyte.png"
+      "icon": "images/mods/icons/wiki/ByteRyte.png",
+      "rarity": "Rare"
     },
     "calculated-redirection": {
       "id": "calculated-redirection",
@@ -109339,7 +109597,8 @@
       ],
       "image": "images/mods/mod-CarvingMantisMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CarvingMantisMod.png",
-      "icon": "images/mods/icons/wiki/CarvingMantis.png"
+      "icon": "images/mods/icons/wiki/CarvingMantis.png",
+      "rarity": "Rare"
     },
     "cat-s-eye": {
       "id": "cat-s-eye",
@@ -109763,7 +110022,8 @@
       ],
       "image": "images/mods/mod-CelestialNightfallMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CelestialNightfallMod.png",
-      "icon": "images/mods/icons/wiki/CelestialNightfall.png"
+      "icon": "images/mods/icons/wiki/CelestialNightfall.png",
+      "rarity": "Uncommon"
     },
     "celestial-stomp": {
       "id": "celestial-stomp",
@@ -110637,7 +110897,8 @@
       ],
       "image": "images/mods/mod-ClashingForestMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ClashingForestMod.png",
-      "icon": "images/mods/icons/wiki/ClashingForest.png"
+      "icon": "images/mods/icons/wiki/ClashingForest.png",
+      "rarity": "Uncommon"
     },
     "cleanse-corpus": {
       "id": "cleanse-corpus",
@@ -111091,7 +111352,8 @@
       ],
       "image": "images/mods/mod-CleavingWhirlwindMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CleavingWhirlwindMod.png",
-      "icon": "images/mods/icons/wiki/CleavingWhirlwind.png"
+      "icon": "images/mods/icons/wiki/CleavingWhirlwind.png",
+      "rarity": "Rare"
     },
     "clip-delegation": {
       "id": "clip-delegation",
@@ -111263,7 +111525,8 @@
       ],
       "image": "images/mods/mod-CoilingViperMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CoilingViperMod.png",
-      "icon": "images/mods/icons/wiki/CoilingViper.png"
+      "icon": "images/mods/icons/wiki/CoilingViper.png",
+      "rarity": "Rare"
     },
     "cold-arrival": {
       "id": "cold-arrival",
@@ -112044,7 +112307,8 @@
       ],
       "image": "images/mods/mod-ComputerCopMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ComputerCopMod.png",
-      "icon": "images/mods/icons/wiki/ComputerCop.png"
+      "icon": "images/mods/icons/wiki/ComputerCop.png",
+      "rarity": "Rare"
     },
     "concealed-explosives": {
       "id": "concealed-explosives",
@@ -112541,7 +112805,8 @@
       ],
       "image": "images/mods/mod-ConicNozzleMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ConicNozzleMod.png",
-      "icon": "images/mods/icons/wiki/ConicNozzle.png"
+      "icon": "images/mods/icons/wiki/ConicNozzle.png",
+      "rarity": "Rare"
     },
     "constitution": {
       "id": "constitution",
@@ -113290,7 +113555,8 @@
       ],
       "image": "images/mods/mod-CorrodingBarrageMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CorrodingBarrageMod.png",
-      "icon": "images/mods/icons/wiki/CorrodingBarrage.png"
+      "icon": "images/mods/icons/wiki/CorrodingBarrage.png",
+      "rarity": "Rare"
     },
     "corrosive-projection": {
       "id": "corrosive-projection",
@@ -113607,7 +113873,8 @@
       ],
       "image": "images/mods/mod-CountermeasuresMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CountermeasuresMod.png",
-      "icon": "images/mods/icons/wiki/Countermeasures.png"
+      "icon": "images/mods/icons/wiki/Countermeasures.png",
+      "rarity": "Common"
     },
     "counterweight": {
       "id": "counterweight",
@@ -113927,7 +114194,8 @@
       ],
       "image": "images/mods/mod-CrashingHavocMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CrashingHavocMod.png",
-      "icon": "images/mods/icons/wiki/CrashingHavoc.png"
+      "icon": "images/mods/icons/wiki/CrashingHavoc.png",
+      "rarity": "Uncommon"
     },
     "crashing-timber": {
       "id": "crashing-timber",
@@ -113968,7 +114236,8 @@
       ],
       "image": "images/mods/mod-CrashingTimberMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CrashingTimberMod.png",
-      "icon": "images/mods/icons/wiki/CrashingTimber.png"
+      "icon": "images/mods/icons/wiki/CrashingTimber.png",
+      "rarity": "Uncommon"
     },
     "creeping-bullseye": {
       "id": "creeping-bullseye",
@@ -114244,7 +114513,8 @@
       ],
       "image": "images/mods/mod-CrimsonDervishMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CrimsonDervishMod.png",
-      "icon": "images/mods/icons/wiki/CrimsonDervish.png"
+      "icon": "images/mods/icons/wiki/CrimsonDervish.png",
+      "rarity": "Rare"
     },
     "crimson-fugue": {
       "id": "crimson-fugue",
@@ -114297,7 +114567,8 @@
       ],
       "image": "images/mods/mod-CrimsonFugueMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CrimsonFugueMod.png",
-      "icon": "images/mods/icons/wiki/CrimsonFugue.png"
+      "icon": "images/mods/icons/wiki/CrimsonFugue.png",
+      "rarity": "Rare"
     },
     "critical-deceleration": {
       "id": "critical-deceleration",
@@ -114857,7 +115128,8 @@
       ],
       "image": "images/mods/mod-CrossingSnakesMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CrossingSnakesMod.png",
-      "icon": "images/mods/icons/wiki/CrossingSnakes.png"
+      "icon": "images/mods/icons/wiki/CrossingSnakes.png",
+      "rarity": "Rare"
     },
     "crowd-dispersion": {
       "id": "crowd-dispersion",
@@ -114955,7 +115227,8 @@
       ],
       "image": "images/mods/mod-CruisingSpeedMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CruisingSpeedMod.png",
-      "icon": "images/mods/icons/wiki/CruisingSpeed.png"
+      "icon": "images/mods/icons/wiki/CruisingSpeed.png",
+      "rarity": "Uncommon"
     },
     "crushing-ruin": {
       "id": "crushing-ruin",
@@ -114996,7 +115269,8 @@
       ],
       "image": "images/mods/mod-CrushingRuinMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CrushingRuinMod.png",
-      "icon": "images/mods/icons/wiki/CrushingRuin.png"
+      "icon": "images/mods/icons/wiki/CrushingRuin.png",
+      "rarity": "Rare"
     },
     "cryo-coating": {
       "id": "cryo-coating",
@@ -115251,7 +115525,8 @@
       ],
       "image": "images/mods/mod-CunningAspectMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CunningAspectMod.png",
-      "icon": "images/mods/icons/wiki/CunningAspect.png"
+      "icon": "images/mods/icons/wiki/CunningAspect.png",
+      "rarity": "Uncommon"
     },
     "cunning-drift": {
       "id": "cunning-drift",
@@ -115335,7 +115610,8 @@
       ],
       "image": "images/mods/mod-CurativeUndertowMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CurativeUndertowMod.png",
-      "icon": "images/mods/icons/wiki/CurativeUndertow.png"
+      "icon": "images/mods/icons/wiki/CurativeUndertow.png",
+      "rarity": "Rare"
     },
     "cutting-edge": {
       "id": "cutting-edge",
@@ -115491,7 +115767,8 @@
       ],
       "image": "images/mods/mod-CycloneKrakenMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CycloneKrakenMod.png",
-      "icon": "images/mods/icons/wiki/CycloneKraken.png"
+      "icon": "images/mods/icons/wiki/CycloneKraken.png",
+      "rarity": "Rare"
     },
     "da-ren": {
       "id": "da-ren",
@@ -116012,7 +116289,8 @@
       ],
       "image": "images/mods/mod-DeathBlossomMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:DeathBlossomMod.png",
-      "icon": "images/mods/icons/wiki/DeathBlossom.png"
+      "icon": "images/mods/icons/wiki/DeathBlossom.png",
+      "rarity": "Rare"
     },
     "deceptive-bond": {
       "id": "deceptive-bond",
@@ -116096,7 +116374,8 @@
       ],
       "image": "images/mods/mod-DecisiveJudgementMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:DecisiveJudgementMod.png",
-      "icon": "images/mods/icons/wiki/DecisiveJudgement.png"
+      "icon": "images/mods/icons/wiki/DecisiveJudgement.png",
+      "rarity": "Rare"
     },
     "deep-freeze": {
       "id": "deep-freeze",
@@ -116221,7 +116500,8 @@
       ],
       "image": "images/mods/mod-DefensiveFireMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:DefensiveFireMod.png",
-      "icon": "images/mods/icons/wiki/DefensiveFire.png"
+      "icon": "images/mods/icons/wiki/DefensiveFire.png",
+      "rarity": "Rare"
     },
     "defiled-reckoning": {
       "id": "defiled-reckoning",
@@ -116303,7 +116583,8 @@
       ],
       "image": "images/mods/mod-DefiledSnapdragonMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:DefiledSnapdragonMod.png",
-      "icon": "images/mods/icons/wiki/DefiledSnapdragon.png"
+      "icon": "images/mods/icons/wiki/DefiledSnapdragon.png",
+      "rarity": "Rare"
     },
     "deft-tempo": {
       "id": "deft-tempo",
@@ -116579,7 +116860,8 @@
       ],
       "image": "images/mods/mod-DetectVulnerabilityMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:DetectVulnerabilityMod.png",
-      "icon": "images/mods/icons/wiki/DetectVulnerability.png"
+      "icon": "images/mods/icons/wiki/DetectVulnerability.png",
+      "rarity": "Rare"
     },
     "diamond-skin": {
       "id": "diamond-skin",
@@ -117278,7 +117560,8 @@
       ],
       "image": "images/mods/mod-DividingBladesMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:DividingBladesMod.png",
-      "icon": "images/mods/icons/wiki/DividingBlades.png"
+      "icon": "images/mods/icons/wiki/DividingBlades.png",
+      "rarity": "Uncommon"
     },
     "dizzying-rounds": {
       "id": "dizzying-rounds",
@@ -117891,7 +118174,8 @@
       ],
       "image": "images/mods/mod-Drive-DusterMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:Drive-DusterMod.png",
-      "icon": "images/mods/icons/wiki/Drive-Duster.png"
+      "icon": "images/mods/icons/wiki/Drive-Duster.png",
+      "rarity": "Rare"
     },
     "dual-rounds": {
       "id": "dual-rounds",
@@ -118675,7 +118959,8 @@
       ],
       "image": "images/mods/mod-EleventhStormMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:EleventhStormMod.png",
-      "icon": "images/mods/icons/wiki/EleventhStorm.png"
+      "icon": "images/mods/icons/wiki/EleventhStorm.png",
+      "rarity": "Uncommon"
     },
     "elusive-posture": {
       "id": "elusive-posture",
@@ -120698,7 +120983,8 @@
       ],
       "image": "images/mods/mod-ExaltedBladeStanceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ExaltedBladeStanceMod.png",
-      "icon": "images/mods/icons/wiki/ExaltedBladeModx256.png"
+      "icon": "images/mods/icons/wiki/ExaltedBladeModx256.png",
+      "rarity": "Common"
     },
     "eximus-advantage": {
       "id": "eximus-advantage",
@@ -121455,7 +121741,8 @@
       ],
       "image": "images/mods/mod-RazorwingMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RazorwingMod.png",
-      "icon": "images/mods/icons/wiki/RazorwingModx256.png"
+      "icon": "images/mods/icons/wiki/RazorwingModx256.png",
+      "rarity": "Common"
     },
     "failsafe": {
       "id": "failsafe",
@@ -121609,7 +121896,8 @@
       ],
       "image": "images/mods/mod-FassMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:FassMod.png",
-      "icon": "images/mods/icons/wiki/Fass.png"
+      "icon": "images/mods/icons/wiki/Fass.png",
+      "rarity": "Rare"
     },
     "fass-canticle": {
       "id": "fass-canticle",
@@ -121936,7 +122224,8 @@
       ],
       "image": "images/mods/mod-FatalTeleportMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:FatalTeleportMod.png",
-      "icon": "images/mods/icons/wiki/FatalTeleport.png"
+      "icon": "images/mods/icons/wiki/FatalTeleport.png",
+      "rarity": "Rare"
     },
     "fateful-truth": {
       "id": "fateful-truth",
@@ -121977,7 +122266,8 @@
       ],
       "image": "images/mods/mod-FatefulTruthMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:FatefulTruthMod.png",
-      "icon": "images/mods/icons/wiki/FatefulTruth.png"
+      "icon": "images/mods/icons/wiki/FatefulTruth.png",
+      "rarity": "Uncommon"
     },
     "fear-sense": {
       "id": "fear-sense",
@@ -122366,7 +122656,8 @@
       ],
       "image": "images/mods/mod-FinalHarbingerMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:FinalHarbingerMod.png",
-      "icon": "images/mods/icons/wiki/FinalHarbinger.png"
+      "icon": "images/mods/icons/wiki/FinalHarbinger.png",
+      "rarity": "Uncommon"
     },
     "final-tap": {
       "id": "final-tap",
@@ -122523,7 +122814,8 @@
       ],
       "image": "images/mods/mod-FireSuppressionMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:FireSuppressionMod.png",
-      "icon": "images/mods/icons/wiki/FireSuppression.png"
+      "icon": "images/mods/icons/wiki/FireSuppression.png",
+      "rarity": "Common"
     },
     "fireball-frenzy": {
       "id": "fireball-frenzy",
@@ -122877,7 +123169,8 @@
       ],
       "image": "images/mods/mod-FlailingBranchMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:FlailingBranchMod.png",
-      "icon": "images/mods/icons/wiki/FlailingBranch.png"
+      "icon": "images/mods/icons/wiki/FlailingBranch.png",
+      "rarity": "Rare"
     },
     "flak-shot": {
       "id": "flak-shot",
@@ -129994,7 +130287,8 @@
       ],
       "image": "images/mods/mod-FlowBurnMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:FlowBurnMod.png",
-      "icon": "images/mods/icons/wiki/FlowBurn.png"
+      "icon": "images/mods/icons/wiki/FlowBurn.png",
+      "rarity": "Uncommon"
     },
     "flux-overdrive": {
       "id": "flux-overdrive",
@@ -130498,7 +130792,8 @@
       ],
       "image": "images/mods/mod-FormUpMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:FormUpMod.png",
-      "icon": "images/mods/icons/wiki/FormUp.png"
+      "icon": "images/mods/icons/wiki/FormUp.png",
+      "rarity": "Uncommon"
     },
     "fortifying-fire": {
       "id": "fortifying-fire",
@@ -130541,7 +130836,8 @@
       ],
       "image": "images/mods/mod-FortifyingFireMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:FortifyingFireMod.png",
-      "icon": "images/mods/icons/wiki/FortifyingFire.png"
+      "icon": "images/mods/icons/wiki/FortifyingFire.png",
+      "rarity": "Rare"
     },
     "fortitude": {
       "id": "fortitude",
@@ -130635,7 +130931,8 @@
       ],
       "image": "images/mods/mod-ForwardArtilleryMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ForwardArtilleryMod.png",
-      "icon": "images/mods/icons/wiki/ForwardArtillery.png"
+      "icon": "images/mods/icons/wiki/ForwardArtillery.png",
+      "rarity": "Rare"
     },
     "four-riders": {
       "id": "four-riders",
@@ -130676,7 +130973,8 @@
       ],
       "image": "images/mods/mod-FourRidersMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:FourRidersMod.png",
-      "icon": "images/mods/icons/wiki/FourRiders.png"
+      "icon": "images/mods/icons/wiki/FourRiders.png",
+      "rarity": "Rare"
     },
     "fracturing-crush": {
       "id": "fracturing-crush",
@@ -130758,7 +131056,8 @@
       ],
       "image": "images/mods/mod-FracturingWindMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:FracturingWindMod.png",
-      "icon": "images/mods/icons/wiki/FracturingWind.png"
+      "icon": "images/mods/icons/wiki/FracturingWind.png",
+      "rarity": "Uncommon"
     },
     "frail-momentum": {
       "id": "frail-momentum",
@@ -131824,7 +132123,9 @@
         "Consumed in the fusion process to power up existing Mods."
       ],
       "image": "images/mods/mod-FusionCoreMod.png",
-      "imageSource": "https://wiki.warframe.com/w/File:FusionCoreMod.png"
+      "imageSource": "https://wiki.warframe.com/w/File:FusionCoreMod.png",
+      "icon": "images/mods/icons/wiki/FusionCore.png",
+      "rarity": "Common\r\nUncommon\r\nRare"
     },
     "gaia-s-tragedy": {
       "id": "gaia-s-tragedy",
@@ -131865,7 +132166,8 @@
       ],
       "image": "images/mods/mod-Gaia-sTragedyMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:Gaia'sTragedyMod.png",
-      "icon": "images/mods/icons/wiki/Gaia_sTragedy.png"
+      "icon": "images/mods/icons/wiki/Gaia_sTragedy.png",
+      "rarity": "Rare"
     },
     "gale-kick": {
       "id": "gale-kick",
@@ -131947,7 +132249,8 @@
       ],
       "image": "images/mods/mod-GaleforceDawnMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:GaleforceDawnMod.png",
-      "icon": "images/mods/icons/wiki/GaleforceDawn.png"
+      "icon": "images/mods/icons/wiki/GaleforceDawn.png",
+      "rarity": "Uncommon"
     },
     "galvanized-acceleration": {
       "id": "galvanized-acceleration",
@@ -133711,7 +134014,8 @@
       ],
       "image": "images/mods/mod-GeminiCrossMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:GeminiCrossMod.png",
-      "icon": "images/mods/icons/wiki/GeminiCross.png"
+      "icon": "images/mods/icons/wiki/GeminiCross.png",
+      "rarity": "Uncommon"
     },
     "ghost": {
       "id": "ghost",
@@ -134394,7 +134698,8 @@
       ],
       "image": "images/mods/mod-GleamingTalonMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:GleamingTalonMod.png",
-      "icon": "images/mods/icons/wiki/GleamingTalon.png"
+      "icon": "images/mods/icons/wiki/GleamingTalon.png",
+      "rarity": "Rare"
     },
     "gnashing-payara": {
       "id": "gnashing-payara",
@@ -134435,7 +134740,8 @@
       ],
       "image": "images/mods/mod-GnashingPayaraMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:GnashingPayaraMod.png",
-      "icon": "images/mods/icons/wiki/GnashingPayara.png"
+      "icon": "images/mods/icons/wiki/GnashingPayara.png",
+      "rarity": "Rare"
     },
     "gorgon-frenzy": {
       "id": "gorgon-frenzy",
@@ -134585,7 +134891,8 @@
       ],
       "image": "images/mods/mod-Granum-sNemesisMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:Granum'sNemesisMod.png",
-      "icon": "images/mods/icons/wiki/Granum_sNemesis.png"
+      "icon": "images/mods/icons/wiki/Granum_sNemesis.png",
+      "rarity": "Rare"
     },
     "greedy-pull": {
       "id": "greedy-pull",
@@ -134667,7 +134974,8 @@
       ],
       "image": "images/mods/mod-GrimFuryMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:GrimFuryMod.png",
-      "icon": "images/mods/icons/wiki/GrimFury.png"
+      "icon": "images/mods/icons/wiki/GrimFury.png",
+      "rarity": "Uncommon"
     },
     "grinloked": {
       "id": "grinloked",
@@ -135637,7 +135945,8 @@
       ],
       "image": "images/mods/mod-HarrowingSpireMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:HarrowingSpireMod.png",
-      "icon": "images/mods/icons/wiki/HarrowingSpire.jpg"
+      "icon": "images/mods/icons/wiki/HarrowingSpire.jpg",
+      "rarity": "Rare"
     },
     "hastened-deflection": {
       "id": "hastened-deflection",
@@ -137026,7 +137335,8 @@
       ],
       "image": "images/mods/mod-HighNoonMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:HighNoonMod.png",
-      "icon": "images/mods/icons/wiki/HighNoon.png"
+      "icon": "images/mods/icons/wiki/HighNoon.png",
+      "rarity": "Rare"
     },
     "high-voltage": {
       "id": "high-voltage",
@@ -137452,7 +137762,8 @@
       ],
       "image": "images/mods/mod-HomingFangMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:HomingFangMod.png",
-      "icon": "images/mods/icons/wiki/HomingFang.png"
+      "icon": "images/mods/icons/wiki/HomingFang.png",
+      "rarity": "Uncommon"
     },
     "hornet-strike": {
       "id": "hornet-strike",
@@ -138586,7 +138897,8 @@
       ],
       "image": "images/mods/mod-HyperstrikeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:HyperstrikeMod.png",
-      "icon": "images/mods/icons/wiki/Hyperstrike.png"
+      "icon": "images/mods/icons/wiki/Hyperstrike.png",
+      "rarity": "Common"
     },
     "hypothermic-shell": {
       "id": "hypothermic-shell",
@@ -138711,7 +139023,8 @@
       ],
       "image": "images/mods/mod-HysteriaStanceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:HysteriaStanceMod.png",
-      "icon": "images/mods/icons/wiki/HysteriaModx256.png"
+      "icon": "images/mods/icons/wiki/HysteriaModx256.png",
+      "rarity": "Common"
     },
     "hysterical-assault": {
       "id": "hysterical-assault",
@@ -139531,7 +139844,8 @@
       ],
       "image": "images/mods/mod-IndomitableMatrixMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:IndomitableMatrixMod.png",
-      "icon": "images/mods/icons/wiki/IndomitableMatrix.png"
+      "icon": "images/mods/icons/wiki/IndomitableMatrix.png",
+      "rarity": "Uncommon"
     },
     "inertia-dampeners": {
       "id": "inertia-dampeners",
@@ -140329,7 +140643,8 @@
       ],
       "image": "images/mods/mod-IntruderStasisMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:IntruderStasisMod.png",
-      "icon": "images/mods/icons/wiki/IntruderStasis.png"
+      "icon": "images/mods/icons/wiki/IntruderStasis.png",
+      "rarity": "Uncommon"
     },
     "investigator": {
       "id": "investigator",
@@ -140417,7 +140732,8 @@
       ],
       "image": "images/mods/mod-IonBurnMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:IonBurnMod.png",
-      "icon": "images/mods/icons/wiki/IonBurn.png"
+      "icon": "images/mods/icons/wiki/IonBurn.png",
+      "rarity": "Common"
     },
     "ion-infusion": {
       "id": "ion-infusion",
@@ -140544,7 +140860,8 @@
       ],
       "image": "images/mods/mod-IronPhoenixMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:IronPhoenixMod.png",
-      "icon": "images/mods/icons/wiki/IronPhoenix.png"
+      "icon": "images/mods/icons/wiki/IronPhoenix.png",
+      "rarity": "Rare"
     },
     "iron-shrapnel": {
       "id": "iron-shrapnel",
@@ -140712,7 +141029,8 @@
       ],
       "image": "images/mods/mod-IroncladMatrixMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:IroncladMatrixMod.png",
-      "icon": "images/mods/icons/wiki/IroncladMatrix.png"
+      "icon": "images/mods/icons/wiki/IroncladMatrix.png",
+      "rarity": "Uncommon"
     },
     "irradiating-disarm": {
       "id": "irradiating-disarm",
@@ -140914,7 +141232,9 @@
         "Corporeal laws are unwrit\r\n\r\nAs suns and love retreat"
       ],
       "image": "images/mods/mod-JahuMod.png",
-      "imageSource": "https://wiki.warframe.com/w/File:JahuMod.png"
+      "imageSource": "https://wiki.warframe.com/w/File:JahuMod.png",
+      "icon": "images/mods/icons/wiki/Jahu.png",
+      "rarity": "Rare"
     },
     "jahu-canticle": {
       "id": "jahu-canticle",
@@ -141596,7 +141916,8 @@
       ],
       "image": "images/mods/mod-Keep-CleanMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:Keep-CleanMod.png",
-      "icon": "images/mods/icons/wiki/Keep-Clean.png"
+      "icon": "images/mods/icons/wiki/Keep-Clean.png",
+      "rarity": "Rare"
     },
     "khra": {
       "id": "khra",
@@ -141634,7 +141955,9 @@
         "To cosmic forms from tangent planes\r\n\r\nWe end as we began"
       ],
       "image": "images/mods/mod-KhraMod.png",
-      "imageSource": "https://wiki.warframe.com/w/File:KhraMod.png"
+      "imageSource": "https://wiki.warframe.com/w/File:KhraMod.png",
+      "icon": "images/mods/icons/wiki/Khra.png",
+      "rarity": "Rare"
     },
     "khra-canticle": {
       "id": "khra-canticle",
@@ -142063,9 +142386,10 @@
         null,
         "Stance: Bash enemies with an explosive sliding punch, repeat up to three times for a combo attack. Each hit in the three-punch combo increases the radius of the attack. Energy cost is reduced with each hit of Landslide. Install mods on the Landslide Fists to boost stats."
       ],
-      "image": "images/placeholder.svg",
+      "image": "images/mods/mod-LandslideStanceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:LandslideStanceMod.png",
-      "icon": "images/mods/icons/wiki/LandslideModx256.png"
+      "icon": "images/mods/icons/wiki/LandslideModx256.png",
+      "rarity": "Common"
     },
     "larva-burst": {
       "id": "larva-burst",
@@ -142229,7 +142553,8 @@
       ],
       "image": "images/mods/mod-LashingCoilMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:LashingCoilMod.png",
-      "icon": "images/mods/icons/wiki/LashingCoil.png"
+      "icon": "images/mods/icons/wiki/LashingCoil.png",
+      "rarity": "Uncommon"
     },
     "lashta-vak": {
       "id": "lashta-vak",
@@ -142315,7 +142640,8 @@
       ],
       "image": "images/mods/mod-LastHeraldMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:LastHeraldMod.png",
-      "icon": "images/mods/icons/wiki/LastHerald.png"
+      "icon": "images/mods/icons/wiki/LastHerald.png",
+      "rarity": "Uncommon"
     },
     "lasting-covenant": {
       "id": "lasting-covenant",
@@ -142615,7 +142941,8 @@
       ],
       "image": "images/mods/mod-LegendaryCoreMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:LegendaryCoreMod.png",
-      "icon": "images/mods/icons/wiki/LegendaryCore.png"
+      "icon": "images/mods/icons/wiki/LegendaryCore.png",
+      "rarity": "Legendary"
     },
     "lethal-momentum": {
       "id": "lethal-momentum",
@@ -143695,7 +144022,9 @@
         "From brooding gulfs are we beheld\r\n\r\nBy that which bears no name"
       ],
       "image": "images/mods/mod-LohkMod.png",
-      "imageSource": "https://wiki.warframe.com/w/File:LohkMod.png"
+      "imageSource": "https://wiki.warframe.com/w/File:LohkMod.png",
+      "icon": "images/mods/icons/wiki/Lohk.png",
+      "rarity": "Rare"
     },
     "lohk-canticle": {
       "id": "lohk-canticle",
@@ -144567,7 +144896,8 @@
       ],
       "image": "images/mods/mod-MaduraiTransmuteCoreMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:MaduraiTransmuteCoreMod.png",
-      "icon": "images/mods/icons/wiki/MaduraiTransmuteCore.png"
+      "icon": "images/mods/icons/wiki/MaduraiTransmuteCore.png",
+      "rarity": "Rare"
     },
     "mafic-rain": {
       "id": "mafic-rain",
@@ -144608,7 +144938,8 @@
       ],
       "image": "images/mods/mod-MaficRainMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:MaficRainMod.png",
-      "icon": "images/mods/icons/wiki/MaficRain.png"
+      "icon": "images/mods/icons/wiki/MaficRain.png",
+      "rarity": "Uncommon"
     },
     "mag-locks": {
       "id": "mag-locks",
@@ -144862,7 +145193,8 @@
       ],
       "image": "images/mods/mod-MaglevMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:MaglevMod.png",
-      "icon": "images/mods/icons/wiki/Maglev.png"
+      "icon": "images/mods/icons/wiki/Maglev.png",
+      "rarity": "Uncommon"
     },
     "magma-chamber": {
       "id": "magma-chamber",
@@ -146045,7 +146377,8 @@
       ],
       "image": "images/mods/mod-MaliciousRaptorMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:MaliciousRaptorMod.png",
-      "icon": "images/mods/icons/wiki/MaliciousRaptor.png"
+      "icon": "images/mods/icons/wiki/MaliciousRaptor.png",
+      "rarity": "Rare"
     },
     "malignant-force": {
       "id": "malignant-force",
@@ -147396,7 +147729,8 @@
       ],
       "image": "images/mods/mod-MeleeProwessMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:MeleeProwessMod.png",
-      "icon": "images/mods/icons/wiki/MeleeProwess.png"
+      "icon": "images/mods/icons/wiki/MeleeProwess.png",
+      "rarity": "Common"
     },
     "mending-shot": {
       "id": "mending-shot",
@@ -147533,7 +147867,8 @@
       ],
       "image": "images/mods/mod-Mentor-sLegacyMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:Mentor'sLegacyMod.png",
-      "icon": "images/mods/icons/wiki/Mentor_sLegacy.png"
+      "icon": "images/mods/icons/wiki/Mentor_sLegacy.png",
+      "rarity": "Uncommon"
     },
     "merciless-gunfight": {
       "id": "merciless-gunfight",
@@ -149015,7 +149350,8 @@
       ],
       "image": "images/mods/mod-Mountain-sEdgeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:Mountain'sEdgeMod.png",
-      "icon": "images/mods/icons/wiki/Mountain_sEdge.png"
+      "icon": "images/mods/icons/wiki/Mountain_sEdge.png",
+      "rarity": "Uncommon"
     },
     "munitions-vortex": {
       "id": "munitions-vortex",
@@ -149058,7 +149394,8 @@
       ],
       "image": "images/mods/mod-MunitionsVortexMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:MunitionsVortexMod.png",
-      "icon": "images/mods/icons/wiki/MunitionsVortex.png"
+      "icon": "images/mods/icons/wiki/MunitionsVortex.png",
+      "rarity": "Uncommon"
     },
     "muzzle-flash": {
       "id": "muzzle-flash",
@@ -149308,7 +149645,8 @@
       ],
       "image": "images/mods/mod-NaramonTransmuteCoreMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:NaramonTransmuteCoreMod.png",
-      "icon": "images/mods/icons/wiki/NaramonTransmuteCore.png"
+      "icon": "images/mods/icons/wiki/NaramonTransmuteCore.png",
+      "rarity": "Rare"
     },
     "narrow-barrel": {
       "id": "narrow-barrel",
@@ -150960,7 +151298,8 @@
       ],
       "image": "images/mods/mod-NegationSwarmMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:NegationSwarmMod.png",
-      "icon": "images/mods/icons/wiki/NegationSwarm.png"
+      "icon": "images/mods/icons/wiki/NegationSwarm.png",
+      "rarity": "Rare"
     },
     "netra": {
       "id": "netra",
@@ -150998,7 +151337,9 @@
         "Carrion hordes trill their profane\r\n\r\nAccord with eldritch plans"
       ],
       "image": "images/mods/mod-NetraMod.png",
-      "imageSource": "https://wiki.warframe.com/w/File:NetraMod.png"
+      "imageSource": "https://wiki.warframe.com/w/File:NetraMod.png",
+      "icon": "images/mods/icons/wiki/Netra.png",
+      "rarity": "Rare"
     },
     "netra-invocation": {
       "id": "netra-invocation",
@@ -151679,7 +152020,8 @@
       ],
       "image": "images/mods/mod-NobleCadenceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:NobleCadenceMod.png",
-      "icon": "images/mods/icons/wiki/NobleCadence.png"
+      "icon": "images/mods/icons/wiki/NobleCadence.png",
+      "rarity": "Uncommon"
     },
     "noctua-swarm": {
       "id": "noctua-swarm",
@@ -152020,7 +152362,8 @@
       ],
       "image": "images/mods/mod-OnslaughtMatrixMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:OnslaughtMatrixMod.png",
-      "icon": "images/mods/icons/wiki/OnslaughtMatrix.png"
+      "icon": "images/mods/icons/wiki/OnslaughtMatrix.png",
+      "rarity": "Uncommon"
     },
     "opportunity-s-reach": {
       "id": "opportunity-s-reach",
@@ -152107,7 +152450,8 @@
       ],
       "image": "images/mods/mod-OrdnanceCheapShotMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:OrdnanceCheapShotMod.png",
-      "icon": "images/mods/icons/wiki/OrdnanceCheapShot.png"
+      "icon": "images/mods/icons/wiki/OrdnanceCheapShot.png",
+      "rarity": "Rare"
     },
     "ordnance-velocity": {
       "id": "ordnance-velocity",
@@ -152150,7 +152494,8 @@
       ],
       "image": "images/mods/mod-OrdnanceVelocityMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:OrdnanceVelocityMod.png",
-      "icon": "images/mods/icons/wiki/OrdnanceVelocity.png"
+      "icon": "images/mods/icons/wiki/OrdnanceVelocity.png",
+      "rarity": "Rare"
     },
     "ore-gaze": {
       "id": "ore-gaze",
@@ -152317,7 +152662,8 @@
       ],
       "image": "images/mods/mod-OrgoneTuningMatrixMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:OrgoneTuningMatrixMod.png",
-      "icon": "images/mods/icons/wiki/OrgoneTuningMatrix.png"
+      "icon": "images/mods/icons/wiki/OrgoneTuningMatrix.png",
+      "rarity": "Uncommon"
     },
     "oull": {
       "id": "oull",
@@ -152356,7 +152702,8 @@
       ],
       "image": "images/mods/mod-OullMod.gif",
       "imageSource": "https://wiki.warframe.com/w/File:OullMod.gif",
-      "icon": "images/mods/icons/wiki/Oull.png"
+      "icon": "images/mods/icons/wiki/Oull.png",
+      "rarity": "Rare"
     },
     "out-of-sight": {
       "id": "out-of-sight",
@@ -152567,7 +152914,8 @@
       ],
       "image": "images/mods/mod-OverloaderMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:OverloaderMod.png",
-      "icon": "images/mods/icons/wiki/Overloader.png"
+      "icon": "images/mods/icons/wiki/Overloader.png",
+      "rarity": "Common"
     },
     "overpressured-rounds": {
       "id": "overpressured-rounds",
@@ -153111,7 +153459,8 @@
       ],
       "image": "images/mods/mod-ParryMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ParryMod.png",
-      "icon": "images/mods/icons/wiki/Parry.png"
+      "icon": "images/mods/icons/wiki/Parry.png",
+      "rarity": "Common"
     },
     "particle-ram": {
       "id": "particle-ram",
@@ -153164,7 +153513,8 @@
       ],
       "image": "images/mods/mod-ParticleRamMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ParticleRamMod.png",
-      "icon": "images/mods/icons/wiki/ParticleRam.png"
+      "icon": "images/mods/icons/wiki/ParticleRam.png",
+      "rarity": "Rare"
     },
     "partitioned-mallet": {
       "id": "partitioned-mallet",
@@ -153519,7 +153869,8 @@
       ],
       "image": "images/mods/mod-PeculiarBloomMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:PeculiarBloomMod.png",
-      "icon": "images/mods/icons/wiki/PeculiarBloom.png"
+      "icon": "images/mods/icons/wiki/PeculiarBloom.png",
+      "rarity": "Uncommon"
     },
     "peculiar-end": {
       "id": "peculiar-end",
@@ -153846,7 +154197,8 @@
       ],
       "image": "images/mods/mod-PhoenixBlazeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:PhoenixBlazeMod.png",
-      "icon": "images/mods/icons/wiki/PhoenixBlaze.png"
+      "icon": "images/mods/icons/wiki/PhoenixBlaze.png",
+      "rarity": "Uncommon"
     },
     "phoenix-renewal": {
       "id": "phoenix-renewal",
@@ -154174,7 +154526,8 @@
       ],
       "image": "images/mods/mod-PiercingFuryMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:PiercingFuryMod.png",
-      "icon": "images/mods/icons/wiki/PiercingFury.png"
+      "icon": "images/mods/icons/wiki/PiercingFury.png",
+      "rarity": "Uncommon"
     },
     "piercing-hit": {
       "id": "piercing-hit",
@@ -154580,7 +154933,8 @@
       ],
       "image": "images/mods/mod-PinnaclePackEquilibriumMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:PinnaclePackEquilibriumMod.png",
-      "icon": "images/mods/icons/wiki/Equilibrium.png"
+      "icon": "images/mods/icons/wiki/Equilibrium.png",
+      "rarity": "Uncommon"
     },
     "pistol-acuity": {
       "id": "pistol-acuity",
@@ -154836,7 +155190,8 @@
       ],
       "image": "images/mods/mod-PistolAmmoMutationMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:PistolAmmoMutationMod.png",
-      "icon": "images/mods/icons/wiki/PistolAmmoMutation.png"
+      "icon": "images/mods/icons/wiki/PistolAmmoMutation.png",
+      "rarity": "Rare"
     },
     "pistol-amp": {
       "id": "pistol-amp",
@@ -155492,7 +155847,8 @@
       ],
       "image": "images/mods/mod-PointedWindMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:PointedWindMod.png",
-      "icon": "images/mods/icons/wiki/PointedWind.png"
+      "icon": "images/mods/icons/wiki/PointedWind.png",
+      "rarity": "Rare"
     },
     "poisonous-sting": {
       "id": "poisonous-sting",
@@ -156385,7 +156741,8 @@
       ],
       "image": "images/mods/mod-PredatorMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:PredatorMod.png",
-      "icon": "images/mods/icons/wiki/Predator.png"
+      "icon": "images/mods/icons/wiki/Predator.png",
+      "rarity": "Uncommon"
     },
     "preparation": {
       "id": "preparation",
@@ -156685,7 +157042,8 @@
       ],
       "image": "images/mods/mod-PrimalFuryStanceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:PrimalFuryStanceMod.png",
-      "icon": "images/mods/icons/wiki/PrimalFuryModx256.png"
+      "icon": "images/mods/icons/wiki/PrimalFuryModx256.png",
+      "rarity": "Rare"
     },
     "primal-rage": {
       "id": "primal-rage",
@@ -164432,7 +164790,8 @@
       ],
       "image": "images/mods/mod-ProtectiveShotsMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ProtectiveShotsMod.png",
-      "icon": "images/mods/icons/wiki/ProtectiveShots.png"
+      "icon": "images/mods/icons/wiki/ProtectiveShots.png",
+      "rarity": "Uncommon"
     },
     "protector-posture": {
       "id": "protector-posture",
@@ -165050,7 +165409,8 @@
       ],
       "image": "images/mods/mod-QuakingHandMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:QuakingHandMod.png",
-      "icon": "images/mods/icons/wiki/QuakingHand.png"
+      "icon": "images/mods/icons/wiki/QuakingHand.png",
+      "rarity": "Uncommon"
     },
     "quasar-drill": {
       "id": "quasar-drill",
@@ -165411,7 +165771,8 @@
       ],
       "image": "images/mods/mod-QuickThinkingMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:QuickThinkingMod.png",
-      "icon": "images/mods/icons/wiki/QuickThinking.png"
+      "icon": "images/mods/icons/wiki/QuickThinking.png",
+      "rarity": "Rare"
     },
     "quickdraw": {
       "id": "quickdraw",
@@ -165606,7 +165967,8 @@
       ],
       "image": "images/mods/mod-QuicklockMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:QuicklockMod.png",
-      "icon": "images/mods/icons/wiki/Quicklock.png"
+      "icon": "images/mods/icons/wiki/Quicklock.png",
+      "rarity": "Common"
     },
     "radiant-finish": {
       "id": "radiant-finish",
@@ -165907,7 +166269,8 @@
       ],
       "image": "images/mods/mod-RaiderMatrixMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RaiderMatrixMod.png",
-      "icon": "images/mods/icons/wiki/RaiderMatrix.png"
+      "icon": "images/mods/icons/wiki/RaiderMatrix.png",
+      "rarity": "Uncommon"
     },
     "rail-guards": {
       "id": "rail-guards",
@@ -166236,7 +166599,8 @@
       ],
       "image": "images/mods/mod-RavenousWraithMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RavenousWraithMod.png",
-      "icon": "images/mods/icons/wiki/RavenousWraith.png"
+      "icon": "images/mods/icons/wiki/RavenousWraith.png",
+      "rarity": "Common"
     },
     "razor-mortar": {
       "id": "razor-mortar",
@@ -166694,7 +167058,8 @@
       ],
       "image": "images/mods/mod-ReapingSpiralMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ReapingSpiralMod.png",
-      "icon": "images/mods/icons/wiki/ReapingSpiral.png"
+      "icon": "images/mods/icons/wiki/ReapingSpiral.png",
+      "rarity": "Rare"
     },
     "reawaken": {
       "id": "reawaken",
@@ -167180,7 +167545,8 @@
       ],
       "image": "images/mods/mod-ReflexCoilMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ReflexCoilMod.png",
-      "icon": "images/mods/icons/wiki/ReflexCoil.png"
+      "icon": "images/mods/icons/wiki/ReflexCoil.png",
+      "rarity": "Uncommon"
     },
     "reflex-denial": {
       "id": "reflex-denial",
@@ -167694,7 +168060,8 @@
       ],
       "image": "images/mods/mod-RendingCraneMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RendingCraneMod.png",
-      "icon": "images/mods/icons/wiki/RendingCrane.png"
+      "icon": "images/mods/icons/wiki/RendingCrane.png",
+      "rarity": "Uncommon"
     },
     "rending-strike": {
       "id": "rending-strike",
@@ -167910,7 +168277,8 @@
       ],
       "image": "images/mods/mod-RendingWindMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RendingWindMod.png",
-      "icon": "images/mods/icons/wiki/RendingWind.png"
+      "icon": "images/mods/icons/wiki/RendingWind.png",
+      "rarity": "Uncommon"
     },
     "repair-dispensary": {
       "id": "repair-dispensary",
@@ -168368,7 +168736,8 @@
       ],
       "image": "images/mods/mod-ResonatingQuakeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ResonatingQuakeMod.png",
-      "icon": "images/mods/icons/wiki/ResonatingQuake.png"
+      "icon": "images/mods/icons/wiki/ResonatingQuake.png",
+      "rarity": "Rare"
     },
     "resourceful-retriever": {
       "id": "resourceful-retriever",
@@ -168744,7 +169113,8 @@
       ],
       "image": "images/mods/mod-RevoReducerMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RevoReducerMod.png",
-      "icon": "images/mods/icons/wiki/RevoReducer.png"
+      "icon": "images/mods/icons/wiki/RevoReducer.png",
+      "rarity": "Rare"
     },
     "rhythm-guard": {
       "id": "rhythm-guard",
@@ -168832,7 +169202,8 @@
       ],
       "image": "images/mods/mod-RifleAmmoMutationMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RifleAmmoMutationMod.png",
-      "icon": "images/mods/icons/wiki/RifleAmmoMutation.png"
+      "icon": "images/mods/icons/wiki/RifleAmmoMutation.png",
+      "rarity": "Rare"
     },
     "rifle-amp": {
       "id": "rifle-amp",
@@ -168993,7 +169364,8 @@
       ],
       "image": "images/mods/mod-RifleAptitudeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RifleAptitudeMod.png",
-      "icon": "images/mods/icons/wiki/RifleAptitude.png"
+      "icon": "images/mods/icons/wiki/RifleAptitude.png",
+      "rarity": "Uncommon"
     },
     "rifle-elementalist": {
       "id": "rifle-elementalist",
@@ -169394,7 +169766,8 @@
       ],
       "image": "images/mods/mod-RimeVaultMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RimeVaultMod.png",
-      "icon": "images/mods/icons/wiki/RimeVault.png"
+      "icon": "images/mods/icons/wiki/RimeVault.png",
+      "rarity": "Rare"
     },
     "ripload": {
       "id": "ripload",
@@ -169437,7 +169810,8 @@
       ],
       "image": "images/mods/mod-RiploadMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RiploadMod.png",
-      "icon": "images/mods/icons/wiki/Ripload.png"
+      "icon": "images/mods/icons/wiki/Ripload.png",
+      "rarity": "Common"
     },
     "ripper-rounds": {
       "id": "ripper-rounds",
@@ -169519,7 +169893,9 @@
         "In luminous space blackened stars\r\n\r\nThey gaze, accuse, deny"
       ],
       "image": "images/mods/mod-RisMod.png",
-      "imageSource": "https://wiki.warframe.com/w/File:RisMod.png"
+      "imageSource": "https://wiki.warframe.com/w/File:RisMod.png",
+      "icon": "images/mods/icons/wiki/Ris.png",
+      "rarity": "Rare"
     },
     "ris-invocation": {
       "id": "ris-invocation",
@@ -169653,7 +170029,8 @@
       ],
       "image": "images/mods/mod-RisingSteelMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RisingSteelMod.png",
-      "icon": "images/mods/icons/wiki/RisingSteel.png"
+      "icon": "images/mods/icons/wiki/RisingSteel.png",
+      "rarity": "Uncommon"
     },
     "rising-storm": {
       "id": "rising-storm",
@@ -171344,7 +171721,8 @@
       ],
       "image": "images/mods/mod-ScanAquaticLifeformsMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ScanAquaticLifeformsMod.png",
-      "icon": "images/mods/icons/wiki/ScanAquaticLifeforms.png"
+      "icon": "images/mods/icons/wiki/ScanAquaticLifeforms.png",
+      "rarity": "Common"
     },
     "scan-matter": {
       "id": "scan-matter",
@@ -171426,7 +171804,8 @@
       ],
       "image": "images/mods/mod-ScarletHurricaneMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ScarletHurricaneMod.png",
-      "icon": "images/mods/icons/wiki/ScarletHurricane.png"
+      "icon": "images/mods/icons/wiki/ScarletHurricane.png",
+      "rarity": "Uncommon"
     },
     "scattered-justice": {
       "id": "scattered-justice",
@@ -171754,7 +172133,8 @@
       ],
       "image": "images/mods/mod-ScourgingWarheadsMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ScourgingWarheadsMod.png",
-      "icon": "images/mods/icons/wiki/ScourgingWarheads.png"
+      "icon": "images/mods/icons/wiki/ScourgingWarheads.png",
+      "rarity": "Uncommon"
     },
     "searing-leap": {
       "id": "searing-leap",
@@ -171787,7 +172167,8 @@
       ],
       "image": "images/mods/mod-SearingLeapMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SearingLeapMod.png",
-      "icon": "images/mods/icons/wiki/SearingLeap.png"
+      "icon": "images/mods/icons/wiki/SearingLeap.png",
+      "rarity": "Rare"
     },
     "searing-steel": {
       "id": "searing-steel",
@@ -171982,7 +172363,8 @@
       ],
       "image": "images/mods/mod-SectionDensityMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SectionDensityMod.png",
-      "icon": "images/mods/icons/wiki/SectionDensity.png"
+      "icon": "images/mods/icons/wiki/SectionDensity.png",
+      "rarity": "Uncommon"
     },
     "security-override": {
       "id": "security-override",
@@ -172162,7 +172544,8 @@
       ],
       "image": "images/mods/mod-SeekerVolleyMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SeekerVolleyMod.png",
-      "icon": "images/mods/icons/wiki/SeekerVolley.png"
+      "icon": "images/mods/icons/wiki/SeekerVolley.png",
+      "rarity": "Uncommon"
     },
     "seeking-force": {
       "id": "seeking-force",
@@ -172479,7 +172862,8 @@
       ],
       "image": "images/mods/mod-SeismicPalmMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SeismicPalmMod.png",
-      "icon": "images/mods/icons/wiki/SeismicPalm.png"
+      "icon": "images/mods/icons/wiki/SeismicPalm.png",
+      "rarity": "Rare"
     },
     "seismic-wave": {
       "id": "seismic-wave",
@@ -172923,7 +173307,8 @@
       ],
       "image": "images/mods/mod-SentientScalpelMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SentientScalpelMod.png",
-      "icon": "images/mods/icons/wiki/SentientScalpel.png"
+      "icon": "images/mods/icons/wiki/SentientScalpel.png",
+      "rarity": "Rare"
     },
     "sentient-surge": {
       "id": "sentient-surge",
@@ -173215,7 +173600,8 @@
       ],
       "image": "images/mods/mod-SereneStormStanceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SereneStormStanceMod.png",
-      "icon": "images/mods/icons/wiki/SereneStorm.png"
+      "icon": "images/mods/icons/wiki/SereneStorm.png",
+      "rarity": "Common"
     },
     "serrated-edges": {
       "id": "serrated-edges",
@@ -173464,7 +173850,8 @@
       ],
       "image": "images/mods/mod-ShadowHarvestMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ShadowHarvestMod.png",
-      "icon": "images/mods/icons/wiki/ShadowHarvest.png"
+      "icon": "images/mods/icons/wiki/ShadowHarvest.png",
+      "rarity": "Uncommon"
     },
     "shadow-haze": {
       "id": "shadow-haze",
@@ -173770,7 +174157,8 @@
       ],
       "image": "images/mods/mod-ShatterBurstMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ShatterBurstMod.png",
-      "icon": "images/mods/icons/wiki/ShatterBurst.png"
+      "icon": "images/mods/icons/wiki/ShatterBurst.png",
+      "rarity": "Common"
     },
     "shattered-lash": {
       "id": "shattered-lash",
@@ -173807,9 +174195,10 @@
         null,
         "Stance: Lash out with stream of shattered glass, or hold for an arcing strike. Stats are boosted by the equipped mods on Shattered Lash."
       ],
-      "image": "images/placeholder.svg",
+      "image": "images/mods/mod-ShatteredLashStanceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ShatteredLashStanceMod.png",
-      "icon": "images/mods/icons/wiki/ShatteredLashModx256.png"
+      "icon": "images/mods/icons/wiki/ShatteredLashModx256.png",
+      "rarity": "Common"
     },
     "shattered-storm": {
       "id": "shattered-storm",
@@ -174002,7 +174391,8 @@
       ],
       "image": "images/mods/mod-ShatteringStormMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ShatteringStormMod.png",
-      "icon": "images/mods/icons/wiki/ShatteringStorm.png"
+      "icon": "images/mods/icons/wiki/ShatteringStorm.png",
+      "rarity": "Uncommon"
     },
     "shell-compression": {
       "id": "shell-compression",
@@ -174559,7 +174949,8 @@
       ],
       "image": "images/mods/mod-ShimmeringBlightMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ShimmeringBlightMod.png",
-      "icon": "images/mods/icons/wiki/ShimmeringBlight.png"
+      "icon": "images/mods/icons/wiki/ShimmeringBlight.png",
+      "rarity": "Uncommon"
     },
     "shivering-contagion": {
       "id": "shivering-contagion",
@@ -175148,7 +175539,8 @@
       ],
       "image": "images/mods/mod-ShotgunAmmoMutationMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ShotgunAmmoMutationMod.png",
-      "icon": "images/mods/icons/wiki/ShotgunAmmoMutation.png"
+      "icon": "images/mods/icons/wiki/ShotgunAmmoMutation.png",
+      "rarity": "Rare"
     },
     "shotgun-amp": {
       "id": "shotgun-amp",
@@ -176364,7 +176756,8 @@
       ],
       "image": "images/mods/mod-SinkingTalonMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SinkingTalonMod.png",
-      "icon": "images/mods/icons/wiki/SinkingTalon.png"
+      "icon": "images/mods/icons/wiki/SinkingTalon.png",
+      "rarity": "Uncommon"
     },
     "skull-shots": {
       "id": "skull-shots",
@@ -176487,7 +176880,8 @@
       ],
       "image": "images/mods/mod-SlicingFeathersMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SlicingFeathersMod.png",
-      "icon": "images/mods/icons/wiki/SlicingFeathers.png"
+      "icon": "images/mods/icons/wiki/SlicingFeathers.png",
+      "rarity": "Rare"
     },
     "slip-magazine": {
       "id": "slip-magazine",
@@ -177195,7 +177589,8 @@
       ],
       "image": "images/mods/mod-SniperAmmoMutationMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SniperAmmoMutationMod.png",
-      "icon": "images/mods/icons/wiki/SniperAmmoMutation.png"
+      "icon": "images/mods/icons/wiki/SniperAmmoMutation.png",
+      "rarity": "Rare"
     },
     "sniper-scavenger": {
       "id": "sniper-scavenger",
@@ -177415,7 +177810,8 @@
       ],
       "image": "images/mods/mod-SoftSafeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SoftSafeMod.png",
-      "icon": "images/mods/icons/wiki/SoftSafe.png"
+      "icon": "images/mods/icons/wiki/SoftSafe.png",
+      "rarity": "Rare"
     },
     "sonic-boost": {
       "id": "sonic-boost",
@@ -177579,7 +177975,8 @@
       ],
       "image": "images/mods/mod-SovereignOutcastMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SovereignOutcastMod.png",
-      "icon": "images/mods/icons/wiki/SovereignOutcast.png"
+      "icon": "images/mods/icons/wiki/SovereignOutcast.png",
+      "rarity": "Rare"
     },
     "spare-parts": {
       "id": "spare-parts",
@@ -178035,7 +178432,8 @@
       ],
       "image": "images/mods/mod-SpinningNeedleMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SpinningNeedleMod.png",
-      "icon": "images/mods/icons/wiki/SpinningNeedle.png"
+      "icon": "images/mods/icons/wiki/SpinningNeedle.png",
+      "rarity": "Rare"
     },
     "split-chamber": {
       "id": "split-chamber",
@@ -178642,7 +179040,8 @@
       ],
       "image": "images/mods/mod-SquadRenewMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SquadRenewMod.png",
-      "icon": "images/mods/icons/wiki/SquadRenew.png"
+      "icon": "images/mods/icons/wiki/SquadRenew.png",
+      "rarity": "Rare"
     },
     "stabilizer": {
       "id": "stabilizer",
@@ -178851,7 +179250,8 @@
       ],
       "image": "images/mods/mod-StalkingFanMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:StalkingFanMod.png",
-      "icon": "images/mods/icons/wiki/StalkingFan.png"
+      "icon": "images/mods/icons/wiki/StalkingFan.png",
+      "rarity": "Rare"
     },
     "stand-ground": {
       "id": "stand-ground",
@@ -178982,7 +179382,8 @@
       ],
       "image": "images/mods/mod-StarDivideMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:StarDivideMod.png",
-      "icon": "images/mods/icons/wiki/StarDivide.png"
+      "icon": "images/mods/icons/wiki/StarDivide.png",
+      "rarity": "Uncommon"
     },
     "stasis-field": {
       "id": "stasis-field",
@@ -179468,7 +179869,8 @@
       ],
       "image": "images/mods/mod-StingingThornMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:StingingThornMod.png",
-      "icon": "images/mods/icons/wiki/StingingThorn.png"
+      "icon": "images/mods/icons/wiki/StingingThorn.png",
+      "rarity": "Rare"
     },
     "stinging-truth": {
       "id": "stinging-truth",
@@ -180455,7 +180857,8 @@
       ],
       "image": "images/mods/mod-SunderingWeaveMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SunderingWeaveMod.png",
-      "icon": "images/mods/icons/wiki/SunderingWeave.png"
+      "icon": "images/mods/icons/wiki/SunderingWeave.png",
+      "rarity": "Uncommon"
     },
     "superior-defenses": {
       "id": "superior-defenses",
@@ -180539,7 +180942,8 @@
       ],
       "image": "images/mods/mod-SuppressMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SuppressMod.png",
-      "icon": "images/mods/icons/wiki/Suppress.png"
+      "icon": "images/mods/icons/wiki/Suppress.png",
+      "rarity": "Common"
     },
     "sure-footed": {
       "id": "sure-footed",
@@ -180667,7 +181071,8 @@
       ],
       "image": "images/mods/mod-SureShotMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SureShotMod.png",
-      "icon": "images/mods/icons/wiki/SureShot.png"
+      "icon": "images/mods/icons/wiki/SureShot.png",
+      "rarity": "Uncommon"
     },
     "surging-blades": {
       "id": "surging-blades",
@@ -181163,7 +181568,8 @@
       ],
       "image": "images/mods/mod-SwirlingTigerMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SwirlingTigerMod.png",
-      "icon": "images/mods/icons/wiki/SwirlingTiger.png"
+      "icon": "images/mods/icons/wiki/SwirlingTiger.png",
+      "rarity": "Uncommon"
     },
     "swooping-falcon": {
       "id": "swooping-falcon",
@@ -181204,7 +181610,8 @@
       ],
       "image": "images/mods/mod-SwoopingFalconMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:SwoopingFalconMod.png",
-      "icon": "images/mods/icons/wiki/SwoopingFalcon.png"
+      "icon": "images/mods/icons/wiki/SwoopingFalcon.png",
+      "rarity": "Rare"
     },
     "sword-alone": {
       "id": "sword-alone",
@@ -181861,7 +182268,8 @@
       ],
       "image": "images/mods/mod-TaintedHydraMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:TaintedHydraMod.png",
-      "icon": "images/mods/icons/wiki/TaintedHydra.png"
+      "icon": "images/mods/icons/wiki/TaintedHydra.png",
+      "rarity": "Uncommon"
     },
     "tainted-mag": {
       "id": "tainted-mag",
@@ -183095,7 +183503,8 @@
       ],
       "image": "images/mods/mod-TempoRoyaleMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:TempoRoyaleMod.png",
-      "icon": "images/mods/icons/wiki/TempoRoyale.png"
+      "icon": "images/mods/icons/wiki/TempoRoyale.png",
+      "rarity": "Rare"
     },
     "temporal-artillery": {
       "id": "temporal-artillery",
@@ -183415,7 +183824,8 @@
       ],
       "image": "images/mods/mod-TetherMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:TetherMod.png",
-      "icon": "images/mods/icons/wiki/Tether.png"
+      "icon": "images/mods/icons/wiki/Tether.png",
+      "rarity": "Uncommon"
     },
     "tether-grenades": {
       "id": "tether-grenades",
@@ -184724,7 +185134,8 @@
       ],
       "image": "images/mods/mod-TranquilCleaveMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:TranquilCleaveMod.png",
-      "icon": "images/mods/icons/wiki/TranquilCleave.png"
+      "icon": "images/mods/icons/wiki/TranquilCleave.png",
+      "rarity": "Rare"
     },
     "transfusion": {
       "id": "transfusion",
@@ -185091,7 +185502,8 @@
       ],
       "image": "images/mods/mod-TrojanTrackerMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:TrojanTrackerMod.png",
-      "icon": "images/mods/icons/wiki/TrojanTracker.png"
+      "icon": "images/mods/icons/wiki/TrojanTracker.png",
+      "rarity": "Rare"
     },
     "true-punishment": {
       "id": "true-punishment",
@@ -185390,7 +185802,8 @@
       ],
       "image": "images/mods/mod-TurretVelocityMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:TurretVelocityMod.png",
-      "icon": "images/mods/icons/wiki/TurretVelocity.png"
+      "icon": "images/mods/icons/wiki/TurretVelocity.png",
+      "rarity": "Rare"
     },
     "twirling-spire": {
       "id": "twirling-spire",
@@ -185431,7 +185844,8 @@
       ],
       "image": "images/mods/mod-TwirlingSpireMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:TwirlingSpireMod.png",
-      "icon": "images/mods/icons/wiki/TwirlingSpire.png"
+      "icon": "images/mods/icons/wiki/TwirlingSpire.png",
+      "rarity": "Rare"
     },
     "twitch": {
       "id": "twitch",
@@ -186391,7 +186805,8 @@
       ],
       "image": "images/mods/mod-VazarinTransmuteCoreMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:VazarinTransmuteCoreMod.png",
-      "icon": "images/mods/icons/wiki/VazarinTransmuteCore.png"
+      "icon": "images/mods/icons/wiki/VazarinTransmuteCore.png",
+      "rarity": "Rare"
     },
     "archgun-riven-mod": {
       "id": "archgun-riven-mod",
@@ -186433,7 +186848,8 @@
       ],
       "image": "images/mods/mod-ArchgunRivenMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ArchgunRivenMod.png",
-      "icon": "images/mods/icons/wiki/ArchgunRivenMod.png"
+      "icon": "images/mods/icons/wiki/ArchgunRivenMod.png",
+      "rarity": "Rare"
     },
     "companion-weapon-riven-mod": {
       "id": "companion-weapon-riven-mod",
@@ -186475,7 +186891,8 @@
       ],
       "image": "images/mods/mod-CompanionWeaponRivenMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:CompanionWeaponRivenMod.png",
-      "icon": "images/mods/icons/wiki/CompanionWeaponRivenMod.png"
+      "icon": "images/mods/icons/wiki/CompanionWeaponRivenMod.png",
+      "rarity": "Rare"
     },
     "kitgun-riven-mod": {
       "id": "kitgun-riven-mod",
@@ -186517,7 +186934,8 @@
       ],
       "image": "images/mods/mod-KitgunRivenMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:KitgunRivenMod.png",
-      "icon": "images/mods/icons/wiki/KitgunRivenMod.png"
+      "icon": "images/mods/icons/wiki/KitgunRivenMod.png",
+      "rarity": "Rare"
     },
     "kumihimo-loading": {
       "id": "kumihimo-loading",
@@ -186600,7 +187018,8 @@
       ],
       "image": "images/mods/mod-MeleeRivenMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:MeleeRivenMod.png",
-      "icon": "images/mods/icons/wiki/MeleeRivenMod.png"
+      "icon": "images/mods/icons/wiki/MeleeRivenMod.png",
+      "rarity": "Rare"
     },
     "pistol-riven-mod": {
       "id": "pistol-riven-mod",
@@ -186642,7 +187061,8 @@
       ],
       "image": "images/mods/mod-PistolRivenMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:PistolRivenMod.png",
-      "icon": "images/mods/icons/wiki/PistolRivenMod.png"
+      "icon": "images/mods/icons/wiki/PistolRivenMod.png",
+      "rarity": "Rare"
     },
     "rifle-riven-mod": {
       "id": "rifle-riven-mod",
@@ -186684,7 +187104,8 @@
       ],
       "image": "images/mods/mod-RifleRivenMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:RifleRivenMod.png",
-      "icon": "images/mods/icons/wiki/RifleRivenMod.png"
+      "icon": "images/mods/icons/wiki/RifleRivenMod.png",
+      "rarity": "Rare"
     },
     "shotgun-riven-mod": {
       "id": "shotgun-riven-mod",
@@ -186726,7 +187147,8 @@
       ],
       "image": "images/mods/mod-ShotgunRivenMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ShotgunRivenMod.png",
-      "icon": "images/mods/icons/wiki/ShotgunRivenMod.png"
+      "icon": "images/mods/icons/wiki/ShotgunRivenMod.png",
+      "rarity": "Rare"
     },
     "zaw-riven-mod": {
       "id": "zaw-riven-mod",
@@ -186768,7 +187190,8 @@
       ],
       "image": "images/mods/mod-ZawRivenMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ZawRivenMod.png",
-      "icon": "images/mods/icons/wiki/ZawRivenMod.png"
+      "icon": "images/mods/icons/wiki/ZawRivenMod.png",
+      "rarity": "Rare"
     },
     "velox-conclusion": {
       "id": "velox-conclusion",
@@ -186940,7 +187363,8 @@
       ],
       "image": "images/mods/mod-VengefulRevenantMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:VengefulRevenantMod.png",
-      "icon": "images/mods/icons/wiki/VengefulRevenant.png"
+      "icon": "images/mods/icons/wiki/VengefulRevenant.png",
+      "rarity": "Rare"
     },
     "venom-dose": {
       "id": "venom-dose",
@@ -187182,7 +187606,8 @@
       ],
       "image": "images/mods/mod-VenomousRiseMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:VenomousRiseMod.png",
-      "icon": "images/mods/icons/wiki/VenomousRise.png"
+      "icon": "images/mods/icons/wiki/VenomousRise.png",
+      "rarity": "Rare"
     },
     "vermillion-storm": {
       "id": "vermillion-storm",
@@ -187223,7 +187648,8 @@
       ],
       "image": "images/mods/mod-VermillionStormMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:VermillionStormMod.png",
-      "icon": "images/mods/icons/wiki/VermillionStorm.png"
+      "icon": "images/mods/icons/wiki/VermillionStorm.png",
+      "rarity": "Rare"
     },
     "vexing-retaliation": {
       "id": "vexing-retaliation",
@@ -187305,7 +187731,8 @@
       ],
       "image": "images/mods/mod-ViciousApproachMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ViciousApproachMod.png",
-      "icon": "images/mods/icons/wiki/ViciousApproach.png"
+      "icon": "images/mods/icons/wiki/ViciousApproach.png",
+      "rarity": "Uncommon"
     },
     "vicious-bond": {
       "id": "vicious-bond",
@@ -188829,7 +189256,8 @@
       ],
       "image": "images/mods/mod-VoidCloakMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:VoidCloakMod.png",
-      "icon": "images/mods/icons/wiki/VoidCloak.png"
+      "icon": "images/mods/icons/wiki/VoidCloak.png",
+      "rarity": "Common"
     },
     "void-hole": {
       "id": "void-hole",
@@ -188882,7 +189310,8 @@
       ],
       "image": "images/mods/mod-VoidHoleMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:VoidHoleMod.png",
-      "icon": "images/mods/icons/wiki/VoidHole.png"
+      "icon": "images/mods/icons/wiki/VoidHole.png",
+      "rarity": "Rare"
     },
     "volatile-parasite": {
       "id": "volatile-parasite",
@@ -189288,7 +189717,8 @@
       ],
       "image": "images/mods/mod-VoltaicLanceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:VoltaicLanceMod.png",
-      "icon": "images/mods/icons/wiki/VoltaicLance.png"
+      "icon": "images/mods/icons/wiki/VoltaicLance.png",
+      "rarity": "Rare"
     },
     "voltaic-strike": {
       "id": "voltaic-strike",
@@ -189413,7 +189843,8 @@
       ],
       "image": "images/mods/mod-VomeMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:VomeMod.png",
-      "icon": "images/mods/icons/wiki/Vome.png"
+      "icon": "images/mods/icons/wiki/Vome.png",
+      "rarity": "Rare"
     },
     "vome-invocation": {
       "id": "vome-invocation",
@@ -189499,7 +189930,8 @@
       ],
       "image": "images/mods/mod-VotiveOnslaughtMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:VotiveOnslaughtMod.png",
-      "icon": "images/mods/icons/wiki/VotiveOnslaught.png"
+      "icon": "images/mods/icons/wiki/VotiveOnslaught.png",
+      "rarity": "Rare"
     },
     "vulcan-blitz": {
       "id": "vulcan-blitz",
@@ -189587,7 +190019,8 @@
       ],
       "image": "images/mods/mod-VulpineMaskMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:VulpineMaskMod.png",
-      "icon": "images/mods/icons/wiki/VulpineMask.png"
+      "icon": "images/mods/icons/wiki/VulpineMask.png",
+      "rarity": "Rare"
     },
     "ward-recovery": {
       "id": "ward-recovery",
@@ -189722,7 +190155,8 @@
       ],
       "image": "images/mods/mod-WarheadMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:WarheadMod.png",
-      "icon": "images/mods/icons/wiki/WarheadModIcon.png"
+      "icon": "images/mods/icons/wiki/WarheadModIcon.png",
+      "rarity": "Uncommon"
     },
     "warm-coat": {
       "id": "warm-coat",
@@ -189851,7 +190285,8 @@
       ],
       "image": "images/mods/mod-WavebandDisruptorMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:WavebandDisruptorMod.png",
-      "icon": "images/mods/icons/wiki/WavebandDisruptor.png"
+      "icon": "images/mods/icons/wiki/WavebandDisruptor.png",
+      "rarity": "Uncommon"
     },
     "weeping-wounds": {
       "id": "weeping-wounds",
@@ -189972,9 +190407,10 @@
         null,
         "Stance: Send enemies reeling with a deafening whipcrack. Stats are boosted by the equipped mods on Whipclaw."
       ],
-      "image": "images/placeholder.svg",
+      "image": "images/mods/mod-WhipclawStanceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:WhipclawStanceMod.png",
-      "icon": "images/mods/icons/wiki/WhipclawModx256.png"
+      "icon": "images/mods/icons/wiki/WhipclawModx256.png",
+      "rarity": "Common"
     },
     "whiplash-mine": {
       "id": "whiplash-mine",
@@ -190312,7 +190748,8 @@
       ],
       "image": "images/mods/mod-WiseRazorMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:WiseRazorMod.png",
-      "icon": "images/mods/icons/wiki/WiseRazor.png"
+      "icon": "images/mods/icons/wiki/WiseRazor.png",
+      "rarity": "Uncommon"
     },
     "worm-away": {
       "id": "worm-away",
@@ -190351,7 +190788,8 @@
       ],
       "image": "images/mods/mod-WormAwayMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:WormAwayMod.png",
-      "icon": "images/mods/icons/wiki/WormAway.png"
+      "icon": "images/mods/icons/wiki/WormAway.png",
+      "rarity": "Rare"
     },
     "worm-s-torment": {
       "id": "worm-s-torment",
@@ -190394,7 +190832,8 @@
       ],
       "image": "images/mods/mod-Worm-sTormentMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:Worm'sTormentMod.png",
-      "icon": "images/mods/icons/wiki/Worm_sTorment.png"
+      "icon": "images/mods/icons/wiki/Worm_sTorment.png",
+      "rarity": "Rare"
     },
     "worthy-comradery": {
       "id": "worthy-comradery",
@@ -190594,7 +191033,9 @@
         "Its heralds are the stars it fells\r\n\r\nThe sky and Earth aflame"
       ],
       "image": "images/mods/mod-XataMod.png",
-      "imageSource": "https://wiki.warframe.com/w/File:XataMod.png"
+      "imageSource": "https://wiki.warframe.com/w/File:XataMod.png",
+      "icon": "images/mods/icons/wiki/Xata.png",
+      "rarity": "Rare"
     },
     "xata-invocation": {
       "id": "xata-invocation",
@@ -190875,8 +191316,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Blazing_Glory",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:BlazingGloryMod.png"
+      "image": "images/mods/mod-BlazingGloryMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:BlazingGloryMod.png",
+      "icon": "images/mods/icons/wiki/BlazingGlory.jpg",
+      "rarity": "Rare"
     },
     "caustic-ruinate": {
       "id": "caustic-ruinate",
@@ -190952,8 +191395,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Caustic_Ruinate",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CausticRuinateMod.png"
+      "image": "images/mods/mod-CausticRuinateMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CausticRuinateMod.png",
+      "icon": "images/mods/icons/wiki/CausticRuinate.jpg",
+      "rarity": "Rare"
     },
     "caustic-induction": {
       "id": "caustic-induction",
@@ -191029,8 +191474,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Caustic_Induction",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CausticInductionMod.png"
+      "image": "images/mods/mod-CausticInductionMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CausticInductionMod.png",
+      "icon": "images/mods/icons/wiki/CausticInduction.jpg",
+      "rarity": "Rare"
     },
     "caustic-fortuity": {
       "id": "caustic-fortuity",
@@ -191106,8 +191553,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Caustic_Fortuity",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CausticFortuityMod.png"
+      "image": "images/mods/mod-CausticFortuityMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CausticFortuityMod.png",
+      "icon": "images/mods/icons/wiki/CausticFortuity.jpg",
+      "rarity": "Rare"
     },
     "caustic-span": {
       "id": "caustic-span",
@@ -191183,8 +191632,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Caustic_Span",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CausticSpanMod.png"
+      "image": "images/mods/mod-CausticSpanMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CausticSpanMod.png",
+      "icon": "images/mods/icons/wiki/CausticSpan.jpg",
+      "rarity": "Rare"
     },
     "caustic-barillet": {
       "id": "caustic-barillet",
@@ -191260,8 +191711,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Caustic_Barillet",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CausticBarilletMod.png"
+      "image": "images/mods/mod-CausticBarilletMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CausticBarilletMod.png",
+      "icon": "images/mods/icons/wiki/CausticBarillet.jpg",
+      "rarity": "Rare"
     },
     "caustic-severity": {
       "id": "caustic-severity",
@@ -191337,8 +191790,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Caustic_Severity",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CausticSeverityMod.png"
+      "image": "images/mods/mod-CausticSeverityMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CausticSeverityMod.png",
+      "icon": "images/mods/icons/wiki/CausticSeverity.jpg",
+      "rarity": "Rare"
     },
     "caustic-bloodlust": {
       "id": "caustic-bloodlust",
@@ -191414,8 +191869,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Caustic_Bloodlust",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CausticBloodlustMod.png"
+      "image": "images/mods/mod-CausticBloodlustMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CausticBloodlustMod.png",
+      "icon": "images/mods/icons/wiki/CausticBloodlust.jpg",
+      "rarity": "Rare"
     },
     "crack-shot": {
       "id": "crack-shot",
@@ -191511,8 +191968,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Crack_Shot",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CrackShotMod.png"
+      "image": "images/mods/mod-CrackShotMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CrackShotMod.png",
+      "icon": "images/mods/icons/wiki/CrackShot.jpg",
+      "rarity": "Rare"
     },
     "death-sender": {
       "id": "death-sender",
@@ -191543,8 +192002,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Death_Sender",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:DeathSenderMod.png"
+      "image": "images/mods/mod-DeathSenderMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:DeathSenderMod.png",
+      "icon": "images/mods/icons/wiki/DeathSender.jpg",
+      "rarity": "Rare"
     },
     "detonation-injector": {
       "id": "detonation-injector",
@@ -191572,8 +192033,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Detonation_Injector",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:DetonationInjectorMod.png"
+      "image": "images/mods/mod-DetonationInjectorMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:DetonationInjectorMod.png",
+      "icon": "images/mods/icons/wiki/DetonationInjector.jpg",
+      "rarity": "Common"
     },
     "elemental-focus": {
       "id": "elemental-focus",
@@ -191606,8 +192069,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Elemental_Focus",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:ElementalFocusMod.png"
+      "image": "images/mods/mod-ElementalFocusMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:ElementalFocusMod.png",
+      "icon": "images/mods/icons/wiki/ElementalFocus.jpg",
+      "rarity": "Uncommon"
     },
     "essence-siphon": {
       "id": "essence-siphon",
@@ -191635,8 +192100,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Essence_Siphon",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:EssenceSiphonMod.png"
+      "image": "images/mods/mod-EssenceSiphonMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:EssenceSiphonMod.png",
+      "icon": "images/mods/icons/wiki/EssenceSiphon.jpg",
+      "rarity": "Common"
     },
     "evasive-recovery": {
       "id": "evasive-recovery",
@@ -191669,8 +192136,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Evasive_Recovery",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:EvasiveRecoveryMod.png"
+      "image": "images/mods/mod-EvasiveRecoveryMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:EvasiveRecoveryMod.png",
+      "icon": "images/mods/icons/wiki/EvasiveRecovery.jpg",
+      "rarity": "Uncommon"
     },
     "exploitation": {
       "id": "exploitation",
@@ -191701,8 +192170,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exploitation",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:ExploitationMod.png"
+      "image": "images/mods/mod-ExploitationMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:ExploitationMod.png",
+      "icon": "images/mods/icons/wiki/Exploitation.jpg",
+      "rarity": "Rare"
     },
     "final-mercy": {
       "id": "final-mercy",
@@ -191733,8 +192204,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Final_Mercy",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:FinalMercyMod.png"
+      "image": "images/mods/mod-FinalMercyMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:FinalMercyMod.png",
+      "icon": "images/mods/icons/wiki/FinalMercy.jpg",
+      "rarity": "Rare"
     },
     "focus-fire": {
       "id": "focus-fire",
@@ -191830,8 +192303,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Focus_Fire",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:FocusFireMod.png"
+      "image": "images/mods/mod-FocusFireMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:FocusFireMod.png",
+      "icon": "images/mods/icons/wiki/FocusFire.jpg",
+      "rarity": "Rare"
     },
     "kinbound-gunslinger": {
       "id": "kinbound-gunslinger",
@@ -191980,8 +192455,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Kinbound_Gunslinger",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:KinboundGunslingerMod.png"
+      "image": "images/mods/mod-KinboundGunslingerMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:KinboundGunslingerMod.png",
+      "icon": "images/mods/icons/wiki/KinboundGunslinger.png",
+      "rarity": "Legendary"
     },
     "kinbound-hornet-strike": {
       "id": "kinbound-hornet-strike",
@@ -192130,8 +192607,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Kinbound_Hornet_Strike",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:KinboundHornetStrikeMod.png"
+      "image": "images/mods/mod-KinboundHornetStrikeMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:KinboundHornetStrikeMod.png",
+      "icon": "images/mods/icons/wiki/KinboundHornetStrike.png",
+      "rarity": "Legendary"
     },
     "overkill": {
       "id": "overkill",
@@ -192227,8 +192706,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Overkill",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:OverkillMod.png"
+      "image": "images/mods/mod-OverkillMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:OverkillMod.png",
+      "icon": "images/mods/icons/wiki/Overkill.jpg",
+      "rarity": "Rare"
     },
     "point-attraction": {
       "id": "point-attraction",
@@ -192259,8 +192740,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Point_Attraction",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:PointAttractionMod.png"
+      "image": "images/mods/mod-PointAttractionMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:PointAttractionMod.png",
+      "icon": "images/mods/icons/wiki/PointAttraction.jpg",
+      "rarity": "Rare"
     },
     "rakhali-s-charge": {
       "id": "rakhali-s-charge",
@@ -192291,8 +192774,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Rakhali's_Charge",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:Rakhali'sChargeMod.png"
+      "image": "images/mods/mod-RakhalisChargeMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:Rakhali'sChargeMod.png",
+      "icon": "images/mods/icons/wiki/RakhalisCharge.jpg",
+      "rarity": "Rare"
     },
     "redline-barrage": {
       "id": "redline-barrage",
@@ -192323,8 +192808,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Redline_Barrage",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:RedlineBarrageMod.png"
+      "image": "images/mods/mod-RedlineBarrageMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:RedlineBarrageMod.png",
+      "icon": "images/mods/icons/wiki/RedlineBarrage.jpg",
+      "rarity": "Rare"
     },
     "regenerating-vitality": {
       "id": "regenerating-vitality",
@@ -192368,8 +192855,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Regenerating_Vitality",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:RegeneratingVitalityMod.png"
+      "image": "images/mods/mod-RegeneratingVitalityMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:RegeneratingVitalityMod.png",
+      "icon": "images/mods/icons/wiki/RegeneratingVitality.jpg",
+      "rarity": "Uncommon"
     },
     "sensate-barrel": {
       "id": "sensate-barrel",
@@ -192437,8 +192926,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sensate_Barrel",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SensateBarrelMod.png"
+      "image": "images/mods/mod-SensateBarrelMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SensateBarrelMod.png",
+      "icon": "images/mods/icons/wiki/SensateBarrel.png",
+      "rarity": "Rare"
     },
     "sensate-claws": {
       "id": "sensate-claws",
@@ -192506,8 +192997,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sensate_Claws",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SensateClawsMod.png"
+      "image": "images/mods/mod-SensateClawsMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SensateClawsMod.png",
+      "icon": "images/mods/icons/wiki/SensateClaws.png",
+      "rarity": "Rare"
     },
     "sensate-edge": {
       "id": "sensate-edge",
@@ -192575,8 +193068,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sensate_Edge",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SensateEdgeMod.png"
+      "image": "images/mods/mod-SensateEdgeMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SensateEdgeMod.png",
+      "icon": "images/mods/icons/wiki/SensateEdge.png",
+      "rarity": "Rare"
     },
     "sensate-rounds": {
       "id": "sensate-rounds",
@@ -192644,8 +193139,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sensate_Rounds",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SensateRoundsMod.png"
+      "image": "images/mods/mod-SensateRoundsMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SensateRoundsMod.png",
+      "icon": "images/mods/icons/wiki/SensateRounds.png",
+      "rarity": "Uncommon"
     },
     "sensate-shell": {
       "id": "sensate-shell",
@@ -192713,8 +193210,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sensate_Shell",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SensateShellMod.png"
+      "image": "images/mods/mod-SensateShellMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SensateShellMod.png",
+      "icon": "images/mods/icons/wiki/SensateShell.png",
+      "rarity": "Uncommon"
     },
     "sensate-shot": {
       "id": "sensate-shot",
@@ -192782,8 +193281,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sensate_Shot",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SensateShotMod.png"
+      "image": "images/mods/mod-SensateShotMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SensateShotMod.png",
+      "icon": "images/mods/icons/wiki/SensateShot.png",
+      "rarity": "Uncommon"
     },
     "sensate-strike": {
       "id": "sensate-strike",
@@ -192851,8 +193352,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sensate_Strike",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SensateStrikeMod.png"
+      "image": "images/mods/mod-SensateStrikeMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SensateStrikeMod.png",
+      "icon": "images/mods/icons/wiki/SensateStrike.png",
+      "rarity": "Uncommon"
     },
     "sentient-training": {
       "id": "sentient-training",
@@ -192885,8 +193388,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sentient_Training",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SentientTrainingMod.png"
+      "image": "images/mods/mod-SentientTrainingMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SentientTrainingMod.png",
+      "icon": "images/mods/icons/wiki/SentientTraining.jpg",
+      "rarity": "Uncommon"
     },
     "undying-rampage": {
       "id": "undying-rampage",
@@ -192917,8 +193422,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Undying_Rampage",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:UndyingRampageMod.png"
+      "image": "images/mods/mod-UndyingRampageMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:UndyingRampageMod.png",
+      "icon": "images/mods/icons/wiki/UndyingRampage.jpg",
+      "rarity": "Rare"
     }
   },
   "onlineHashes": {

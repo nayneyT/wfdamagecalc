@@ -782,6 +782,184 @@ async function main() {
     overkill: 'Shotgun',
     'crack-shot': 'Pistol',
   };
+  // Update 45: Tau reworked IPS mods (Module:Mods/data still lags behind the patch notes)
+  const u45IpsUpdates = {
+    // Impact (13)
+    rupture: { desc: '+150% Impact', effects: [{ stat: 'element:impact', value: 1.5 }] },
+    'crash-course': {
+      desc: '+180% Impact\n+60% Damage',
+      effects: [
+        { stat: 'element:impact', value: 1.8 },
+        { stat: 'damage', value: 0.6 },
+      ],
+    },
+    disruptor: { desc: '+150% Impact', effects: [{ stat: 'element:impact', value: 1.5 }] },
+    'full-contact': {
+      desc: '+180% Impact\n+60% Damage',
+      effects: [
+        { stat: 'element:impact', value: 1.8 },
+        { stat: 'damage', value: 0.6 },
+      ],
+    },
+    'concussion-rounds': { desc: '+150% Impact', effects: [{ stat: 'element:impact', value: 1.5 }] },
+    pummel: {
+      desc: '+180% Impact\n+60% Damage',
+      effects: [
+        { stat: 'element:impact', value: 1.8 },
+        { stat: 'damage', value: 0.6 },
+      ],
+    },
+    'saxum-spittle': {
+      desc: '+120% Impact\n+60% Status Chance',
+      effects: [
+        { stat: 'element:impact', value: 1.2 },
+        { stat: 'statusChance', value: 0.6 },
+      ],
+    },
+    'heavy-trauma': { desc: '+150% Impact', effects: [{ stat: 'element:impact', value: 1.5 }] },
+    'primed-heavy-trauma': { desc: '+275% Impact', effects: [{ stat: 'element:impact', value: 2.75 }] },
+    'collision-force': {
+      desc: '+180% Impact\n+60% Melee Damage',
+      effects: [
+        { stat: 'element:impact', value: 1.8 },
+        { stat: 'damage', value: 0.6 },
+      ],
+    },
+    'saxum-thorax': {
+      desc: '+120% Impact\n+60% Status Chance',
+      effects: [
+        { stat: 'element:impact', value: 1.2 },
+        { stat: 'statusChance', value: 0.6 },
+      ],
+    },
+    'comet-blast': { desc: '+150% Impact', effects: [{ stat: 'element:impact', value: 1.5 }] },
+    'meteor-crash': { desc: '+150% Impact', effects: [{ stat: 'element:impact', value: 1.5 }] },
+    // Puncture (14)
+    'piercing-hit': { desc: '+150% Puncture', effects: [{ stat: 'element:puncture', value: 1.5 }] },
+    'piercing-caliber': {
+      desc: '+180% Puncture\n+1 Max Puncture Status Stacks',
+      effects: [{ stat: 'element:puncture', value: 1.8 }],
+      limitations: ['+1 Max Puncture Status stack bonus is not modeled.'],
+    },
+    flechette: { desc: '+150% Puncture', effects: [{ stat: 'element:puncture', value: 1.5 }] },
+    'breach-loader': {
+      desc: '+180% Puncture\n+1 Max Puncture Status Stacks',
+      effects: [{ stat: 'element:puncture', value: 1.8 }],
+      limitations: ['+1 Max Puncture Status stack bonus is not modeled.'],
+    },
+    'accelerated-blast': {
+      desc: '+90% Puncture\n+60% Fire Rate',
+      effects: [
+        { stat: 'element:puncture', value: 0.9 },
+        { stat: 'fireRate', value: 0.6 },
+      ],
+    },
+    'no-return': { desc: '+150% Puncture', effects: [{ stat: 'element:puncture', value: 1.5 }] },
+    bore: {
+      desc: '+180% Puncture\n+1 Max Puncture Status Stacks',
+      effects: [{ stat: 'element:puncture', value: 1.8 }],
+      limitations: ['+1 Max Puncture Status stack bonus is not modeled.'],
+    },
+    'jugulus-spines': {
+      desc: '+120% Puncture\n+60% Status Chance',
+      effects: [
+        { stat: 'element:puncture', value: 1.2 },
+        { stat: 'statusChance', value: 0.6 },
+      ],
+    },
+    'sundering-strike': { desc: '+150% Puncture', effects: [{ stat: 'element:puncture', value: 1.5 }] },
+    'auger-strike': {
+      desc: '+180% Puncture\n+1 Max Puncture Status Stacks',
+      effects: [{ stat: 'element:puncture', value: 1.8 }],
+      limitations: ['+1 Max Puncture Status stack bonus is not modeled.'],
+    },
+    'jugulus-barbs': {
+      desc: '+120% Puncture\n+60% Status Chance',
+      effects: [
+        { stat: 'element:puncture', value: 1.2 },
+        { stat: 'statusChance', value: 0.6 },
+      ],
+    },
+    'rending-strike': {
+      desc: '+110% Puncture\n+90% Slash',
+      effects: [
+        { stat: 'element:puncture', value: 1.1 },
+        { stat: 'element:slash', value: 0.9 },
+      ],
+    },
+    'quasar-drill': { desc: '+150% Puncture', effects: [{ stat: 'element:puncture', value: 1.5 }] },
+    'nebula-bore': { desc: '+150% Puncture', effects: [{ stat: 'element:puncture', value: 1.5 }] },
+    // Slash (13)
+    'sawtooth-clip': { desc: '+150% Slash', effects: [{ stat: 'element:slash', value: 1.5 }] },
+    'fanged-fusillade': {
+      desc: '+180% Slash\n+45% Status Duration',
+      effects: [
+        { stat: 'element:slash', value: 1.8 },
+        { stat: 'statusDuration', value: 0.45 },
+      ],
+    },
+    shredder: { desc: '+150% Slash', effects: [{ stat: 'element:slash', value: 1.5 }] },
+    'sweeping-serration': {
+      desc: '+180% Slash\n+45% Status Duration',
+      effects: [
+        { stat: 'element:slash', value: 1.8 },
+        { stat: 'statusDuration', value: 0.45 },
+      ],
+    },
+    'razor-shot': { desc: '+150% Slash', effects: [{ stat: 'element:slash', value: 1.5 }] },
+    maim: {
+      desc: '+180% Slash\n+45% Status Duration',
+      effects: [
+        { stat: 'element:slash', value: 1.8 },
+        { stat: 'statusDuration', value: 0.45 },
+      ],
+    },
+    'carnis-stinger': {
+      desc: '+120% Slash\n+60% Status Chance',
+      effects: [
+        { stat: 'element:slash', value: 1.2 },
+        { stat: 'statusChance', value: 0.6 },
+      ],
+    },
+    'jagged-edge': { desc: '+150% Slash', effects: [{ stat: 'element:slash', value: 1.5 }] },
+    'buzz-kill': {
+      desc: '+180% Slash\n+45% Status Duration',
+      effects: [
+        { stat: 'element:slash', value: 1.8 },
+        { stat: 'statusDuration', value: 0.45 },
+      ],
+    },
+    'carnis-mandible': {
+      desc: '+120% Slash\n+60% Status Chance',
+      effects: [
+        { stat: 'element:slash', value: 1.2 },
+        { stat: 'statusChance', value: 0.6 },
+      ],
+    },
+    'amar-s-contempt': {
+      desc: '+90% Melee Damage\n+60% Slash',
+      effects: [
+        { stat: 'damage', value: 0.9 },
+        { stat: 'element:slash', value: 0.6 },
+      ],
+    },
+    'zodiac-shred': { desc: '+150% Slash', effects: [{ stat: 'element:slash', value: 1.5 }] },
+    'astral-slash': { desc: '+150% Slash', effects: [{ stat: 'element:slash', value: 1.5 }] },
+  };
+  const fmtPctLine = (val, label) => {
+    const num = (val * 100).toFixed(1).replace(/\.0$/, '');
+    return `+${num}% ${label}`;
+  };
+  const statLabel = (stat) =>
+    stat.startsWith('element:')
+      ? stat[8].toUpperCase() + stat.slice(9)
+      : {
+          damage: 'Damage',
+          statusChance: 'Status Chance',
+          statusDuration: 'Status Duration',
+          fireRate: 'Fire Rate',
+        }[stat] || stat;
+
   const modWikiRaw = lua(rawPages['Module:Mods/data']).Mods || {};
   for (const rec of candidate.mods?.records || []) {
     if (modTypeFixes[rec.id]) {
@@ -790,6 +968,23 @@ async function main() {
     }
     if (!rec.rarity && modWikiRaw[rec.name]?.Rarity) {
       rec.rarity = modWikiRaw[rec.name].Rarity;
+    }
+    const u45 = u45IpsUpdates[rec.id];
+    if (u45) {
+      const maxRank = rec.maxRank ?? 5;
+      rec.description = u45.desc;
+      rec.effects = u45.effects.map((e) => ({ ...e }));
+      rec.rankEffects = Array.from({ length: maxRank + 1 }, (_, r) =>
+        u45.effects.map((e) => ({ ...e, value: (e.value * (r + 1)) / (maxRank + 1) })),
+      );
+      rec.rankDescriptions = Array.from({ length: maxRank + 1 }, (_, r) => {
+        if (r === maxRank) return u45.desc;
+        return u45.effects
+          .map((e) => fmtPctLine((e.value * (r + 1)) / (maxRank + 1), statLabel(e.stat)))
+          .join('\n');
+      });
+      rec.limitations = u45.limitations ? [...u45.limitations] : [];
+      if (rec.source) rec.source.snapshot = today;
     }
   }
 

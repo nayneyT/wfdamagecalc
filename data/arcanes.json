@@ -11022,7 +11022,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Barricade",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/arcane-ArcaneBarricade.png",
       "imageSource": "https://wiki.warframe.com/w/File:ArcaneBarricade.png"
     },
     "arcane-excision": {
@@ -11048,7 +11048,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Excision",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/arcane-ArcaneExcision.png",
       "imageSource": "https://wiki.warframe.com/w/File:ArcaneExcision.png"
     },
     "arcane-glacier": {
@@ -11074,7 +11074,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Glacier",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/arcane-ArcaneGlacier.png",
       "imageSource": "https://wiki.warframe.com/w/File:ArcaneGlacier.png"
     },
     "arcane-investment": {
@@ -11100,7 +11100,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Investment",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/arcane-ArcaneInvestment.png",
       "imageSource": "https://wiki.warframe.com/w/File:ArcaneInvestment.png"
     },
     "arcane-rapport": {
@@ -11126,7 +11126,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Rapport",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/arcane-ArcaneRapport.png",
       "imageSource": "https://wiki.warframe.com/w/File:ArcaneRapport.png"
     },
     "arcane-thermodynamic": {
@@ -11152,7 +11152,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Thermodynamic",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/arcane-ArcaneThermodynamic.png",
       "imageSource": "https://wiki.warframe.com/w/File:ArcaneThermodynamic.png"
     },
     "arcane-transposition": {
@@ -11178,7 +11178,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Transposition",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/arcane-ArcaneTransposition.png",
       "imageSource": "https://wiki.warframe.com/w/File:ArcaneTransposition.png"
     },
     "magus-phase": {
@@ -11204,7 +11204,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Phase",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/arcane-MagusPhase.png",
       "imageSource": "https://wiki.warframe.com/w/File:MagusPhase.png"
     },
     "melee-scourge": {
@@ -11230,7 +11230,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Scourge",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/arcane-MeleeScourge.png",
       "imageSource": "https://wiki.warframe.com/w/File:MeleeScourge.png"
     },
     "primary-darkshot": {
@@ -11256,7 +11256,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Darkshot",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/arcane-PrimaryDarkshot.png",
       "imageSource": "https://wiki.warframe.com/w/File:PrimaryDarkshot.png"
     },
     "secondary-dauntless": {
@@ -11282,7 +11282,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Dauntless",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/arcane-SecondaryDauntless.png",
       "imageSource": "https://wiki.warframe.com/w/File:SecondaryDauntless.png"
     },
     "secondary-targe": {
@@ -11308,7 +11308,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Targe",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/arcane-SecondaryTarge.png",
       "imageSource": "https://wiki.warframe.com/w/File:SecondaryTarge.png"
     },
     "shotgun-chipflip": {
@@ -11334,7 +11334,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Shotgun_Chipflip",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/arcane-ShotgunChipflip.png",
       "imageSource": "https://wiki.warframe.com/w/File:ShotgunChipflip.png"
     }
   },

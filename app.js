@@ -18591,6 +18591,19 @@ return module.exports;})();
             databaseDirty = true;
           }
         }
+        // Sync Update 45 reworked IPS mods into existing IndexedDB caches
+        for (const fresh of records(bundled, 'mods')) {
+          if (fresh.source?.snapshot !== '2026-12-19') continue;
+          const old = get(db, 'mods', fresh.id);
+          if (!old || old.description === fresh.description) continue;
+          old.description = fresh.description;
+          old.effects = clone(fresh.effects);
+          old.rankEffects = clone(fresh.rankEffects);
+          if (fresh.rankDescriptions) old.rankDescriptions = clone(fresh.rankDescriptions);
+          old.limitations = clone(fresh.limitations || []);
+          old.source = clone(fresh.source);
+          databaseDirty = true;
+        }
         if (
           db['riven-tables']?.records &&
           bundled['riven-tables']?.records &&
