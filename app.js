@@ -5,6 +5,7 @@
     'weapons',
     'mods',
     'arcanes',
+    'warframes',
     'archon-shards',
     'enemies',
     'factions',
@@ -60,14 +61,23 @@
     'corrosive',
     'void',
     'tau',
+    'bind',
+    'marrow',
+    'rend',
     'true',
     'cinematic',
     'finisher',
   ];
   const STATUS_EFFECT_TYPES = TYPES.filter(
-    (type) => !['tau', 'true', 'cinematic', 'finisher'].includes(type),
+    (type) => !['true', 'cinematic', 'finisher'].includes(type),
   );
+  const PHYSICAL = ['impact', 'puncture', 'slash'];
   const PRIMARY = ['heat', 'cold', 'electricity', 'toxin'];
+  const TAU_RECIPES = {
+    impact: 'bind',
+    puncture: 'marrow',
+    slash: 'rend',
+  };
   const ELEMENT_RECIPES = {
     blast: ['cold', 'heat'],
     radiation: ['electricity', 'heat'],
@@ -147,6 +157,9 @@
     ]),
   );
   STATUS_ICON_FILES['shield drain'] = 'images/status/IconShield.png';
+  STATUS_ICON_FILES.bind = 'images/status/IconBind.png';
+  STATUS_ICON_FILES.marrow = 'images/status/IconMarrow.png';
+  STATUS_ICON_FILES.rend = 'images/status/IconRend.png';
   const STORAGE_KEY = 'void-arsenal-v1';
   const BUILD_DRAFT_STORAGE_KEY = 'void-arsenal-active-build-v1';
   const PROJECT_FOLDER_NAME_KEY = 'void-arsenal-project-folder-name';
@@ -259,6 +272,9 @@
       parts: {},
       evolutions: {},
       evolutionConditions: {},
+      warframeId: '',
+      activeAbilities: [],
+      activeAugments: [],
       abilityStrength: 100,
       abilityMultiplier: 1,
       maximumEnergy: 0,
@@ -273,7 +289,7 @@
         combo: 1,
         statusTypes: 0,
         comboDuration: 0,
-        stacks: { viral: 0, corrosive: 0, heat: 0, magnetic: 0, cold: 0, puncture: 0 },
+        stacks: { viral: 0, corrosive: 0, heat: 0, magnetic: 0, cold: 0, puncture: 0, tau: 0 },
       },
       enemyId:
         records(db, 'enemies').find((e) => e.name === 'Lancer')?.id ||
@@ -974,6 +990,61 @@
       }, 0)
     );
   }
+  function warframeAbilityEffectValue(effect, abilityStrength, weapon) {
+    const override = weapon && effect.weaponOverride?.[weapon.name];
+    const baseValue = override?.value ?? effect.value ?? 0;
+    const scale = effect.scalesWithStrength ? Math.max(0, (abilityStrength ?? 100) / 100) : 1;
+    let value = baseValue * scale;
+    const cap = override?.cap ?? effect.cap;
+    if (cap != null && Number.isFinite(cap)) value = Math.min(value, cap);
+    return value;
+  }
+  function warframeAbilityEffects(db, state, w) {
+    const wf = state.warframeId ? get(db, 'warframes', state.warframeId) : null;
+    if (!wf) return { effects: [], notes: [] };
+    const activeAb = new Set(arr(state.activeAbilities)),
+      activeAug = new Set(arr(state.activeAugments));
+    if (!activeAb.size && !activeAug.size) return { effects: [], notes: [] };
+    const strength = clamp(state.abilityStrength ?? 100, 0, 2000),
+      abilityEntries = [...(wf.passive ? [wf.passive] : []), ...arr(wf.abilities)],
+      augmentEntries = arr(wf.augments),
+      effects = [],
+      notes = [];
+    const applyEntries = (list, activeSet) => {
+      for (const entry of list) {
+        if (!entry || !entry.toggleable || !activeSet.has(entry.id)) continue;
+        if (entry.weaponNames?.length && w && !entry.weaponNames.includes(w.name)) {
+          notes.push(
+            wf.name +
+              ' · ' +
+              entry.name +
+              ': applies only to ' +
+              entry.weaponNames.join(' / ') +
+              '.',
+          );
+          continue;
+        }
+        if (entry.weaponCategories?.length && w && !entry.weaponCategories.includes(w.category)) {
+          notes.push(
+            wf.name +
+              ' · ' +
+              entry.name +
+              ': applies only to ' +
+              entry.weaponCategories.join('/') +
+              ' weapons.',
+          );
+          continue;
+        }
+        for (const eff of arr(entry.effects)) {
+          const value = warframeAbilityEffectValue(eff, strength, w);
+          if (value) effects.push({ stat: eff.stat, value });
+        }
+      }
+    };
+    applyEntries(abilityEntries, activeAb);
+    applyEntries(augmentEntries, activeAug);
+    return { effects, notes };
+  }
   function collectEffects(db, state, w, extra) {
     const bonus = {},
       elements = [],
@@ -1079,6 +1150,9 @@
         );
       }
     }
+    const wfBuffs = warframeAbilityEffects(db, state, w);
+    notes.push(...wfBuffs.notes);
+    wfBuffs.effects.forEach((e) => add(e, { stacks: 1, uptime: 100 }));
     extra.forEach((e) => add(e, { stacks: 1, uptime: 100 }));
     return { bonus, elements, notes };
   }
@@ -1087,11 +1161,25 @@
       ordered = [],
       amounts = {};
     for (const [t, v] of Object.entries(base)) if (!PRIMARY.includes(t)) damage[t] = v;
+    let hasModdedTau = false,
+      firstModdedPhysical = null;
     for (const { type, value } of mods) {
       if (PRIMARY.includes(type)) {
         if (!(type in amounts)) ordered.push(type);
         amounts[type] = (amounts[type] || 0) + value;
-      } else damage[type] = (damage[type] || 0) + value;
+      } else {
+        damage[type] = (damage[type] || 0) + value;
+        if (type === 'tau' && value > 0) hasModdedTau = true;
+        if (PHYSICAL.includes(type) && value > 0 && (base[type] || 0) > 0 && !firstModdedPhysical)
+          firstModdedPhysical = type;
+      }
+    }
+    if (hasModdedTau && firstModdedPhysical) {
+      const combined = TAU_RECIPES[firstModdedPhysical];
+      damage[combined] =
+        (damage[combined] || 0) + (damage[firstModdedPhysical] || 0) + (damage.tau || 0);
+      delete damage[firstModdedPhysical];
+      delete damage.tau;
     }
     for (const t of PRIMARY)
       if (base[t]) {
@@ -1544,8 +1632,14 @@
           forcedProcs: arr(part.forcedProcs),
         };
       };
+    const finalMulti = Math.max(0, 1 + (b.finalDamageMultiplier || 0));
     const moddedParts = components.map((part) =>
-        makePart(part, effects.elements, ordinary, Math.max(0, 1 + (b.directStatusDamage || 0))),
+        makePart(
+          part,
+          effects.elements,
+          ordinary,
+          Math.max(0, 1 + (b.directStatusDamage || 0)) * finalMulti,
+        ),
       ),
       moddedDistribution = sumParts(moddedParts.map((part) => part.distribution)),
       missionDamage = sumParts(moddedParts.map((part) => part.mission));
@@ -1580,6 +1674,9 @@
           exilus: { ...state.exilus, id: '' },
           arcanes: state.arcanes.map((s) => ({ ...s, id: '' })),
           shards: state.shards.map((s) => ({ ...s, id: '' })),
+          warframeId: '',
+          activeAbilities: [],
+          activeAugments: [],
         },
         w,
         evolutionEffects,
@@ -1854,7 +1951,10 @@
         ? tiers.reduce((n, t) => n + (t.tier > 0 ? t.probability * t.multiplier : 0), 0) /
           criticalProbability
         : 0;
-    const factionMultiplier = Math.max(0, 1 + (b['faction:' + factionBonusKey(f)] || 0));
+    const factionMultiplier = Math.max(
+      0,
+      1 + (b['faction:' + factionBonusKey(f)] || 0) + (b.factionDamage || 0),
+    );
     const rule = ruleOf(db),
       reduction =
         stats.armor <= rule.armorCap
@@ -2084,7 +2184,9 @@
     const current = stats.overguard > 0 ? 'overguard' : stats.shield > 0 ? 'shield' : 'health',
       procs = [],
       duration = Math.max(0, 1 + (b.statusDuration || 0));
-    const immune = e.statusImmune;
+    const immune = e.statusImmune,
+      tauStacks = immune ? 0 : clamp(s.stacks.tau || 0, 0, 10),
+      tauStatusMulti = 1 + 0.1 * tauStacks;
     const forcedProcs = weapon.forcedProcs || arr(a.forcedProcs),
       procTypes = new Set([
         ...Object.keys(weapon.damage),
@@ -2098,14 +2200,15 @@
         componentData = damageParts.map((part) => {
           const partTotal = sum(part.damage || {}),
             partWeight = partTotal ? (part.damage?.[type] || 0) / partTotal : 0,
-            random = part.statusChance * partWeight,
+            effectiveStatusChance = part.statusChance * tauStatusMulti,
+            random = effectiveStatusChance * partWeight,
             forced = part.forcedProcs.filter((p) => (PROCS[p] || p) === type).length,
             profile = partProfile(part);
           return {
             part,
             profile,
             random,
-            probability: procProbability(part.statusChance, partWeight),
+            probability: procProbability(effectiveStatusChance, partWeight),
             forced,
           };
         }),
@@ -2540,7 +2643,7 @@
         dotQueue = [],
         statusActive = {},
         statusEvents = {},
-        trackedStacks = ['viral', 'magnetic', 'cold', 'puncture'],
+        trackedStacks = ['viral', 'magnetic', 'cold', 'puncture', 'tau'],
         stackEvents = Object.fromEntries(
           trackedStacks.map((type) => [type, []]),
         );
@@ -3070,6 +3173,8 @@
     };
     const effectNames = new Set([
       'damage',
+      'factionDamage',
+      'finalDamageMultiplier',
       'critChance',
       'critDamage',
       'statusChance',
@@ -3131,7 +3236,7 @@
           typeof e.value !== 'number' ||
           !Number.isFinite(e.value) ||
           (!effectNames.has(e.stat) &&
-            !/^element:(impact|puncture|slash|heat|cold|electricity|toxin|radiation|viral|corrosive|magnetic|gas|blast)$/.test(
+            !/^element:(impact|puncture|slash|heat|cold|electricity|toxin|radiation|viral|corrosive|magnetic|gas|blast|void|tau|bind|marrow|rend)$/.test(
               e.stat,
             ) &&
             !/^faction:[a-z0-9-]+$/.test(e.stat))
@@ -3442,6 +3547,7 @@
     const refs = [
       ['weapons', s.weaponId],
       ['enemies', s.enemyId],
+      ['warframes', s.warframeId],
       ['stances', s.stance?.id],
       ['mods', s.aura?.id],
     ];
@@ -3513,6 +3619,13 @@
         ...defaults,
         ...clone(input),
         aura: { ...defaults.aura, ...clone(input.aura || {}) },
+        warframeId: typeof input.warframeId === 'string' ? input.warframeId : '',
+        activeAbilities: Array.isArray(input.activeAbilities)
+          ? input.activeAbilities.filter((id) => typeof id === 'string')
+          : [],
+        activeAugments: Array.isArray(input.activeAugments)
+          ? input.activeAugments.filter((id) => typeof id === 'string')
+          : [],
         shards: Array.isArray(input.shards) ? clone(input.shards) : defaults.shards,
         evolutionConditions: clone(input.evolutionConditions || {}),
         scenario: {
@@ -6608,6 +6721,10 @@ return module.exports;})();
           'magnetic',
           'gas',
           'blast',
+          'tau',
+          'bind',
+          'marrow',
+          'rend',
         ])
           if (label.startsWith(t)) stat = 'element:' + t;
         if (stat) effects.push({ stat, value: v });
@@ -6895,6 +7012,7 @@ return module.exports;})();
       'Techrot',
       'Scaldra',
       'Anarchs',
+      'Fornax Drowners',
       'Stalker',
       'Unaffiliated',
     ]);
@@ -6904,6 +7022,7 @@ return module.exports;})();
       'infestation',
       'orokin',
       'sentient',
+      'fornaxdrowners',
       'stalker',
       'narmer',
       'themurmur',
@@ -6953,6 +7072,7 @@ return module.exports;})();
       'infestation',
       'orokin',
       'sentient',
+      'fornaxdrowners',
       'stalker',
       'narmer',
       'themurmur',
@@ -7153,11 +7273,11 @@ return module.exports;})();
         'element:' + t,
         t + ' damage',
         [
-          t === 'puncture' ? 1.19997 : 1.1997,
-          t === 'puncture' ? 1.19997 : 1.1997,
-          t === 'puncture' ? 1.19997 : 1.1997,
-          0.9,
-          t === 'puncture' ? 1.19997 : 1.197,
+          t === 'puncture' ? 1.799955 : 1.79955,
+          t === 'puncture' ? 1.799955 : 1.79955,
+          t === 'puncture' ? 1.799955 : 1.79955,
+          1.35,
+          t === 'puncture' ? 1.799955 : 1.7955,
         ],
       ]),
       ...['grineer', 'corpus', 'infested'].map((t) => [
@@ -7328,6 +7448,7 @@ return module.exports;})();
       'infestation',
       'orokin',
       'sentient',
+      'fornaxdrowners',
       'stalker',
       'narmer',
       'themurmur',
@@ -7580,6 +7701,12 @@ return module.exports;})();
     runChecks,
     normalizePolarity,
     weaponSlotPolarities,
+    warframeAbilityEffects,
+    warframeAbilityEffectValue,
+    lua,
+    normalizeOnlineModules,
+    mergeOnlineCatalogue,
+    ONLINE_MODULES,
   };
   global.VoidArsenal = API;
   if (typeof document === 'undefined') return;
@@ -9726,6 +9853,7 @@ return module.exports;})();
     renderMods();
     renderArcanes();
     renderArchonShards();
+    renderWarframe();
     syncInputs();
     renderArsenalUI();
     schedule();
@@ -10035,6 +10163,7 @@ return module.exports;})();
     renderMods();
     renderArcanes();
     renderArchonShards();
+    renderWarframe();
     syncInputs();
     if (rivenDraft && !rivenEditing && !document.getElementById('view-rivens').hidden)
       renderRivenForm();
@@ -10157,6 +10286,7 @@ return module.exports;})();
       renderMods();
       renderArcanes();
       renderArchonShards();
+      renderWarframe();
       schedule();
     };
     const allAttacks = [...w.attacks];
@@ -11004,6 +11134,25 @@ return module.exports;})();
       if (panelTitle) panelTitle.textContent = 'Warframe configuration';
       const warframeArcanes = $('warframe-arcane-slots'),
         shards = $('archon-shard-slots');
+      if (!$('warframe-select')) {
+        const wfGroup = document.createElement('div');
+        wfGroup.className = 'warframe-selection-group';
+        wfGroup.innerHTML =
+          heading('Warframe & Abilities', 'https://wiki.warframe.com/w/Warframes') +
+          '<div class="fieldgrid">' +
+          '<label>Warframe<select id="warframe-select"><option value="">None</option></select></label>' +
+          '<label>Ability strength %<input id="warframe-ability-strength" type="number" value="100" min="0" max="2000" /></label>' +
+          '</div>' +
+          '<p id="warframe-source" class="hint" hidden></p>' +
+          '<div id="warframe-abilities" class="warframe-abilities spacer">' +
+          '<p class="hint">Select a Warframe to toggle abilities and augments that buff weapon damage, critical hits, or status chance.</p>' +
+          '</div>' +
+          '<div id="warframe-augments-wrap" class="warframe-augments-wrap spacer" hidden>' +
+          '<div class="warframe-subsection-title">Warframe Augments</div>' +
+          '<div id="warframe-augments" class="modgrid warframe-augment-grid"></div>' +
+          '</div>';
+        warframePanel.insertBefore(wfGroup, $('aura-slot')?.closest('.warframe-aura-group') || warframeArcanes);
+      }
       if (!$('aura-slot')) {
         const aura = document.createElement('div');
         aura.className = 'warframe-aura-group';
@@ -11677,6 +11826,243 @@ return module.exports;})();
         schedule();
       };
   }
+  function formatWarframeStat(stat, value) {
+    if (stat === 'punchThrough') return '+' + fmt(value, 1) + 'm Punch Through';
+    if (stat.startsWith('element:')) {
+      const elem = stat.slice(8);
+      return '+' + pct(value) + ' ' + elem[0].toUpperCase() + elem.slice(1) + ' damage';
+    }
+    const labels = {
+      damage: 'weapon damage',
+      factionDamage: 'universal faction damage (Roar)',
+      finalDamageMultiplier: 'multiplicative weapon damage',
+      critChance: 'critical chance',
+      flatCrit: 'flat critical chance',
+      critDamage: 'critical damage',
+      statusChance: 'status chance',
+      flatStatus: 'flat status chance',
+      statusDamage: 'status damage',
+      statusDuration: 'status duration',
+      multishot: 'multishot',
+      fireRate: 'fire rate / attack speed',
+      reload: 'reload speed',
+      weakDamage: 'weak point damage',
+      weakCrit: 'weak point critical chance',
+    };
+    return '+' + pct(value) + ' ' + (labels[stat] || stat);
+  }
+  function renderWarframe() {
+    const select = $('warframe-select'),
+      box = $('warframe-abilities'),
+      augWrap = $('warframe-augments-wrap'),
+      augBox = $('warframe-augments'),
+      src = $('warframe-source'),
+      strInput = $('warframe-ability-strength');
+    if (!select || !box) return;
+    const frames = records(db, 'warframes'),
+      w = get(db, 'weapons', state.weaponId);
+    select.innerHTML =
+      '<option value="">None</option>' +
+      frames
+        .map(
+          (f) =>
+            '<option value="' +
+            escape(f.id) +
+            '"' +
+            (f.id === state.warframeId ? ' selected' : '') +
+            '>' +
+            escape(f.name) +
+            '</option>',
+        )
+        .join('');
+    if (strInput) strInput.value = state.abilityStrength ?? 100;
+    const wf = state.warframeId ? get(db, 'warframes', state.warframeId) : null;
+    if (!wf) {
+      if (src) src.hidden = true;
+      if (augWrap) augWrap.hidden = true;
+      box.innerHTML =
+        '<p class="hint">Select a Warframe to toggle abilities and augments that buff weapon damage, critical hits, or status chance.</p>';
+      return;
+    }
+    if (src) {
+      src.hidden = false;
+      src.innerHTML =
+        '<a href="' +
+        escape(safeURL(wf.wiki)) +
+        '" target="_blank" rel="noopener">' +
+        escape(wf.name) +
+        ' reference ↗</a> · ' +
+        escape(wf.source?.snapshot || 'Custom');
+    }
+    const entries = [...(wf.passive ? [wf.passive] : []), ...arr(wf.abilities)],
+      validIds = new Set(entries.filter((a) => a?.toggleable).map((a) => a.id)),
+      augments = arr(wf.augments),
+      validAugIds = new Set(augments.filter((a) => a?.toggleable).map((a) => a.id));
+    state.activeAbilities = arr(state.activeAbilities).filter((id) => validIds.has(id));
+    state.activeAugments = arr(state.activeAugments).filter((id) => validAugIds.has(id));
+    const active = new Set(state.activeAbilities),
+      activeAugs = new Set(state.activeAugments),
+      strength = clamp(state.abilityStrength ?? 100, 0, 2000);
+    const renderAbilityRow = (entry) => {
+      const enabled = !!entry.toggleable,
+        checked = enabled && active.has(entry.id),
+        keyLabel = entry.key === 0 ? 'Passive' : 'Ability ' + entry.key,
+        iconUrl = entry.icon
+          ? assetMode === 'local'
+            ? safeImagePath(entry.icon)
+            : ASSET_SOURCES[safeImagePath(entry.icon)] || entry.iconSource || assetURL(entry.icon)
+          : entry.iconSource || '',
+        iconMarkup = iconUrl
+          ? '<span class="warframe-ability-icon-wrap" aria-hidden="true"><img class="warframe-ability-icon" src="' +
+            escape(iconUrl) +
+            '" alt="" loading="lazy" onerror="this.parentElement.hidden=true" /></span>'
+          : '',
+        buffSummary = enabled
+          ? arr(entry.effects)
+              .map((eff) =>
+                formatWarframeStat(eff.stat, warframeAbilityEffectValue(eff, strength, w)),
+              )
+              .join(' · ')
+          : 'No direct weapon damage, crit, or status buff',
+        scopeNote =
+          enabled && entry.weaponCategories?.length
+            ? ' · ' + entry.weaponCategories.join('/') + ' only'
+            : '';
+      return (
+        '<label class="warframe-ability-row' +
+        (checked ? ' active' : '') +
+        (enabled ? '' : ' disabled') +
+        '">' +
+        '<input type="checkbox" data-warframe-ability="' +
+        escape(entry.id) +
+        '"' +
+        (checked ? ' checked' : '') +
+        (enabled ? '' : ' disabled') +
+        ' />' +
+        iconMarkup +
+        '<span class="warframe-ability-body">' +
+        '<span class="warframe-ability-head">' +
+        '<span class="warframe-ability-key">' +
+        escape(keyLabel) +
+        '</span>' +
+        '<strong>' +
+        escape(entry.name) +
+        '</strong>' +
+        '</span>' +
+        '<span class="' +
+        (enabled ? 'warframe-ability-buff' : 'warframe-ability-meta') +
+        '">' +
+        escape(buffSummary + scopeNote) +
+        '</span>' +
+        (enabled && entry.notes
+          ? '<span class="warframe-ability-meta">' + escape(entry.notes) + '</span>'
+          : '') +
+        '</span></label>'
+      );
+    };
+    box.innerHTML = entries.map(renderAbilityRow).join('');
+    box.querySelectorAll('[data-warframe-ability]').forEach((el) => {
+      el.onchange = () => {
+        const id = el.dataset.warframeAbility;
+        if (!validIds.has(id)) return;
+        const set = new Set(arr(state.activeAbilities));
+        if (el.checked) set.add(id);
+        else set.delete(id);
+        state.activeAbilities = [...set];
+        renderWarframe();
+        schedule();
+      };
+    });
+    if (augWrap && augBox) {
+      augWrap.hidden = !augments.length;
+      const sortedAugments = augments
+        .slice()
+        .sort((a, b) => Number(!!b.toggleable) - Number(!!a.toggleable) || a.name.localeCompare(b.name));
+      augBox.innerHTML = sortedAugments
+        .map((aug) => {
+          const enabled = !!aug.toggleable,
+            checked = enabled && activeAugs.has(aug.id),
+            modRecord = get(db, 'mods', aug.id) || {
+              id: aug.id,
+              name: aug.name,
+              type: wf.name,
+              description: aug.description || '',
+              maxRank: 3,
+              baseDrain: 6,
+              polarity: 'zenurik',
+              rarity: 'Rare',
+              effects: [],
+            },
+            slotStub = { id: modRecord.id, rank: modRecord.maxRank ?? 3, polarity: '' },
+            buffSummary = enabled
+              ? arr(aug.effects)
+                  .map((eff) =>
+                    formatWarframeStat(eff.stat, warframeAbilityEffectValue(eff, strength, w)),
+                  )
+                  .join(' · ')
+              : 'No direct weapon damage, crit, or status buff',
+            scopeNote =
+              enabled && aug.weaponNames?.length
+                ? ' · ' + aug.weaponNames.join(' / ') + ' only'
+                : enabled && aug.weaponCategories?.length
+                  ? ' · ' + aug.weaponCategories.join('/') + ' only'
+                  : '';
+          return (
+            '<div class="modslot warframe-augment-slot' +
+            (checked ? ' active' : '') +
+            (enabled ? '' : ' disabled') +
+            '">' +
+            '<div class="mod-card warframe-augment-card" data-warframe-augment="' +
+            escape(aug.id) +
+            '" data-mod-equipped="' +
+            (checked ? 'true' : 'false') +
+            '" role="button" tabindex="' +
+            (enabled ? '0' : '-1') +
+            '" aria-pressed="' +
+            (checked ? 'true' : 'false') +
+            '" aria-disabled="' +
+            (enabled ? 'false' : 'true') +
+            '" title="' +
+            escape(enabled ? (checked ? 'Disable ' : 'Enable ') + aug.name : aug.name + ' has no direct weapon damage/crit/status buff') +
+            '">' +
+            modFaceHTML(modRecord, slotStub, -1, 'weapon') +
+            '</div>' +
+            '<div class="warframe-augment-footer">' +
+            '<span class="warframe-augment-status ' +
+            (checked ? 'on' : enabled ? 'off' : 'locked') +
+            '">' +
+            (checked ? 'ACTIVE' : enabled ? 'CLICK TO ENABLE' : 'NON-WEAPON BUFF') +
+            '</span>' +
+            '<span class="' +
+            (enabled ? 'warframe-ability-buff' : 'warframe-ability-meta') +
+            '">' +
+            escape(buffSummary + scopeNote) +
+            '</span>' +
+            '</div></div>'
+          );
+        })
+        .join('');
+      const toggleAugment = (id) => {
+        if (!validAugIds.has(id)) return;
+        const set = new Set(arr(state.activeAugments));
+        if (set.has(id)) set.delete(id);
+        else set.add(id);
+        state.activeAugments = [...set];
+        renderWarframe();
+        schedule();
+      };
+      augBox.querySelectorAll('[data-warframe-augment]').forEach((el) => {
+        if (el.getAttribute('aria-disabled') === 'true') return;
+        el.onclick = () => toggleAugment(el.dataset.warframeAugment);
+        el.onkeydown = (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            toggleAugment(el.dataset.warframeAugment);
+          }
+        };
+      });
+    }
+  }
   const inputMap = {
     'weapon-rank': ['rank', 0, 40],
     'mastery-rank': ['mastery', 0, 40],
@@ -11684,6 +12070,7 @@ return module.exports;})();
     'umbra-forma-count': ['umbraForma', 0, 100],
     'progenitor-value': ['progenitorValue', 0, 60],
     'ability-strength': ['abilityStrength', 0, 2000],
+    'warframe-ability-strength': ['abilityStrength', 0, 2000],
     'ability-multiplier': ['abilityMultiplier', 0, 100],
     'shard-max-energy': ['maximumEnergy', 0, 5000],
   };
@@ -11697,11 +12084,14 @@ return module.exports;})();
     return path.split('.').reduce((o, k) => o?.[k], object);
   }
   function syncInputs() {
-    for (const [id, [path]] of Object.entries(inputMap)) $(id).value = getPath(state, path);
+    for (const [id, [path]] of Object.entries(inputMap)) {
+      if ($(id)) $(id).value = getPath(state, path);
+    }
     $('enemy-level').value = state.scenario.level;
     $('enemy-level-number').value = state.scenario.level;
     $('steel-path').checked = state.scenario.steelPath;
     $('eximus').checked = state.scenario.eximus;
+    if ($('tau-stacks')) $('tau-stacks').value = clamp(state.scenario.stacks?.tau ?? 0, 0, 10);
     for (const [id, field] of [
       ['catalyst', 'catalyst'],
       ['adapter', 'adapter'],
@@ -11827,7 +12217,10 @@ return module.exports;})();
     radiation: 'Confuses the target, making it attack nearby units.',
     viral: 'Increases damage dealt to Health while stacks remain; it does not boost Shield or Overguard damage.',
     void: 'Creates a bullet-attractor field around the target.',
-    tau: 'Tau damage has no standard weapon status effect in this calculator.',
+    tau: 'Applies Status Chance Vulnerability: +10% multiplicative Status Chance per stack, up to 10 stacks (+100%) for 8 seconds.',
+    bind: 'Tau + Impact: slain enemies pull nearby foes toward their body (5m base + 1m per stack, up to 10 stacks / 14m).',
+    marrow: 'Tau + Puncture: redirects incoming damage to afflicted enemies (15% base + 5% per stack, up to 8 stacks / 80% global cap).',
+    rend: 'Tau + Slash: slain enemies gain +20% Health Orb and +5% Energy Orb drop chance per stack (up to 10 stacks).',
     true: 'True damage has no standard status effect; it bypasses armor.',
   };
 
@@ -12763,6 +13156,7 @@ return module.exports;})();
         magnetic: 10,
         cold: 10,
         puncture: 5,
+        tau: 10,
       },
       labels = [];
     for (const [type, cap] of Object.entries(caps)) {
@@ -13577,6 +13971,7 @@ return module.exports;})();
     renderMods();
     renderArcanes();
     renderArchonShards();
+    renderWarframe();
     syncInputs();
     renderEditorList();
     renderRivenList();
@@ -15354,6 +15749,127 @@ return module.exports;})();
           { type: 'heat', value: 90 },
         ]).blast === 180,
         'Innate primary element follows mod order',
+      );
+      const tauAlone = combineElements({ impact: 50, puncture: 30, slash: 20 }, [
+        { type: 'tau', value: 90 },
+      ]);
+      assert(
+        tauAlone.tau === 90 && tauAlone.impact === 50 && !tauAlone.bind,
+        'Tau mod alone does not auto-combine with innate IPS',
+      );
+      const tauBind = combineElements({ impact: 50, puncture: 30, slash: 20 }, [
+        { type: 'tau', value: 90 },
+        { type: 'impact', value: 60 },
+        { type: 'slash', value: 24 },
+      ]);
+      assert(
+        tauBind.bind === 200 && !tauBind.tau && !tauBind.impact && tauBind.slash === 44,
+        'Tau + Impact mod combines into Bind in mod order while leaving later IPS untouched',
+      );
+      const tauMarrow = combineElements({ puncture: 40 }, [
+        { type: 'puncture', value: 48 },
+        { type: 'tau', value: 36 },
+      ]);
+      assert(
+        tauMarrow.marrow === 124 && !tauMarrow.tau && !tauMarrow.puncture,
+        'Tau + Puncture mod combines into Marrow',
+      );
+      const tauRend = combineElements({ slash: 40 }, [
+        { type: 'slash', value: 48 },
+        { type: 'tau', value: 36 },
+      ]);
+      assert(
+        tauRend.rend === 124 && !tauRend.tau && !tauRend.slash,
+        'Tau + Slash mod combines into Rend',
+      );
+      const tauPureElem = combineElements({ electricity: 100 }, [
+        { type: 'tau', value: 90 },
+        { type: 'impact', value: 0 },
+      ]);
+      assert(
+        tauPureElem.tau === 90 && !tauPureElem.bind,
+        'Pure elemental weapons without base physical damage do not form Bind/Marrow/Rend',
+      );
+      const tauTestState = defaultState(testDb),
+        tauEnemy = get(testDb, 'enemies', tauTestState.enemyId),
+        tauWeapon = calculateWeapon(testDb, tauTestState);
+      tauTestState.scenario.stacks.tau = 0;
+      const enemyNoTau = calculateEnemy(testDb, tauTestState, tauWeapon, tauEnemy);
+      tauTestState.scenario.stacks.tau = 10;
+      const enemyFullTau = calculateEnemy(testDb, tauTestState, tauWeapon, tauEnemy);
+      const procBefore = enemyNoTau.procs.find((p) => p.randomExpected > 0),
+        procAfter = procBefore && enemyFullTau.procs.find((p) => p.type === procBefore.type);
+      assert(
+        procBefore && procAfter && near(procAfter.randomExpected, procBefore.randomExpected * 2),
+        'Ten Tau stacks double enemy status chance multiplicatively',
+      );
+      const bryskoWf = get(testDb, 'warframes', 'brysko'),
+        rhinoWf = get(testDb, 'warframes', 'rhino'),
+        mirageWf = get(testDb, 'warframes', 'mirage');
+      assert(
+        !!bryskoWf &&
+          bryskoWf.abilities.some((a) => a.id === 'blood-gambit' && a.toggleable) &&
+          bryskoWf.abilities.some((a) => a.id === 'deadman-s-hand' && !a.toggleable),
+        'Brysko catalog includes toggleable Blood Gambit and non-toggleable Deadman’s Hand',
+      );
+      if (rhinoWf) {
+        const baseWfState = defaultState(testDb);
+        baseWfState.weaponId = 'burston-prime';
+        const baseWfRes = calculateEnemy(
+          testDb,
+          baseWfState,
+          calculateWeapon(testDb, baseWfState),
+          tauEnemy,
+        );
+        const roarState = clone(baseWfState);
+        roarState.warframeId = 'rhino';
+        roarState.abilityStrength = 200;
+        roarState.activeAbilities = ['roar', 'iron-skin'];
+        const roarRes = calculateEnemy(
+          testDb,
+          roarState,
+          calculateWeapon(testDb, roarState),
+          tauEnemy,
+        );
+        assert(
+          near(roarRes.layers.health.hit, baseWfRes.layers.health.hit * 2, 1e-3),
+          'Rhino Roar at 200% Strength doubles enemy hit damage while non-toggleable Iron Skin is ignored',
+        );
+      }
+      if (mirageWf) {
+        const baseMirage = defaultState(testDb);
+        baseMirage.weaponId = 'burston-prime';
+        const m0 = calculateWeapon(testDb, baseMirage);
+        const m1State = clone(baseMirage);
+        m1State.warframeId = 'mirage';
+        m1State.abilityStrength = 100;
+        m1State.activeAbilities = ['eclipse'];
+        const m1 = calculateWeapon(testDb, m1State);
+        assert(
+          near(m1.total, m0.total * 3, 1e-3),
+          'Mirage Solar Eclipse at 100% Strength triples total weapon damage',
+        );
+      }
+      if (bryskoWf && get(testDb, 'weapons', 'corecracker')) {
+        const ccState = defaultState(testDb);
+        ccState.weaponId = 'corecracker';
+        const ccBase = calculateWeapon(testDb, ccState);
+        ccState.warframeId = 'brysko';
+        ccState.abilityStrength = 100;
+        ccState.activeAbilities = ['blood-gambit'];
+        const ccBuffed = calculateWeapon(testDb, ccState);
+        assert(
+          near(ccBuffed.ms, ccBase.ms * 2.5, 1e-4),
+          'Brysko Blood Gambit applies +150% multishot on Corecracker at 100% Strength',
+        );
+      }
+      assert(
+        ['corecracker', 'vondar', 'rain-shine', 'dabormu'].every((id) => get(testDb, 'weapons', id)) &&
+          ['sensate-rounds', 'undying-rampage', 'rakhali-s-charge', 'redline-barrage', 'blazing-glory'].every(
+            (id) => get(testDb, 'mods', id),
+          ) &&
+          !!get(testDb, 'factions', 'fornax-drowners'),
+        'Update 45 Tau weapons, Sensate mods, Warframe augments, and Fornax Drowners faction are present',
       );
       const tiers = criticalTiers(2.4, 3);
       assert(
@@ -17622,8 +18138,29 @@ return module.exports;})();
     $('enemy-level-number').onchange = (e) => levelChange(e.target.value);
     $('reset-level').onclick = () => levelChange(100);
     for (const [id, [path, min, max]] of Object.entries(inputMap))
-      $(id).oninput = (e) => {
-        setPath(state, path, clamp(e.target.value, min, max));
+      if ($(id))
+        $(id).oninput = (e) => {
+          const val = clamp(e.target.value, min, max);
+          setPath(state, path, val);
+          if (path === 'abilityStrength') {
+            if ($('ability-strength') && id !== 'ability-strength') $('ability-strength').value = val;
+            if ($('warframe-ability-strength') && id !== 'warframe-ability-strength')
+              $('warframe-ability-strength').value = val;
+            renderWarframe();
+          }
+          schedule();
+        };
+    if ($('warframe-select'))
+      $('warframe-select').onchange = (e) => {
+        state.warframeId = e.target.value;
+        state.activeAbilities = [];
+        state.activeAugments = [];
+        renderWarframe();
+        schedule();
+      };
+    if ($('tau-stacks'))
+      $('tau-stacks').oninput = (e) => {
+        state.scenario.stacks.tau = Math.floor(clamp(e.target.value, 0, 10));
         schedule();
       };
     for (const [id, field] of [
@@ -17940,6 +18477,26 @@ return module.exports;})();
       db['riven-splices'] ||= clone(bundled['riven-splices']);
       db['archon-shards'] ||= clone(bundled['archon-shards']);
       db['progenitor-library'] ||= clone(bundled['progenitor-library']);
+      db.warframes ||= clone(bundled.warframes);
+      const savedRules = ruleOf(db),
+        bundledIcons = ruleOf(bundled)?.statusIcons || {};
+      if (savedRules) {
+        savedRules.statusIcons ||= {};
+        for (const [type, path] of Object.entries(savedRules.statusIcons)) {
+          const cleanPath = safeImagePath(path);
+          if (cleanPath !== path || /\(xWhite\)\.png$/i.test(String(path || ''))) {
+            savedRules.statusIcons[type] =
+              bundledIcons[type] || STATUS_ICON_FILES[type] || 'images/placeholder.svg';
+            databaseDirty ||= hasIndexedCatalogue || !!legacyDatabase;
+          }
+        }
+        for (const [type, path] of Object.entries(bundledIcons)) {
+          if (!savedRules.statusIcons[type]) {
+            savedRules.statusIcons[type] = path;
+            databaseDirty ||= hasIndexedCatalogue || !!legacyDatabase;
+          }
+        }
+      }
       const retiredDispositions = records(db, 'weapons').some(
         (weapon) =>
           weapon.rivenDisposition != null &&
@@ -17980,6 +18537,8 @@ return module.exports;})();
               '. Bundled data will be used.';
           }
           db = clone(bundled);
+          if (indexedCategories.rivens?.category === 'rivens' && Array.isArray(indexedCategories.rivens.records))
+            db.rivens = indexedCategories.rivens;
           db.arsenal = saved?.arsenal || saved?.db?.arsenal || clone(bundled.arsenal);
           restoreIncarnonCatalog(db);
           restoreModRankDescriptions(db);
@@ -18093,6 +18652,22 @@ return module.exports;})();
           databaseDirty = hasIndexedCatalogue || !!legacyDatabase;
         }
       }
+      for (const wf of records(db, 'warframes')) {
+        const freshWf = get(bundled, 'warframes', wf.id);
+        if (!freshWf) continue;
+        if (!arr(wf.augments).length && arr(freshWf.augments).length) {
+          wf.augments = clone(freshWf.augments);
+          databaseDirty = hasIndexedCatalogue || !!legacyDatabase;
+        }
+        for (const ab of arr(wf.abilities)) {
+          const freshAb = arr(freshWf.abilities).find((x) => x.id === ab.id);
+          if (freshAb && (ab.icon !== freshAb.icon || ab.iconSource !== freshAb.iconSource)) {
+            ab.icon = freshAb.icon;
+            ab.iconSource = freshAb.iconSource;
+            databaseDirty = hasIndexedCatalogue || !!legacyDatabase;
+          }
+        }
+      }
       const iconRules = ruleOf(db),
         defaultIcons = ruleOf(bundled).statusIcons || {};
       iconRules.statusIcons ||= {};
@@ -18106,6 +18681,7 @@ return module.exports;})();
       renderMods();
       renderArcanes();
       renderArchonShards();
+      renderWarframe();
       syncInputs();
       renderRivenList();
       bind();

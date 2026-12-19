@@ -1,7 +1,7 @@
 {
   "category": "stances",
   "schemaVersion": 1,
-  "snapshot": "2026-10-19",
+  "snapshot": "2026-12-19",
   "sources": [
     {
       "url": "https://wiki.warframe.com/w/Module:Stances/data",
@@ -41,7 +41,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -100,7 +100,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -440,7 +440,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -660,7 +660,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -872,7 +872,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -905,7 +905,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -961,7 +961,7 @@
           "hits": [
             {
               "multiplier": 12,
-              "hits": 1,
+              "hits": 2,
               "forcedProcs": [],
               "type": "",
               "slashMultiplier": 0,
@@ -1065,7 +1065,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -1571,7 +1571,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -1751,7 +1751,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -2050,7 +2050,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -2278,7 +2278,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -2550,7 +2550,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -2682,7 +2682,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -2901,7 +2901,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -3100,7 +3100,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -3171,7 +3171,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -3383,7 +3383,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -3657,7 +3657,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -3901,7 +3901,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -3939,7 +3939,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -4127,7 +4127,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -4318,7 +4318,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -4498,7 +4498,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -4710,7 +4710,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -4906,7 +4906,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -5201,7 +5201,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -5374,7 +5374,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -5616,7 +5616,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -5914,7 +5914,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -6284,7 +6284,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -6590,7 +6590,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -6631,7 +6631,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -6811,7 +6811,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -7252,7 +7252,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -7507,7 +7507,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -7841,7 +7841,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -8005,7 +8005,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -8226,7 +8226,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -8398,7 +8398,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -8618,7 +8618,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -8806,7 +8806,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -9077,7 +9077,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -9409,7 +9409,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -9610,7 +9610,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -9764,7 +9764,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -9928,7 +9928,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -10236,7 +10236,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -10560,7 +10560,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -10732,7 +10732,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -11016,7 +11016,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -11286,7 +11286,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -11488,7 +11488,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -11706,7 +11706,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -11816,8 +11816,16 @@
           "duration": 1.3,
           "hits": [
             {
-              "multiplier": 2.5,
+              "multiplier": 10,
               "hits": 5,
+              "forcedProcs": [],
+              "type": "",
+              "slashMultiplier": 0,
+              "impactMultiplier": 0
+            },
+            {
+              "multiplier": 4,
+              "hits": 1,
               "forcedProcs": [],
               "type": "",
               "slashMultiplier": 0,
@@ -12108,7 +12116,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -12262,7 +12270,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -12337,7 +12345,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -12402,7 +12410,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -12457,7 +12465,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -12765,7 +12773,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -13021,7 +13029,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -13185,7 +13193,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -13240,7 +13248,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -13506,7 +13514,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -13846,7 +13854,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -14042,7 +14050,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -14334,7 +14342,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -14674,7 +14682,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -14733,7 +14741,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -15031,7 +15039,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -15333,7 +15341,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -15513,7 +15521,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -15685,7 +15693,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -15760,7 +15768,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -16044,7 +16052,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -16232,7 +16240,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -16732,7 +16740,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -16984,7 +16992,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -17148,7 +17156,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -17186,7 +17194,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -17385,7 +17393,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -17573,7 +17581,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -17769,7 +17777,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -18109,7 +18117,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -18289,7 +18297,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -18613,7 +18621,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -18788,7 +18796,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -19040,7 +19048,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -19180,7 +19188,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -19416,7 +19424,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -19607,7 +19615,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -19931,7 +19939,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -20217,7 +20225,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -20258,7 +20266,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -20301,7 +20309,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -20342,7 +20350,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -20554,7 +20562,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -20597,7 +20605,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -20647,7 +20655,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -20701,7 +20709,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -20999,7 +21007,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -21183,7 +21191,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -21371,7 +21379,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -21674,7 +21682,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -21881,7 +21889,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -21954,7 +21962,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -22222,7 +22230,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -22265,7 +22273,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -22528,7 +22536,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -22759,7 +22767,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -23059,7 +23067,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -23336,7 +23344,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -23502,7 +23510,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -23545,7 +23553,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -23598,7 +23606,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     }
@@ -23635,7 +23643,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -23694,7 +23702,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -24034,7 +24042,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -24254,7 +24262,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -24466,7 +24474,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -24499,7 +24507,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -24555,7 +24563,7 @@
           "hits": [
             {
               "multiplier": 12,
-              "hits": 1,
+              "hits": 2,
               "forcedProcs": [],
               "type": "",
               "slashMultiplier": 0,
@@ -24659,7 +24667,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -25165,7 +25173,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -25345,7 +25353,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -25644,7 +25652,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -25872,7 +25880,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -26144,7 +26152,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -26276,7 +26284,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -26495,7 +26503,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -26694,7 +26702,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -26765,7 +26773,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -26977,7 +26985,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -27251,7 +27259,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -27495,7 +27503,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -27533,7 +27541,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -27721,7 +27729,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -27912,7 +27920,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -28092,7 +28100,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -28304,7 +28312,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -28500,7 +28508,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -28795,7 +28803,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -28968,7 +28976,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -29210,7 +29218,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -29508,7 +29516,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -29878,7 +29886,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -30184,7 +30192,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -30225,7 +30233,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -30405,7 +30413,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -30846,7 +30854,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -31101,7 +31109,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -31435,7 +31443,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -31599,7 +31607,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -31820,7 +31828,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -31992,7 +32000,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -32212,7 +32220,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -32400,7 +32408,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -32671,7 +32679,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -33003,7 +33011,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -33204,7 +33212,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -33358,7 +33366,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -33522,7 +33530,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -33830,7 +33838,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -34154,7 +34162,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -34326,7 +34334,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -34610,7 +34618,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -34880,7 +34888,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -35082,7 +35090,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -35300,7 +35308,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -35410,8 +35418,16 @@
           "duration": 1.3,
           "hits": [
             {
-              "multiplier": 2.5,
+              "multiplier": 10,
               "hits": 5,
+              "forcedProcs": [],
+              "type": "",
+              "slashMultiplier": 0,
+              "impactMultiplier": 0
+            },
+            {
+              "multiplier": 4,
+              "hits": 1,
               "forcedProcs": [],
               "type": "",
               "slashMultiplier": 0,
@@ -35702,7 +35718,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -35856,7 +35872,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -35931,7 +35947,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -35996,7 +36012,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -36051,7 +36067,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -36359,7 +36375,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -36615,7 +36631,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -36779,7 +36795,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -36834,7 +36850,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -37100,7 +37116,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -37440,7 +37456,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -37636,7 +37652,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -37928,7 +37944,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -38268,7 +38284,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -38327,7 +38343,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -38625,7 +38641,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -38927,7 +38943,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -39107,7 +39123,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -39279,7 +39295,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -39354,7 +39370,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -39638,7 +39654,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -39826,7 +39842,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -40326,7 +40342,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -40578,7 +40594,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -40742,7 +40758,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -40780,7 +40796,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -40979,7 +40995,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -41167,7 +41183,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -41363,7 +41379,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -41703,7 +41719,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -41883,7 +41899,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -42207,7 +42223,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -42382,7 +42398,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -42634,7 +42650,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -42774,7 +42790,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -43010,7 +43026,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -43201,7 +43217,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -43525,7 +43541,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -43811,7 +43827,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -43852,7 +43868,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -43895,7 +43911,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -43936,7 +43952,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -44148,7 +44164,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -44191,7 +44207,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -44241,7 +44257,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -44295,7 +44311,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -44593,7 +44609,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -44777,7 +44793,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -44965,7 +44981,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -45268,7 +45284,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -45475,7 +45491,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -45548,7 +45564,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -45816,7 +45832,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -45859,7 +45875,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -46122,7 +46138,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -46353,7 +46369,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -46653,7 +46669,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -46930,7 +46946,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -47096,7 +47112,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -47139,7 +47155,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -47192,7 +47208,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Stances/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     }

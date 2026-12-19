@@ -1,7 +1,7 @@
 {
   "category": "arcanes",
   "schemaVersion": 1,
-  "snapshot": "2026-10-19",
+  "snapshot": "2026-12-19",
   "sources": [
     {
       "url": "https://wiki.warframe.com/w/Module:Arcane/data",
@@ -31,7 +31,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Akimbo_Slip_Shot",
@@ -100,7 +100,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Acceleration",
@@ -129,7 +129,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Aegis",
@@ -158,7 +158,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Agility",
@@ -187,7 +187,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Arachne",
@@ -256,7 +256,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Avenger",
@@ -325,7 +325,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Awakening",
@@ -354,7 +354,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Barrier",
@@ -383,7 +383,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Battery",
@@ -412,7 +412,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Bellicose",
@@ -441,7 +441,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Blade_Charger",
@@ -470,7 +470,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Blessing",
@@ -499,7 +499,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Bodyguard",
@@ -528,7 +528,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Camisado",
@@ -557,7 +557,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Circumvent",
@@ -586,7 +586,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Concentration",
@@ -615,7 +615,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Consequence",
@@ -644,7 +644,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Crepuscular",
@@ -673,7 +673,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Deflection",
@@ -702,7 +702,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Double_Back",
@@ -731,7 +731,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Energize",
@@ -760,7 +760,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Eruption",
@@ -789,7 +789,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Escapist",
@@ -818,7 +818,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Expertise",
@@ -887,7 +887,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Fury",
@@ -916,7 +916,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Grace",
@@ -945,7 +945,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Guardian",
@@ -974,7 +974,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Healing",
@@ -1003,7 +1003,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Hot_Shot",
@@ -1032,7 +1032,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Ice",
@@ -1061,7 +1061,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Ice_Storm",
@@ -1090,7 +1090,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Impetus",
@@ -1119,7 +1119,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Intention",
@@ -1148,7 +1148,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Momentum",
@@ -1177,7 +1177,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Nullifier",
@@ -1206,7 +1206,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Persistence",
@@ -1235,7 +1235,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Phantasm",
@@ -1247,7 +1247,7 @@
       "id": "arcane-pistoleer",
       "name": "Arcane Pistoleer",
       "type": "Warframe",
-      "description": "On Pistol Weak Point Kill:\r\n60% chance for +102% Ammo Efficiency for 12s",
+      "description": "On Pistol Weak Point Kill:\r\n60% chance for Infinite Ammo for 12s",
       "maxRank": 5,
       "maxStacks": 1,
       "effects": [],
@@ -1260,11 +1260,12 @@
         []
       ],
       "limitations": [
-        "Arcane effect has not been modeled; the description is retained for editing."
+        "Arcane effect has not been modeled; the description is retained for editing.",
+        "Online mod/arcane description or rank changed; verify its conditional mechanics before inclusion in totals."
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Pistoleer",
@@ -1293,7 +1294,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Power_Ramp",
@@ -1362,7 +1363,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Precision",
@@ -1391,7 +1392,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Primary_Charger",
@@ -1420,7 +1421,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Pulse",
@@ -1489,7 +1490,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Rage",
@@ -1518,7 +1519,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Reaper",
@@ -1547,7 +1548,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Resistance",
@@ -1576,7 +1577,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Rise",
@@ -1605,7 +1606,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Steadfast",
@@ -1634,7 +1635,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Sculptor",
@@ -1703,7 +1704,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Strike",
@@ -1732,7 +1733,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Tanker",
@@ -1761,7 +1762,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Tempo",
@@ -1790,7 +1791,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Trickery",
@@ -1819,7 +1820,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Truculence",
@@ -1848,7 +1849,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Ultimatum",
@@ -1877,7 +1878,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Universal_Fallout",
@@ -1946,7 +1947,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Velocity",
@@ -1975,7 +1976,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Victory",
@@ -2004,7 +2005,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Warmth",
@@ -2033,7 +2034,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Cascadia_Accuracy",
@@ -2062,7 +2063,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Cascadia_Empowered",
@@ -2091,7 +2092,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Cascadia_Flare",
@@ -2120,7 +2121,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Cascadia_Overcharge",
@@ -2224,7 +2225,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Conjunction_Voltage",
@@ -2253,7 +2254,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Emergence_Dissipate",
@@ -2282,7 +2283,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Emergence_Renewed",
@@ -2311,7 +2312,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Emergence_Savior",
@@ -2340,7 +2341,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Eternal_Eradicate",
@@ -2352,7 +2353,7 @@
       "id": "eternal-logistics",
       "name": "Eternal Logistics",
       "type": "Amp",
-      "description": "On Void Sling:\r\n+72% Amp Ammo Efficiency for 8s",
+      "description": "On Void Sling:\r\n+75% Amp Ammo Efficiency for 8s",
       "maxRank": 5,
       "maxStacks": 1,
       "effects": [],
@@ -2365,11 +2366,12 @@
         []
       ],
       "limitations": [
-        "Arcane effect has not been modeled; the description is retained for editing."
+        "Arcane effect has not been modeled; the description is retained for editing.",
+        "Online mod/arcane description or rank changed; verify its conditional mechanics before inclusion in totals."
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Eternal_Logistics",
@@ -2398,7 +2400,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Eternal_Onslaught",
@@ -2425,7 +2427,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Brave",
@@ -2452,7 +2454,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Contagion",
@@ -2479,7 +2481,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Epidemic",
@@ -2506,7 +2508,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Force",
@@ -2533,7 +2535,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Hunt",
@@ -2560,7 +2562,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Might",
@@ -2587,7 +2589,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Triumph",
@@ -2614,7 +2616,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Valor",
@@ -2643,7 +2645,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Fractalized_Reset",
@@ -2672,7 +2674,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Longbow_Sharpshot",
@@ -2701,7 +2703,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Accelerant",
@@ -2730,7 +2732,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Aggress",
@@ -2759,7 +2761,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Anomaly",
@@ -2788,7 +2790,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Cadence",
@@ -2817,7 +2819,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Cloud",
@@ -2846,7 +2848,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Destruct",
@@ -2875,7 +2877,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Drive",
@@ -2904,7 +2906,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Elevate",
@@ -2933,7 +2935,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Firewall",
@@ -2962,7 +2964,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Glitch",
@@ -2991,7 +2993,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Husk",
@@ -3020,7 +3022,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Lockdown",
@@ -3049,7 +3051,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Melt",
@@ -3078,7 +3080,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Nourish",
@@ -3107,7 +3109,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Overload",
@@ -3136,7 +3138,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Repair",
@@ -3165,7 +3167,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Replenish",
@@ -3194,7 +3196,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Revert",
@@ -3223,7 +3225,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Vigor",
@@ -3252,7 +3254,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Afflictions",
@@ -3281,7 +3283,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Animosity",
@@ -3310,7 +3312,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Assimilation",
@@ -3339,7 +3341,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Careen",
@@ -3368,7 +3370,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Crescendo",
@@ -3397,7 +3399,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Doughty",
@@ -3426,7 +3428,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Duplicate",
@@ -3455,7 +3457,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Exposure",
@@ -3484,13 +3486,13 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Fortification",
       "image": "images/mods/arcane-MeleeFortification.png",
       "imageSource": "https://wiki.warframe.com/w/File:MeleeFortification.png",
-      "rarity": "Common"
+      "rarity": "Uncommon"
     },
     {
       "id": "melee-influence",
@@ -3513,7 +3515,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Influence",
@@ -3542,13 +3544,13 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Retaliation",
       "image": "images/mods/arcane-MeleeRetaliation.png",
       "imageSource": "https://wiki.warframe.com/w/File:MeleeRetaliation.png",
-      "rarity": "Common"
+      "rarity": "Uncommon"
     },
     {
       "id": "melee-vortex",
@@ -3571,7 +3573,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Vortex",
@@ -3600,7 +3602,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Molt_Augmented",
@@ -3629,7 +3631,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Molt_Efficiency",
@@ -3658,7 +3660,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Molt_Reconstruct",
@@ -3687,7 +3689,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Molt_Vigor",
@@ -3714,7 +3716,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Pax_Bolt",
@@ -3741,7 +3743,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Pax_Charge",
@@ -3768,7 +3770,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Pax_Seeker",
@@ -3795,7 +3797,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Pax_Soar",
@@ -3824,7 +3826,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Blight",
@@ -3853,7 +3855,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Bulwark",
@@ -3882,7 +3884,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Compression",
@@ -3988,7 +3990,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Crux",
@@ -4085,7 +4087,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Deadhead",
@@ -4114,7 +4116,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Debilitate",
@@ -4183,7 +4185,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Dexterity",
@@ -4212,7 +4214,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Exhilarate",
@@ -4241,7 +4243,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Frostbite",
@@ -4314,7 +4316,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Merciless",
@@ -4343,7 +4345,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Obstruct",
@@ -4372,7 +4374,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Overcharge",
@@ -4401,7 +4403,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Plated_Round",
@@ -4428,7 +4430,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Residual_Boils",
@@ -4455,7 +4457,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Residual_Malodor",
@@ -4482,7 +4484,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Residual_Shock",
@@ -4509,7 +4511,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Residual_Viremia",
@@ -4538,7 +4540,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Cryogenic",
@@ -4635,7 +4637,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Deadhead",
@@ -4704,7 +4706,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Dexterity",
@@ -4733,7 +4735,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Encumber",
@@ -4762,7 +4764,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Enervate",
@@ -4791,7 +4793,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Fortifier",
@@ -4820,7 +4822,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Irradiate",
@@ -4849,7 +4851,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Kinship",
@@ -4922,7 +4924,7 @@
       "limitations": [],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Merciless",
@@ -4951,7 +4953,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Outburst",
@@ -4980,7 +4982,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Shiver",
@@ -5009,7 +5011,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Surge",
@@ -5038,7 +5040,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Shotgun_Vendetta",
@@ -5067,7 +5069,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Theorem_Contagion",
@@ -5096,7 +5098,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Theorem_Demulcent",
@@ -5125,7 +5127,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Theorem_Infection",
@@ -5152,7 +5154,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Forge",
@@ -5179,7 +5181,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Fury",
@@ -5206,7 +5208,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Ghost",
@@ -5233,7 +5235,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Null",
@@ -5260,7 +5262,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Shadow",
@@ -5287,7 +5289,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Spike",
@@ -5314,7 +5316,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Strike",
@@ -5341,7 +5343,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Surge",
@@ -5368,7 +5370,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Tempo",
@@ -5395,7 +5397,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Trojan",
@@ -5424,7 +5426,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Zid-An_Asheir",
@@ -5453,7 +5455,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Zid-An_Haras",
@@ -5482,7 +5484,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Zid-An_Osbok",
@@ -5511,7 +5513,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Zid-An_Sek-Eel",
@@ -5540,13 +5542,390 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Zid-An_Uskos",
       "image": "images/mods/arcane-Zid-AnUskos.png",
       "imageSource": "https://wiki.warframe.com/w/File:Zid-AnUskos.png",
       "rarity": "Rare"
+    },
+    {
+      "id": "arcane-barricade",
+      "name": "Arcane Barricade",
+      "type": "Warframe",
+      "rarity": "Rare",
+      "description": "While Exalted Weapon is equipped: Set Damage Reduction to 70%. Ignores other sources of Damage Reduction.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "limitations": [
+        "Arcane effect has not been modeled; the description is retained for editing."
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Arcane_Barricade",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ArcaneBarricade.png"
+    },
+    {
+      "id": "arcane-excision",
+      "name": "Arcane Excision",
+      "type": "Warframe",
+      "rarity": "Rare",
+      "description": "On Ability Slash Damage: Gain +12% Health Regeneration/s for 6s.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "limitations": [
+        "Arcane effect has not been modeled; the description is retained for editing."
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Arcane_Excision",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ArcaneExcision.png"
+    },
+    {
+      "id": "arcane-glacier",
+      "name": "Arcane Glacier",
+      "type": "Warframe",
+      "rarity": "Rare",
+      "description": "On Ability Cold Status: +60% Ability Damage on targets affected by Cold Status for 7s.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "limitations": [
+        "Arcane effect has not been modeled; the description is retained for editing."
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Arcane_Glacier",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ArcaneGlacier.png"
+    },
+    {
+      "id": "arcane-investment",
+      "name": "Arcane Investment",
+      "type": "Warframe",
+      "rarity": "Rare",
+      "description": "On Energy Pickup: increases max Energy by 12, max 600.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "limitations": [
+        "Arcane effect has not been modeled; the description is retained for editing."
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Arcane_Investment",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ArcaneInvestment.png"
+    },
+    {
+      "id": "arcane-rapport",
+      "name": "Arcane Rapport",
+      "type": "Warframe",
+      "rarity": "Rare",
+      "description": "On Ability Blast Damage: Companion Weapon Damage increased by 300% for 5s.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "limitations": [
+        "Arcane effect has not been modeled; the description is retained for editing."
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Arcane_Rapport",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ArcaneRapport.png"
+    },
+    {
+      "id": "arcane-thermodynamic",
+      "name": "Arcane Thermodynamic",
+      "type": "Warframe",
+      "rarity": "Rare",
+      "description": "On Energy Pickup:\r\n+24% Weapon Cold Damage. Stacks up to 10x. for 20s\r\nOn Health Pickup:\r\n+24% Weapon Heat Damage. Stacks up to 10x. for 20s",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "limitations": [
+        "Arcane effect has not been modeled; the description is retained for editing."
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Arcane_Thermodynamic",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ArcaneThermodynamic.png"
+    },
+    {
+      "id": "arcane-transposition",
+      "name": "Arcane Transposition",
+      "type": "Warframe",
+      "rarity": "Rare",
+      "description": "When Health is Above 1000: Convert Health into Energy at a rate of 6/s.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "limitations": [
+        "Arcane effect has not been modeled; the description is retained for editing."
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Arcane_Transposition",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ArcaneTransposition.png"
+    },
+    {
+      "id": "magus-phase",
+      "name": "Magus Phase",
+      "type": "Operator",
+      "rarity": "Rare",
+      "description": "On Void Sling: Each enemy passed through deals Damage equal to 6% of max Health per stack of Impact Status on the victim to other enemies within 15m.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "limitations": [
+        "Arcane effect has not been modeled; the description is retained for editing."
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Magus_Phase",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:MagusPhase.png"
+    },
+    {
+      "id": "melee-scourge",
+      "name": "Melee Scourge",
+      "type": "Melee",
+      "rarity": "Rare",
+      "description": "On Melee Hit: 15% chance to apply 7 random Status Effects as long as Combo Count is less than 5x.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "limitations": [
+        "Arcane effect has not been modeled; the description is retained for editing."
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Melee_Scourge",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:MeleeScourge.png"
+    },
+    {
+      "id": "primary-darkshot",
+      "name": "Primary Darkshot",
+      "type": "Primary",
+      "rarity": "Rare",
+      "description": "On Player Invisible upon damaging Overguard: +300% Critical Chance for 24 seconds.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "limitations": [
+        "Arcane effect has not been modeled; the description is retained for editing."
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Primary_Darkshot",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:PrimaryDarkshot.png"
+    },
+    {
+      "id": "secondary-dauntless",
+      "name": "Secondary Dauntless",
+      "type": "Secondary",
+      "rarity": "Rare",
+      "description": "Consume 18 Overguard per hit to increase weapon's base damage by 200% of consumed Overguard.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "limitations": [
+        "Arcane effect has not been modeled; the description is retained for editing."
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Secondary_Dauntless",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:SecondaryDauntless.png"
+    },
+    {
+      "id": "secondary-targe",
+      "name": "Secondary Targe",
+      "type": "Secondary",
+      "rarity": "Rare",
+      "description": "On Shield Break: For 3s, Weak Point kills restore +48% of max Shields.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "limitations": [
+        "Arcane effect has not been modeled; the description is retained for editing."
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Secondary_Targe",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:SecondaryTarge.png"
+    },
+    {
+      "id": "shotgun-chipflip",
+      "name": "Shotgun Chipflip",
+      "type": "Primary",
+      "rarity": "Rare",
+      "description": "Weak Point hits with 3 pellets: +150% Critical Hit Chance for 5s.\r\nNon-Weak Point hits with 3 pellets: +150% Critical Hit Damage for 5s.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "limitations": [
+        "Arcane effect has not been modeled; the description is retained for editing."
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Shotgun_Chipflip",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ShotgunChipflip.png"
     }
   ],
   "onlineReference": {
@@ -5569,7 +5948,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Akimbo_Slip_Shot",
@@ -5637,7 +6016,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Acceleration",
@@ -5663,7 +6042,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Aegis",
@@ -5689,7 +6068,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Agility",
@@ -5715,7 +6094,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Arachne",
@@ -5783,7 +6162,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Avenger",
@@ -5851,7 +6230,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Awakening",
@@ -5877,7 +6256,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Barrier",
@@ -5903,7 +6282,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Battery",
@@ -5929,7 +6308,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Bellicose",
@@ -5955,7 +6334,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Blade_Charger",
@@ -5981,7 +6360,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Blessing",
@@ -6007,7 +6386,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Bodyguard",
@@ -6033,7 +6412,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Camisado",
@@ -6059,7 +6438,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Circumvent",
@@ -6085,7 +6464,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Concentration",
@@ -6111,7 +6490,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Consequence",
@@ -6137,7 +6516,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Crepuscular",
@@ -6163,7 +6542,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Deflection",
@@ -6189,7 +6568,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Double_Back",
@@ -6215,7 +6594,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Energize",
@@ -6241,7 +6620,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Eruption",
@@ -6267,7 +6646,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Escapist",
@@ -6293,7 +6672,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Expertise",
@@ -6361,7 +6740,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Fury",
@@ -6387,7 +6766,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Grace",
@@ -6413,7 +6792,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Guardian",
@@ -6439,7 +6818,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Healing",
@@ -6465,7 +6844,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Hot_Shot",
@@ -6491,7 +6870,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Ice",
@@ -6517,7 +6896,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Ice_Storm",
@@ -6543,7 +6922,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Impetus",
@@ -6569,7 +6948,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Intention",
@@ -6595,7 +6974,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Momentum",
@@ -6621,7 +7000,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Nullifier",
@@ -6647,7 +7026,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Persistence",
@@ -6673,7 +7052,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Phantasm",
@@ -6685,7 +7064,7 @@
       "name": "Arcane Pistoleer",
       "type": "Warframe",
       "rarity": "Rare",
-      "description": "On Pistol Weak Point Kill:\r\n60% chance for +102% Ammo Efficiency for 12s",
+      "description": "On Pistol Weak Point Kill:\r\n60% chance for Infinite Ammo for 12s",
       "maxRank": 5,
       "maxStacks": 1,
       "effects": [],
@@ -6699,7 +7078,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Pistoleer",
@@ -6725,7 +7104,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Power_Ramp",
@@ -6793,7 +7172,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Precision",
@@ -6819,7 +7198,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Primary_Charger",
@@ -6845,7 +7224,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Pulse",
@@ -6913,7 +7292,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Rage",
@@ -6939,7 +7318,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Reaper",
@@ -6965,7 +7344,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Resistance",
@@ -6991,7 +7370,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Rise",
@@ -7017,7 +7396,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Steadfast",
@@ -7043,7 +7422,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Sculptor",
@@ -7111,7 +7490,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Strike",
@@ -7137,7 +7516,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Tanker",
@@ -7163,7 +7542,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Tempo",
@@ -7189,7 +7568,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Trickery",
@@ -7215,7 +7594,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Truculence",
@@ -7241,7 +7620,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Ultimatum",
@@ -7267,7 +7646,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Universal_Fallout",
@@ -7335,7 +7714,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Velocity",
@@ -7361,7 +7740,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Victory",
@@ -7387,7 +7766,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Arcane_Warmth",
@@ -7413,7 +7792,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Cascadia_Accuracy",
@@ -7439,7 +7818,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Cascadia_Empowered",
@@ -7465,7 +7844,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Cascadia_Flare",
@@ -7491,7 +7870,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Cascadia_Overcharge",
@@ -7594,7 +7973,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Conjunction_Voltage",
@@ -7620,7 +7999,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Emergence_Dissipate",
@@ -7646,7 +8025,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Emergence_Renewed",
@@ -7672,7 +8051,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Emergence_Savior",
@@ -7698,7 +8077,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Eternal_Eradicate",
@@ -7710,7 +8089,7 @@
       "name": "Eternal Logistics",
       "type": "Amp",
       "rarity": "Rare",
-      "description": "On Void Sling:\r\n+72% Amp Ammo Efficiency for 8s",
+      "description": "On Void Sling:\r\n+75% Amp Ammo Efficiency for 8s",
       "maxRank": 5,
       "maxStacks": 1,
       "effects": [],
@@ -7724,7 +8103,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Eternal_Logistics",
@@ -7750,7 +8129,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Eternal_Onslaught",
@@ -7774,7 +8153,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Brave",
@@ -7798,7 +8177,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Contagion",
@@ -7822,7 +8201,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Epidemic",
@@ -7846,7 +8225,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Force",
@@ -7870,7 +8249,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Hunt",
@@ -7894,7 +8273,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Might",
@@ -7918,7 +8297,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Triumph",
@@ -7942,7 +8321,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exodia_Valor",
@@ -7968,7 +8347,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Fractalized_Reset",
@@ -7994,7 +8373,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Longbow_Sharpshot",
@@ -8020,7 +8399,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Accelerant",
@@ -8046,7 +8425,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Aggress",
@@ -8072,7 +8451,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Anomaly",
@@ -8098,7 +8477,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Cadence",
@@ -8124,7 +8503,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Cloud",
@@ -8150,7 +8529,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Destruct",
@@ -8176,7 +8555,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Drive",
@@ -8202,7 +8581,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Elevate",
@@ -8228,7 +8607,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Firewall",
@@ -8254,7 +8633,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Glitch",
@@ -8280,7 +8659,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Husk",
@@ -8306,7 +8685,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Lockdown",
@@ -8332,7 +8711,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Melt",
@@ -8358,7 +8737,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Nourish",
@@ -8384,7 +8763,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Overload",
@@ -8410,7 +8789,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Repair",
@@ -8436,7 +8815,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Replenish",
@@ -8462,7 +8841,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Revert",
@@ -8488,7 +8867,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Magus_Vigor",
@@ -8514,7 +8893,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Afflictions",
@@ -8540,7 +8919,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Animosity",
@@ -8566,7 +8945,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Assimilation",
@@ -8592,7 +8971,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Careen",
@@ -8618,7 +8997,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Crescendo",
@@ -8644,7 +9023,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Doughty",
@@ -8670,7 +9049,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Duplicate",
@@ -8696,7 +9075,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Exposure",
@@ -8707,7 +9086,7 @@
       "id": "melee-fortification",
       "name": "Melee Fortification",
       "type": "Melee",
-      "rarity": "Common",
+      "rarity": "Uncommon",
       "description": "On Melee Kill: +210 Armor for 10s",
       "maxRank": 5,
       "maxStacks": 1,
@@ -8722,7 +9101,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Fortification",
@@ -8748,7 +9127,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Influence",
@@ -8759,7 +9138,7 @@
       "id": "melee-retaliation",
       "name": "Melee Retaliation",
       "type": "Melee",
-      "rarity": "Common",
+      "rarity": "Uncommon",
       "description": "Gain 30% Melee Damage for every 200 current Shields, up to 420%. Bonus halved for Overshields.",
       "maxRank": 5,
       "maxStacks": 1,
@@ -8774,7 +9153,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Retaliation",
@@ -8800,7 +9179,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Melee_Vortex",
@@ -8826,7 +9205,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Molt_Augmented",
@@ -8852,7 +9231,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Molt_Efficiency",
@@ -8878,7 +9257,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Molt_Reconstruct",
@@ -8904,7 +9283,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Molt_Vigor",
@@ -8928,7 +9307,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Pax_Bolt",
@@ -8952,7 +9331,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Pax_Charge",
@@ -8976,7 +9355,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Pax_Seeker",
@@ -9000,7 +9379,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Pax_Soar",
@@ -9026,7 +9405,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Blight",
@@ -9052,7 +9431,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Bulwark",
@@ -9078,7 +9457,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Compression",
@@ -9181,7 +9560,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Crux",
@@ -9277,7 +9656,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Deadhead",
@@ -9303,7 +9682,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Debilitate",
@@ -9371,7 +9750,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Dexterity",
@@ -9397,7 +9776,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Exhilarate",
@@ -9423,7 +9802,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Frostbite",
@@ -9495,7 +9874,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Merciless",
@@ -9521,7 +9900,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Obstruct",
@@ -9547,7 +9926,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Overcharge",
@@ -9573,7 +9952,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Primary_Plated_Round",
@@ -9597,7 +9976,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Residual_Boils",
@@ -9621,7 +10000,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Residual_Malodor",
@@ -9645,7 +10024,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Residual_Shock",
@@ -9669,7 +10048,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Residual_Viremia",
@@ -9695,7 +10074,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Cryogenic",
@@ -9791,7 +10170,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Deadhead",
@@ -9859,7 +10238,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Dexterity",
@@ -9885,7 +10264,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Encumber",
@@ -9911,7 +10290,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Enervate",
@@ -9937,7 +10316,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Fortifier",
@@ -9963,7 +10342,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Irradiate",
@@ -9989,7 +10368,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Kinship",
@@ -10061,7 +10440,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Merciless",
@@ -10087,7 +10466,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Outburst",
@@ -10113,7 +10492,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Shiver",
@@ -10139,7 +10518,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Secondary_Surge",
@@ -10165,7 +10544,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Shotgun_Vendetta",
@@ -10191,7 +10570,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Theorem_Contagion",
@@ -10217,7 +10596,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Theorem_Demulcent",
@@ -10243,7 +10622,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Theorem_Infection",
@@ -10267,7 +10646,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Forge",
@@ -10291,7 +10670,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Fury",
@@ -10315,7 +10694,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Ghost",
@@ -10339,7 +10718,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Null",
@@ -10363,7 +10742,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Shadow",
@@ -10387,7 +10766,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Spike",
@@ -10411,7 +10790,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Strike",
@@ -10435,7 +10814,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Surge",
@@ -10459,7 +10838,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Tempo",
@@ -10483,7 +10862,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Virtuos_Trojan",
@@ -10509,7 +10888,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Zid-An_Asheir",
@@ -10535,7 +10914,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Zid-An_Haras",
@@ -10561,7 +10940,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Zid-An_Osbok",
@@ -10587,7 +10966,7 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Zid-An_Sek-Eel",
@@ -10613,12 +10992,350 @@
       ],
       "source": {
         "url": "https://wiki.warframe.com/w/Module:Arcane/data",
-        "snapshot": "2026-10-19",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Zid-An_Uskos",
       "image": "images/mods/arcane-Zid-AnUskos.png",
       "imageSource": "https://wiki.warframe.com/w/File:Zid-AnUskos.png"
+    },
+    "arcane-barricade": {
+      "id": "arcane-barricade",
+      "name": "Arcane Barricade",
+      "type": "Warframe",
+      "rarity": "Rare",
+      "description": "While Exalted Weapon is equipped: Set Damage Reduction to 70%. Ignores other sources of Damage Reduction.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Arcane_Barricade",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ArcaneBarricade.png"
+    },
+    "arcane-excision": {
+      "id": "arcane-excision",
+      "name": "Arcane Excision",
+      "type": "Warframe",
+      "rarity": "Rare",
+      "description": "On Ability Slash Damage: Gain +12% Health Regeneration/s for 6s.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Arcane_Excision",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ArcaneExcision.png"
+    },
+    "arcane-glacier": {
+      "id": "arcane-glacier",
+      "name": "Arcane Glacier",
+      "type": "Warframe",
+      "rarity": "Rare",
+      "description": "On Ability Cold Status: +60% Ability Damage on targets affected by Cold Status for 7s.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Arcane_Glacier",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ArcaneGlacier.png"
+    },
+    "arcane-investment": {
+      "id": "arcane-investment",
+      "name": "Arcane Investment",
+      "type": "Warframe",
+      "rarity": "Rare",
+      "description": "On Energy Pickup: increases max Energy by 12, max 600.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Arcane_Investment",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ArcaneInvestment.png"
+    },
+    "arcane-rapport": {
+      "id": "arcane-rapport",
+      "name": "Arcane Rapport",
+      "type": "Warframe",
+      "rarity": "Rare",
+      "description": "On Ability Blast Damage: Companion Weapon Damage increased by 300% for 5s.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Arcane_Rapport",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ArcaneRapport.png"
+    },
+    "arcane-thermodynamic": {
+      "id": "arcane-thermodynamic",
+      "name": "Arcane Thermodynamic",
+      "type": "Warframe",
+      "rarity": "Rare",
+      "description": "On Energy Pickup:\r\n+24% Weapon Cold Damage. Stacks up to 10x. for 20s\r\nOn Health Pickup:\r\n+24% Weapon Heat Damage. Stacks up to 10x. for 20s",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Arcane_Thermodynamic",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ArcaneThermodynamic.png"
+    },
+    "arcane-transposition": {
+      "id": "arcane-transposition",
+      "name": "Arcane Transposition",
+      "type": "Warframe",
+      "rarity": "Rare",
+      "description": "When Health is Above 1000: Convert Health into Energy at a rate of 6/s.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Arcane_Transposition",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ArcaneTransposition.png"
+    },
+    "magus-phase": {
+      "id": "magus-phase",
+      "name": "Magus Phase",
+      "type": "Operator",
+      "rarity": "Rare",
+      "description": "On Void Sling: Each enemy passed through deals Damage equal to 6% of max Health per stack of Impact Status on the victim to other enemies within 15m.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Magus_Phase",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:MagusPhase.png"
+    },
+    "melee-scourge": {
+      "id": "melee-scourge",
+      "name": "Melee Scourge",
+      "type": "Melee",
+      "rarity": "Rare",
+      "description": "On Melee Hit: 15% chance to apply 7 random Status Effects as long as Combo Count is less than 5x.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Melee_Scourge",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:MeleeScourge.png"
+    },
+    "primary-darkshot": {
+      "id": "primary-darkshot",
+      "name": "Primary Darkshot",
+      "type": "Primary",
+      "rarity": "Rare",
+      "description": "On Player Invisible upon damaging Overguard: +300% Critical Chance for 24 seconds.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Primary_Darkshot",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:PrimaryDarkshot.png"
+    },
+    "secondary-dauntless": {
+      "id": "secondary-dauntless",
+      "name": "Secondary Dauntless",
+      "type": "Secondary",
+      "rarity": "Rare",
+      "description": "Consume 18 Overguard per hit to increase weapon's base damage by 200% of consumed Overguard.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Secondary_Dauntless",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:SecondaryDauntless.png"
+    },
+    "secondary-targe": {
+      "id": "secondary-targe",
+      "name": "Secondary Targe",
+      "type": "Secondary",
+      "rarity": "Rare",
+      "description": "On Shield Break: For 3s, Weak Point kills restore +48% of max Shields.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Secondary_Targe",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:SecondaryTarge.png"
+    },
+    "shotgun-chipflip": {
+      "id": "shotgun-chipflip",
+      "name": "Shotgun Chipflip",
+      "type": "Primary",
+      "rarity": "Rare",
+      "description": "Weak Point hits with 3 pellets: +150% Critical Hit Chance for 5s.\r\nNon-Weak Point hits with 3 pellets: +150% Critical Hit Damage for 5s.",
+      "maxRank": 5,
+      "maxStacks": 1,
+      "effects": [],
+      "rankEffects": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "source": {
+        "url": "https://wiki.warframe.com/w/Module:Arcane/data",
+        "snapshot": "2026-12-19",
+        "license": "CC BY-NC-SA 3.0"
+      },
+      "wiki": "https://wiki.warframe.com/w/Shotgun_Chipflip",
+      "image": "images/placeholder.svg",
+      "imageSource": "https://wiki.warframe.com/w/File:ShotgunChipflip.png"
     }
   },
   "onlineHashes": {
@@ -10659,7 +11376,9 @@
     "arcane-nullifier": {},
     "arcane-persistence": {},
     "arcane-phantasm": {},
-    "arcane-pistoleer": {},
+    "arcane-pistoleer": {
+      "limitations": "e1b69943"
+    },
     "arcane-power-ramp": {},
     "arcane-precision": {},
     "arcane-primary-charger": {},
@@ -10689,7 +11408,9 @@
     "emergence-renewed": {},
     "emergence-savior": {},
     "eternal-eradicate": {},
-    "eternal-logistics": {},
+    "eternal-logistics": {
+      "limitations": "e1b69943"
+    },
     "eternal-onslaught": {},
     "exodia-brave": {},
     "exodia-contagion": {},
@@ -10787,6 +11508,97 @@
     "zid-an-haras": {},
     "zid-an-osbok": {},
     "zid-an-sek-eel": {},
-    "zid-an-uskos": {}
+    "zid-an-uskos": {},
+    "arcane-barricade": {
+      "id": "cb4e8729",
+      "limitations": "f11adbfe",
+      "source": "835eb716",
+      "image": "07d4dc79",
+      "imageSource": "1b2a2417"
+    },
+    "arcane-excision": {
+      "id": "b0a01764",
+      "limitations": "f11adbfe",
+      "source": "835eb716",
+      "image": "07d4dc79",
+      "imageSource": "7d1e1878"
+    },
+    "arcane-glacier": {
+      "id": "280b1ef3",
+      "limitations": "f11adbfe",
+      "source": "835eb716",
+      "image": "07d4dc79",
+      "imageSource": "4c24c221"
+    },
+    "arcane-investment": {
+      "id": "5678afa3",
+      "limitations": "f11adbfe",
+      "source": "835eb716",
+      "image": "07d4dc79",
+      "imageSource": "f436ad67"
+    },
+    "arcane-rapport": {
+      "id": "0bfae34c",
+      "limitations": "f11adbfe",
+      "source": "835eb716",
+      "image": "07d4dc79",
+      "imageSource": "069a482a"
+    },
+    "arcane-thermodynamic": {
+      "id": "680ff4cc",
+      "limitations": "f11adbfe",
+      "source": "835eb716",
+      "image": "07d4dc79",
+      "imageSource": "ab08cdca"
+    },
+    "arcane-transposition": {
+      "id": "934d313b",
+      "limitations": "f11adbfe",
+      "source": "835eb716",
+      "image": "07d4dc79",
+      "imageSource": "32bc1afd"
+    },
+    "magus-phase": {
+      "id": "92c47190",
+      "limitations": "f11adbfe",
+      "source": "835eb716",
+      "image": "07d4dc79",
+      "imageSource": "c13c3d8c"
+    },
+    "melee-scourge": {
+      "id": "bec2a988",
+      "limitations": "f11adbfe",
+      "source": "835eb716",
+      "image": "07d4dc79",
+      "imageSource": "65b3868a"
+    },
+    "primary-darkshot": {
+      "id": "7d6bf3b6",
+      "limitations": "f11adbfe",
+      "source": "835eb716",
+      "image": "07d4dc79",
+      "imageSource": "999ccaba"
+    },
+    "secondary-dauntless": {
+      "id": "13e25c81",
+      "limitations": "f11adbfe",
+      "source": "835eb716",
+      "image": "07d4dc79",
+      "imageSource": "ff6cb0c3"
+    },
+    "secondary-targe": {
+      "id": "b15dd3fb",
+      "limitations": "f11adbfe",
+      "source": "835eb716",
+      "image": "07d4dc79",
+      "imageSource": "0c596c75"
+    },
+    "shotgun-chipflip": {
+      "id": "0e5909a9",
+      "limitations": "f11adbfe",
+      "source": "835eb716",
+      "image": "07d4dc79",
+      "imageSource": "49b008b9"
+    }
   }
 }

@@ -1,8 +1,10 @@
 # Data sources and attribution
 
 The main catalog JSON files and their embedded HTML copies were normalized from Warframe Wiki data
-on **11 October 2026**. Riven splice recipes were added from the official 7 October 2026 Icebind
-patch notes. Every category identifies its sources, and records retain their reference URL. The
+on **19 December 2026** (including **Update 45: Tau** weapons, mods, augments, arcanes, factions,
+enemies, and the Warframe & Abilities catalog). Riven splice recipes were added from the official 7
+October 2026 Icebind patch notes, and Riven IPS base tables were updated for Update 45's 1.5x IPS
+increase. Every category identifies its sources, and records retain their reference URL. The
 source's missing/sentinel values are preserved as unknown (`null`) with limitations rather than
 fabricated statistics.
 
@@ -17,8 +19,13 @@ fabricated statistics.
   simultaneous projectile components use `componentOf` links so radial damage and status
   applications resolve on the same shot.
 - [Enemies database](https://wiki.warframe.com/w/Module:Enemies/data): Grineer, Corpus, Infested,
-  Orokin, Sentient, Stalker, Narmer, Murmur, Techrot, Scaldra, Anarch, and unaffiliated partitions.
-  Base levels and body multipliers come from these partitions.
+  Orokin, Sentient, Fornax Drowners, Stalker, Narmer, Murmur, Techrot, Scaldra, Anarch, and
+  unaffiliated partitions. Base levels and body multipliers come from these partitions.
+- [Warframes database](https://wiki.warframe.com/w/Module:Warframes/data) and
+  [Abilities database](https://wiki.warframe.com/w/Module:Ability/data): playable Warframes
+  (including Brysko) and their abilities. Abilities that directly buff weapon damage, critical
+  chance/damage, status chance/damage, multishot, fire rate, or elemental damage are toggleable with
+  Ability Strength scaling; non-weapon-buff abilities remain non-toggleable.
 - [Mods database](https://wiki.warframe.com/w/Module:Mods/data) and
   [Arcane database](https://wiki.warframe.com/w/Module:Arcane/data): names, descriptions, ranks,
   polarities, compatibility and exclusions. Structured numeric effects were extracted from simple
@@ -68,9 +75,14 @@ fabricated statistics.
   [Heat](https://wiki.warframe.com/w/Damage/Heat_Damage),
   [Toxin](https://wiki.warframe.com/w/Damage/Toxin_Damage),
   [Electricity](https://wiki.warframe.com/w/Damage/Electricity_Damage),
-  [Gas](https://wiki.warframe.com/w/Damage/Gas_Damage), and
-  [Blast](https://wiki.warframe.com/w/Damage/Blast_Damage) pages for damaging-proc coefficients and
-  duration rules.
+  [Gas](https://wiki.warframe.com/w/Damage/Gas_Damage),
+  [Blast](https://wiki.warframe.com/w/Damage/Blast_Damage),
+  [Tau](https://wiki.warframe.com/w/Damage/Tau_Damage),
+  [Bind](https://wiki.warframe.com/w/Damage/Bind_Damage),
+  [Marrow](https://wiki.warframe.com/w/Damage/Marrow_Damage), and
+  [Rend](https://wiki.warframe.com/w/Damage/Rend_Damage) pages for status effect rules, Tau
+  multiplicative status chance vulnerability (+10%/stack up to 10 stacks), and Tau + IPS combination
+  rules.
 - [Riven Mods](https://wiki.warframe.com/w/Riven_Mods): classic attribute base tables, roll range
   (90–110%) and layouts (0.99, 1.2375/−0.495, 0.75, 0.9375/−0.75). Values are max-rank table values
   before disposition. Spliced traits use the combinations listed in

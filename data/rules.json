@@ -1,7 +1,7 @@
 {
   "category": "rules",
   "schemaVersion": 1,
-  "snapshot": "2026-10-11",
+  "snapshot": "2026-12-19",
   "sources": [
     {
       "url": "https://wiki.warframe.com/w/Enemy_Level_Scaling",
@@ -213,7 +213,10 @@
         "toxin": "images/status/DmgToxinSmall64.png",
         "true": "images/status/DmgTrueSmall64.png",
         "viral": "images/status/DmgViralSmall64.png",
-        "void": "images/status/DmgVoidSmall64.png"
+        "void": "images/status/DmgVoidSmall64.png",
+        "bind": "images/status/IconBind.png",
+        "marrow": "images/status/IconMarrow.png",
+        "rend": "images/status/IconRend.png"
       }
     }
   ]

@@ -1,7 +1,7 @@
 {
   "category": "riven-tables",
   "schemaVersion": 1,
-  "snapshot": "2026-10-11",
+  "snapshot": "2026-12-19",
   "sources": [
     {
       "url": "https://wiki.warframe.com/w/Riven_Mods",
@@ -482,17 +482,17 @@
       "id": "element:impact",
       "name": "impact damage",
       "values": {
-        "Rifle": 1.1997,
-        "Shotgun": 1.1997,
-        "Pistol": 1.1997,
-        "Archgun": 0.9,
-        "Melee": 1.197
+        "Rifle": 1.79955,
+        "Shotgun": 1.79955,
+        "Pistol": 1.79955,
+        "Archgun": 1.35,
+        "Melee": 1.7955
       },
       "positiveOnly": false,
       "negativeOnly": false,
       "source": {
         "url": "https://wiki.warframe.com/w/Riven_Mods",
-        "snapshot": "2026-10-11",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -500,17 +500,17 @@
       "id": "element:puncture",
       "name": "puncture damage",
       "values": {
-        "Rifle": 1.19997,
-        "Shotgun": 1.19997,
-        "Pistol": 1.19997,
-        "Archgun": 0.9,
-        "Melee": 1.19997
+        "Rifle": 1.799955,
+        "Shotgun": 1.799955,
+        "Pistol": 1.799955,
+        "Archgun": 1.35,
+        "Melee": 1.799955
       },
       "positiveOnly": false,
       "negativeOnly": false,
       "source": {
         "url": "https://wiki.warframe.com/w/Riven_Mods",
-        "snapshot": "2026-10-11",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
@@ -518,17 +518,17 @@
       "id": "element:slash",
       "name": "slash damage",
       "values": {
-        "Rifle": 1.1997,
-        "Shotgun": 1.1997,
-        "Pistol": 1.1997,
-        "Archgun": 0.9,
-        "Melee": 1.197
+        "Rifle": 1.79955,
+        "Shotgun": 1.79955,
+        "Pistol": 1.79955,
+        "Archgun": 1.35,
+        "Melee": 1.7955
       },
       "positiveOnly": false,
       "negativeOnly": false,
       "source": {
         "url": "https://wiki.warframe.com/w/Riven_Mods",
-        "snapshot": "2026-10-11",
+        "snapshot": "2026-12-19",
         "license": "CC BY-NC-SA 3.0"
       }
     },
