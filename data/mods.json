@@ -517,7 +517,8 @@
         "When Damaged:\r\n+10% Resistance to that Damage Type for 20s. Stacks up to 90%."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Adaptation.png",
-      "icon": "images/mods/icons/wiki/Adaptation.png"
+      "icon": "images/mods/icons/wiki/Adaptation.png",
+      "rarity": "Rare"
     },
     {
       "id": "adept-surge",
@@ -3234,7 +3235,9 @@
         null,
         "Consumed in the fusion process to power up existing Mods."
       ],
-      "iconSource": "https://wiki.warframe.com/w/File:AncientFusionCore(Common).png"
+      "iconSource": "https://wiki.warframe.com/w/File:AncientFusionCore(Common).png",
+      "rarity": "Common",
+      "icon": "images/mods/icons/wiki/AncientFusionCoreCommon.png"
     },
     {
       "id": "ancient-fusion-core-uncommon",
@@ -3290,7 +3293,8 @@
         "Consumed in the fusion process to power up existing Mods."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:AncientFusionCore(Uncommon).png",
-      "icon": "images/mods/icons/wiki/AncientFusionCore_Uncommon_.png"
+      "icon": "images/mods/icons/wiki/AncientFusionCore_Uncommon_.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "ancient-fusion-core-rare",
@@ -3345,7 +3349,9 @@
         null,
         "Consumed in the fusion process to power up existing Mods."
       ],
-      "iconSource": "https://wiki.warframe.com/w/File:AncientFusionCore(Rare).png"
+      "iconSource": "https://wiki.warframe.com/w/File:AncientFusionCore(Rare).png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/AncientFusionCoreRare.png"
     },
     {
       "id": "anemic-agility",
@@ -3703,7 +3709,8 @@
         "Digital extremists stand no chance when you have Anti-V on your side"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Anti-V.png",
-      "icon": "images/mods/icons/wiki/Anti-V.png"
+      "icon": "images/mods/icons/wiki/Anti-V.png",
+      "rarity": "Rare"
     },
     {
       "id": "anticipation",
@@ -4453,7 +4460,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ArgentScourge.png",
-      "icon": "images/mods/icons/wiki/ArgentScourge.png"
+      "icon": "images/mods/icons/wiki/ArgentScourge.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "argon-plating",
@@ -4889,7 +4897,8 @@
         "Converts Secondary ammo pickups to 50% of Ammo Pick Up."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ArrowMutation.png",
-      "icon": "images/mods/icons/wiki/ArrowMutation.png"
+      "icon": "images/mods/icons/wiki/ArrowMutation.png",
+      "rarity": "Rare"
     },
     {
       "id": "artillery-cheap-shot",
@@ -4935,7 +4944,8 @@
         "Forward Artillery has a +60% chance to not consume Dome Charges"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ArtilleryCheapShot.png",
-      "icon": "images/mods/icons/wiki/ArtilleryCheapShot.png"
+      "icon": "images/mods/icons/wiki/ArtilleryCheapShot.png",
+      "rarity": "Rare"
     },
     {
       "id": "assault-mode",
@@ -5109,7 +5119,8 @@
         "Fatal strikes against an enemy also perform a Codex Scan. Scans require an equipped Codex Scanner and an available charge."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:AstralAutopsy.png",
-      "icon": "images/mods/icons/wiki/AstralAutopsy.png"
+      "icon": "images/mods/icons/wiki/AstralAutopsy.png",
+      "rarity": "Rare"
     },
     {
       "id": "astral-bond",
@@ -5282,7 +5293,8 @@
         "Orbiting slashes and lashing strikes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:AstralTwilight.png",
-      "icon": "images/mods/icons/wiki/AstralTwilight.png"
+      "icon": "images/mods/icons/wiki/AstralTwilight.png",
+      "rarity": "Rare"
     },
     {
       "id": "atlantis-vulcan",
@@ -5326,7 +5338,8 @@
         "Rapid strikes, deceptive movements."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:AtlantisVulcan.png",
-      "icon": "images/mods/icons/wiki/AtlantisVulcan.png"
+      "icon": "images/mods/icons/wiki/AtlantisVulcan.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "atomic-fallout",
@@ -7037,7 +7050,8 @@
         "Reduce Forge Cooldown by 100s\r\nCooldown: 480s"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:BattleForge.png",
-      "icon": "images/mods/icons/wiki/BattleForge.png"
+      "icon": "images/mods/icons/wiki/BattleForge.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "battle-stations",
@@ -7083,7 +7097,8 @@
         "Boost Turret Damage by 65% for 26s\r\nCooldown: 240s"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:BattleStations.png",
-      "icon": "images/mods/icons/wiki/BattleStations.png"
+      "icon": "images/mods/icons/wiki/BattleStations.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "beguiling-lantern",
@@ -7610,7 +7625,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:BitingPiranha.png",
-      "icon": "images/mods/icons/wiki/BitingPiranha.png"
+      "icon": "images/mods/icons/wiki/BitingPiranha.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "blackout-pulse",
@@ -7666,7 +7682,8 @@
         "Electro-Magnetic Pulse that damages enemies and disables them temporarily."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:BlackoutPulse.png",
-      "icon": "images/mods/icons/wiki/BlackoutPulse.png"
+      "icon": "images/mods/icons/wiki/BlackoutPulse.png",
+      "rarity": "Rare"
     },
     {
       "id": "blade-of-truth",
@@ -7768,7 +7785,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Blade_Storm_(Stance)",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/mod-BladeStormStanceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:BladeStormStanceMod.png",
       "rankDescriptions": [
         null,
@@ -7777,7 +7794,8 @@
         "Stance: Project fierce Shadow Clones of Ash upon groups of distant enemies. Join the fray using Teleport. The Shadow Clones can be upgraded with mods."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:BladeStormModx256.png",
-      "icon": "images/mods/icons/wiki/BladeStormModx256.png"
+      "icon": "images/mods/icons/wiki/BladeStormModx256.png",
+      "rarity": "Common"
     },
     {
       "id": "bladed-rounds",
@@ -8282,7 +8300,8 @@
         "A blend of strong and rapid strikes with leaping combos."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:BleedingWillow.png",
-      "icon": "images/mods/icons/wiki/BleedingWillow.png"
+      "icon": "images/mods/icons/wiki/BleedingWillow.png",
+      "rarity": "Rare"
     },
     {
       "id": "blending-talons",
@@ -8370,7 +8389,8 @@
         "Reverse grip style emphasizing slashing and impaling strikes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:BlindJustice.png",
-      "icon": "images/mods/icons/wiki/BlindJustice.png"
+      "icon": "images/mods/icons/wiki/BlindJustice.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "blind-rage",
@@ -9667,7 +9687,8 @@
         "Temporarily stall Hull Breach for 45s\r\nCooldown: 300s"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:BreachQuanta.png",
-      "icon": "images/mods/icons/wiki/BreachQuanta.png"
+      "icon": "images/mods/icons/wiki/BreachQuanta.png",
+      "rarity": "Common"
     },
     {
       "id": "brief-respite",
@@ -9955,7 +9976,8 @@
         "Round-house attacks and leaping fists."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:BrutalTide.png",
-      "icon": "images/mods/icons/wiki/BrutalTide.png"
+      "icon": "images/mods/icons/wiki/BrutalTide.png",
+      "rarity": "Rare"
     },
     {
       "id": "brute-conditioning",
@@ -10120,7 +10142,8 @@
         "Sharpened blades dance with gunfire."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:BulletDance.png",
-      "icon": "images/mods/icons/wiki/BulletDance.png"
+      "icon": "images/mods/icons/wiki/BulletDance.png",
+      "rarity": "Rare"
     },
     {
       "id": "burdened-magazine",
@@ -10491,7 +10514,8 @@
         "Chaining combos."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:BurningWasp.png",
-      "icon": "images/mods/icons/wiki/BurningWasp.png"
+      "icon": "images/mods/icons/wiki/BurningWasp.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "bursting-mass",
@@ -10585,7 +10609,8 @@
         "Stance: Rip and rend with this Assault Saw stance."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Butcher'sRevelry.png",
-      "icon": "images/mods/icons/wiki/Butcher_sRevelry.png"
+      "icon": "images/mods/icons/wiki/Butcher_sRevelry.png",
+      "rarity": "Rare"
     },
     {
       "id": "buzz-kill",
@@ -10708,7 +10733,8 @@
         "Keeps your bytes tight and your bits fit"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ByteRyte.png",
-      "icon": "images/mods/icons/wiki/ByteRyte.png"
+      "icon": "images/mods/icons/wiki/ByteRyte.png",
+      "rarity": "Rare"
     },
     {
       "id": "calculated-redirection",
@@ -11313,7 +11339,8 @@
         "Strong slashes and quick stabs that keeps momentum forward."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CarvingMantis.png",
-      "icon": "images/mods/icons/wiki/CarvingMantis.png"
+      "icon": "images/mods/icons/wiki/CarvingMantis.png",
+      "rarity": "Rare"
     },
     {
       "id": "cat-s-eye",
@@ -11764,7 +11791,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CelestialNightfall.png",
-      "icon": "images/mods/icons/wiki/CelestialNightfall.png"
+      "icon": "images/mods/icons/wiki/CelestialNightfall.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "celestial-stomp",
@@ -12669,7 +12697,8 @@
         "Arcing strikes and focused combos."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ClashingForest.png",
-      "icon": "images/mods/icons/wiki/ClashingForest.png"
+      "icon": "images/mods/icons/wiki/ClashingForest.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "cleanse-corpus",
@@ -13131,7 +13160,8 @@
         "Arcing cuts with spinning finish."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CleavingWhirlwind.png",
-      "icon": "images/mods/icons/wiki/CleavingWhirlwind.png"
+      "icon": "images/mods/icons/wiki/CleavingWhirlwind.png",
+      "rarity": "Rare"
     },
     {
       "id": "clip-delegation",
@@ -13315,7 +13345,8 @@
         "Powerful arcing strikes with energetic flips."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CoilingViper.png",
-      "icon": "images/mods/icons/wiki/CoilingViper.png"
+      "icon": "images/mods/icons/wiki/CoilingViper.png",
+      "rarity": "Rare"
     },
     {
       "id": "cold-arrival",
@@ -14129,7 +14160,8 @@
         "Stopping cyber-crime in its tracks"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ComputerCop.png",
-      "icon": "images/mods/icons/wiki/ComputerCop.png"
+      "icon": "images/mods/icons/wiki/ComputerCop.png",
+      "rarity": "Rare"
     },
     {
       "id": "concealed-explosives",
@@ -14647,7 +14679,8 @@
         "+25.5% Speed"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ConicNozzle.png",
-      "icon": "images/mods/icons/wiki/ConicNozzle.png"
+      "icon": "images/mods/icons/wiki/ConicNozzle.png",
+      "rarity": "Rare"
     },
     {
       "id": "constitution",
@@ -15425,7 +15458,8 @@
         "Tempest Barrage Augment: Each projectile has a 100% chance of inflicting a Corrosive Status Effect. Tempest Barrage gains 100% Ability Strength."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CorrodingBarrage.png",
-      "icon": "images/mods/icons/wiki/CorrodingBarrage.png"
+      "icon": "images/mods/icons/wiki/CorrodingBarrage.png",
+      "rarity": "Rare"
     },
     {
       "id": "corrosive-projection",
@@ -15751,7 +15785,8 @@
         "Flares that distract enemy guided projectiles."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Countermeasures.png",
-      "icon": "images/mods/icons/wiki/Countermeasures.png"
+      "icon": "images/mods/icons/wiki/Countermeasures.png",
+      "rarity": "Common"
     },
     {
       "id": "counterweight",
@@ -16087,7 +16122,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CrashingHavoc.png",
-      "icon": "images/mods/icons/wiki/CrashingHavoc.png"
+      "icon": "images/mods/icons/wiki/CrashingHavoc.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "crashing-timber",
@@ -16131,7 +16167,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CrashingTimber.png",
-      "icon": "images/mods/icons/wiki/CrashingTimber.png"
+      "icon": "images/mods/icons/wiki/CrashingTimber.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "creeping-bullseye",
@@ -16420,7 +16457,8 @@
         "Strong whirlwind attacks."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CrimsonDervish.png",
-      "icon": "images/mods/icons/wiki/CrimsonDervish.png"
+      "icon": "images/mods/icons/wiki/CrimsonDervish.png",
+      "rarity": "Rare"
     },
     {
       "id": "crimson-fugue",
@@ -16476,7 +16514,8 @@
         "+27.5% Turret Damage per enemy destroyed, for 8s (Maximum 5 stacks)"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CrimsonFugue.png",
-      "icon": "images/mods/icons/wiki/CrimsonFugue.png"
+      "icon": "images/mods/icons/wiki/CrimsonFugue.png",
+      "rarity": "Rare"
     },
     {
       "id": "critical-deceleration",
@@ -17052,7 +17091,8 @@
         "Multi-angle strikes and deadly thrust attacks."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CrossingSnakes.png",
-      "icon": "images/mods/icons/wiki/CrossingSnakes.png"
+      "icon": "images/mods/icons/wiki/CrossingSnakes.png",
+      "rarity": "Rare"
     },
     {
       "id": "crowd-dispersion",
@@ -17156,7 +17196,8 @@
         "+100% Speed when no enemies within 3000m"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CruisingSpeed.png",
-      "icon": "images/mods/icons/wiki/CruisingSpeed.png"
+      "icon": "images/mods/icons/wiki/CruisingSpeed.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "crushing-ruin",
@@ -17200,7 +17241,8 @@
         "Aerial attacks with Crowd Control combos."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CrushingRuin.png",
-      "icon": "images/mods/icons/wiki/CrushingRuin.png"
+      "icon": "images/mods/icons/wiki/CrushingRuin.png",
+      "rarity": "Rare"
     },
     {
       "id": "cryo-coating",
@@ -17463,7 +17505,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CunningAspect.png",
-      "icon": "images/mods/icons/wiki/CunningAspect.png"
+      "icon": "images/mods/icons/wiki/CunningAspect.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "cunning-drift",
@@ -17553,7 +17596,8 @@
         "Undertow Augment: Allies can stand in the pool to regain 30% Health every 1.5s. Hydroid will restore 10% Health."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CurativeUndertow.png",
-      "icon": "images/mods/icons/wiki/CurativeUndertow.png"
+      "icon": "images/mods/icons/wiki/CurativeUndertow.png",
+      "rarity": "Rare"
     },
     {
       "id": "cutting-edge",
@@ -17713,7 +17757,8 @@
         "Brutal strikes with deft movement."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CycloneKraken.png",
-      "icon": "images/mods/icons/wiki/CycloneKraken.png"
+      "icon": "images/mods/icons/wiki/CycloneKraken.png",
+      "rarity": "Rare"
     },
     {
       "id": "da-ren",
@@ -18257,7 +18302,8 @@
         "Turret Cooldowns removed for 25s\r\nCooldown: 300s"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:DeathBlossom.png",
-      "icon": "images/mods/icons/wiki/DeathBlossom.png"
+      "icon": "images/mods/icons/wiki/DeathBlossom.png",
+      "rarity": "Rare"
     },
     {
       "id": "deceptive-bond",
@@ -18347,7 +18393,8 @@
         "Fierce, double-handed strikes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:DecisiveJudgement.png",
-      "icon": "images/mods/icons/wiki/DecisiveJudgement.png"
+      "icon": "images/mods/icons/wiki/DecisiveJudgement.png",
+      "rarity": "Rare"
     },
     {
       "id": "deep-freeze",
@@ -18476,7 +18523,8 @@
         "+9% Maximum Shields per enemy killed for 10s (Maximum 10 stacks)"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:DefensiveFire.png",
-      "icon": "images/mods/icons/wiki/DefensiveFire.png"
+      "icon": "images/mods/icons/wiki/DefensiveFire.png",
+      "rarity": "Rare"
     },
     {
       "id": "defiled-reckoning",
@@ -18564,7 +18612,8 @@
         "Sudden lashes, lethal slashes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:DefiledSnapdragon.png",
-      "icon": "images/mods/icons/wiki/DefiledSnapdragon.png"
+      "icon": "images/mods/icons/wiki/DefiledSnapdragon.png",
+      "rarity": "Rare"
     },
     {
       "id": "deft-tempo",
@@ -18853,7 +18902,8 @@
         "Upon completing research on an enemy, subsequent scans will reveal their weak points."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:DetectVulnerability.png",
-      "icon": "images/mods/icons/wiki/DetectVulnerability.png"
+      "icon": "images/mods/icons/wiki/DetectVulnerability.png",
+      "rarity": "Rare"
     },
     {
       "id": "diamond-skin",
@@ -19582,7 +19632,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:DividingBlades.png",
-      "icon": "images/mods/icons/wiki/DividingBlades.png"
+      "icon": "images/mods/icons/wiki/DividingBlades.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "dizzying-rounds",
@@ -20226,7 +20277,8 @@
         "Your digital virus buster"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Drive-Duster.png",
-      "icon": "images/mods/icons/wiki/Drive-Duster.png"
+      "icon": "images/mods/icons/wiki/Drive-Duster.png",
+      "rarity": "Rare"
     },
     {
       "id": "dual-rounds",
@@ -21044,7 +21096,8 @@
         "Rapid attacks using sword and shield."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:EleventhStorm.png",
-      "icon": "images/mods/icons/wiki/EleventhStorm.png"
+      "icon": "images/mods/icons/wiki/EleventhStorm.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "elusive-posture",
@@ -23191,7 +23244,8 @@
         "Stance: Summon a sword of pure light and immense power."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ExaltedBladeModx256.png",
-      "icon": "images/mods/icons/wiki/ExaltedBladeModx256.png"
+      "icon": "images/mods/icons/wiki/ExaltedBladeModx256.png",
+      "rarity": "Common"
     },
     {
       "id": "eximus-advantage",
@@ -23977,7 +24031,8 @@
         "Stance: Shrink down and take flight, while razorflies attack nearby enemies and amplify the damage they take."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:RazorwingModx256.png",
-      "icon": "images/mods/icons/wiki/RazorwingModx256.png"
+      "icon": "images/mods/icons/wiki/RazorwingModx256.png",
+      "rarity": "Common"
     },
     {
       "id": "failsafe",
@@ -24138,7 +24193,8 @@
         "Roiling, moaning, this realm of ours\r\n\r\nIn madness lost shall die"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Fass.png",
-      "icon": "images/mods/icons/wiki/Fass.png"
+      "icon": "images/mods/icons/wiki/Fass.png",
+      "rarity": "Rare"
     },
     {
       "id": "fass-canticle",
@@ -24479,7 +24535,8 @@
         "Teleport Augment: Teleport will perform a Finisher on the target, dealing 200% Extra Damage. 50% of Energy cost is refunded on a kill."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:FatalTeleport.png",
-      "icon": "images/mods/icons/wiki/FatalTeleport.png"
+      "icon": "images/mods/icons/wiki/FatalTeleport.png",
+      "rarity": "Rare"
     },
     {
       "id": "fateful-truth",
@@ -24523,7 +24580,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:FatefulTruth.png",
-      "icon": "images/mods/icons/wiki/FatefulTruth.png"
+      "icon": "images/mods/icons/wiki/FatefulTruth.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "fear-sense",
@@ -24929,7 +24987,8 @@
         "Powerful slashes and shield attacks."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:FinalHarbinger.png",
-      "icon": "images/mods/icons/wiki/FinalHarbinger.png"
+      "icon": "images/mods/icons/wiki/FinalHarbinger.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "final-tap",
@@ -25095,7 +25154,8 @@
         "Extinquish 1 fire\r\nCooldown: 230s"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:FireSuppression.png",
-      "icon": "images/mods/icons/wiki/FireSuppression.png"
+      "icon": "images/mods/icons/wiki/FireSuppression.png",
+      "rarity": "Common"
     },
     {
       "id": "fireball-frenzy",
@@ -25467,7 +25527,8 @@
         "Lifting strikes and whirlwind combos."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:FlailingBranch.png",
-      "icon": "images/mods/icons/wiki/FlailingBranch.png"
+      "icon": "images/mods/icons/wiki/FlailingBranch.png",
+      "rarity": "Rare"
     },
     {
       "id": "flak-shot",
@@ -32747,7 +32808,8 @@
         "+38% Speed and Boost Speed for 13s\r\nCooldown: 240s"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:FlowBurn.png",
-      "icon": "images/mods/icons/wiki/FlowBurn.png"
+      "icon": "images/mods/icons/wiki/FlowBurn.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "flux-overdrive",
@@ -33274,7 +33336,8 @@
         "Recall all Crew Members to the Railjack and Heal them for 75%\r\nCooldown: 240s"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:FormUp.png",
-      "icon": "images/mods/icons/wiki/FormUp.png"
+      "icon": "images/mods/icons/wiki/FormUp.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "fortifying-fire",
@@ -33320,7 +33383,8 @@
         "ON CRITICAL HIT: Replenish 3% of Shields"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:FortifyingFire.png",
-      "icon": "images/mods/icons/wiki/FortifyingFire.png"
+      "icon": "images/mods/icons/wiki/FortifyingFire.png",
+      "rarity": "Rare"
     },
     {
       "id": "fortitude",
@@ -33420,7 +33484,8 @@
         "+100% Forward Artillery Damage"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ForwardArtillery.png",
-      "icon": "images/mods/icons/wiki/ForwardArtillery.png"
+      "icon": "images/mods/icons/wiki/ForwardArtillery.png",
+      "rarity": "Rare"
     },
     {
       "id": "four-riders",
@@ -33464,7 +33529,8 @@
         "Fast strikes, powerful slams."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:FourRiders.png",
-      "icon": "images/mods/icons/wiki/FourRiders.png"
+      "icon": "images/mods/icons/wiki/FourRiders.png",
+      "rarity": "Rare"
     },
     {
       "id": "fracturing-crush",
@@ -33552,7 +33618,8 @@
         "Fast, multi-hit strikes with powerful finishers."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:FracturingWind.png",
-      "icon": "images/mods/icons/wiki/FracturingWind.png"
+      "icon": "images/mods/icons/wiki/FracturingWind.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "frail-momentum",
@@ -34650,7 +34717,9 @@
         null,
         "Consumed in the fusion process to power up existing Mods."
       ],
-      "iconSource": "https://wiki.warframe.com/w/File:FusionCore.png"
+      "iconSource": "https://wiki.warframe.com/w/File:FusionCore.png",
+      "rarity": "Common\r\nUncommon\r\nRare",
+      "icon": "images/mods/icons/wiki/FusionCore.png"
     },
     {
       "id": "gaia-s-tragedy",
@@ -34694,7 +34763,8 @@
         "Slow, powerful strikes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Gaia'sTragedy.png",
-      "icon": "images/mods/icons/wiki/Gaia_sTragedy.png"
+      "icon": "images/mods/icons/wiki/Gaia_sTragedy.png",
+      "rarity": "Rare"
     },
     {
       "id": "gale-kick",
@@ -34782,7 +34852,8 @@
         "Wide slashes and heavy strikes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:GaleforceDawn.png",
-      "icon": "images/mods/icons/wiki/GaleforceDawn.png"
+      "icon": "images/mods/icons/wiki/GaleforceDawn.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "galvanized-acceleration",
@@ -36588,7 +36659,8 @@
         "A style exhibiting sweeping slash attacks and swift jabs."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:GeminiCross.png",
-      "icon": "images/mods/icons/wiki/GeminiCross.png"
+      "icon": "images/mods/icons/wiki/GeminiCross.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "ghost",
@@ -37296,7 +37368,8 @@
         "Fast arcing strikes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:GleamingTalon.png",
-      "icon": "images/mods/icons/wiki/GleamingTalon.png"
+      "icon": "images/mods/icons/wiki/GleamingTalon.png",
+      "rarity": "Rare"
     },
     {
       "id": "gnashing-payara",
@@ -37340,7 +37413,8 @@
         "Lunging punctures with impaling spirals."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:GnashingPayara.png",
-      "icon": "images/mods/icons/wiki/GnashingPayara.png"
+      "icon": "images/mods/icons/wiki/GnashingPayara.png",
+      "rarity": "Rare"
     },
     {
       "id": "gorgon-frenzy",
@@ -37499,7 +37573,8 @@
         "x1.27 Turret Damage vs Corpus"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Granum'sNemesis.png",
-      "icon": "images/mods/icons/wiki/Granum_sNemesis.png"
+      "icon": "images/mods/icons/wiki/Granum_sNemesis.png",
+      "rarity": "Rare"
     },
     {
       "id": "greedy-pull",
@@ -37587,7 +37662,8 @@
         "Lightning fast hit chains and hard-hitting combos."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:GrimFury.png",
-      "icon": "images/mods/icons/wiki/GrimFury.png"
+      "icon": "images/mods/icons/wiki/GrimFury.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "grinloked",
@@ -38603,7 +38679,8 @@
         "Relentless jabs and powerful sweeping lunges."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:HarrowingSpire.jpg",
-      "icon": "images/mods/icons/wiki/HarrowingSpire.jpg"
+      "icon": "images/mods/icons/wiki/HarrowingSpire.jpg",
+      "rarity": "Rare"
     },
     {
       "id": "hastened-deflection",
@@ -40039,7 +40116,8 @@
         "Bullets spray between wicked slash attacks."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:HighNoon.png",
-      "icon": "images/mods/icons/wiki/HighNoon.png"
+      "icon": "images/mods/icons/wiki/HighNoon.png",
+      "rarity": "Rare"
     },
     {
       "id": "high-voltage",
@@ -40480,7 +40558,8 @@
         "Fast strikes, many hits."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:HomingFang.png",
-      "icon": "images/mods/icons/wiki/HomingFang.png"
+      "icon": "images/mods/icons/wiki/HomingFang.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "hornet-strike",
@@ -41656,7 +41735,8 @@
         "+75% Turret Damage"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Hyperstrike.png",
-      "icon": "images/mods/icons/wiki/Hyperstrike.png"
+      "icon": "images/mods/icons/wiki/Hyperstrike.png",
+      "rarity": "Common"
     },
     {
       "id": "hypothermic-shell",
@@ -41785,7 +41865,8 @@
         "Stance: Valkyr is imbued with energy and becomes a ball of vicious rage, capable of unleashing a torrent of deadly claw attacks on unsuspecting foes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:HysteriaModx256.png",
-      "icon": "images/mods/icons/wiki/HysteriaModx256.png"
+      "icon": "images/mods/icons/wiki/HysteriaModx256.png",
+      "rarity": "Common"
     },
     {
       "id": "hysterical-assault",
@@ -42639,7 +42720,8 @@
         "-12% Breach Chance\r\n+15% Shield Regen during Breach\r\n+30% Armor when below 36% Hull"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:IndomitableMatrix.png",
-      "icon": "images/mods/icons/wiki/IndomitableMatrix.png"
+      "icon": "images/mods/icons/wiki/IndomitableMatrix.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "inertia-dampeners",
@@ -43474,7 +43556,8 @@
         "Freeze all Enemy Boarding Parties for 35s\r\nCooldown: 300s"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:IntruderStasis.png",
-      "icon": "images/mods/icons/wiki/IntruderStasis.png"
+      "icon": "images/mods/icons/wiki/IntruderStasis.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "investigator",
@@ -43568,7 +43651,8 @@
         "+45% Boost Speed"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:IonBurn.png",
-      "icon": "images/mods/icons/wiki/IonBurn.png"
+      "icon": "images/mods/icons/wiki/IonBurn.png",
+      "rarity": "Common"
     },
     {
       "id": "ion-infusion",
@@ -43699,7 +43783,8 @@
         "Fast cutting attacks with puncture finish."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:IronPhoenix.png",
-      "icon": "images/mods/icons/wiki/IronPhoenix.png"
+      "icon": "images/mods/icons/wiki/IronPhoenix.png",
+      "rarity": "Rare"
     },
     {
       "id": "iron-shrapnel",
@@ -43879,7 +43964,8 @@
         "+22.5% Hull and Armor\r\n+25.5% Max Shields and Shield Regen"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:IroncladMatrix.png",
-      "icon": "images/mods/icons/wiki/IroncladMatrix.png"
+      "icon": "images/mods/icons/wiki/IroncladMatrix.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "irradiating-disarm",
@@ -44091,7 +44177,9 @@
         null,
         "Corporeal laws are unwrit\r\n\r\nAs suns and love retreat"
       ],
-      "iconSource": "https://wiki.warframe.com/w/File:Jahu.png"
+      "iconSource": "https://wiki.warframe.com/w/File:Jahu.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/Jahu.png"
     },
     {
       "id": "jahu-canticle",
@@ -44800,7 +44888,8 @@
         "There's no Clean like Keep-Clean"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Keep-Clean.png",
-      "icon": "images/mods/icons/wiki/Keep-Clean.png"
+      "icon": "images/mods/icons/wiki/Keep-Clean.png",
+      "rarity": "Rare"
     },
     {
       "id": "khra",
@@ -44841,7 +44930,9 @@
         null,
         "To cosmic forms from tangent planes\r\n\r\nWe end as we began"
       ],
-      "iconSource": "https://wiki.warframe.com/w/File:Khra.png"
+      "iconSource": "https://wiki.warframe.com/w/File:Khra.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/Khra.png"
     },
     {
       "id": "khra-canticle",
@@ -45287,7 +45378,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Landslide_(Stance)",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/mod-LandslideStanceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:LandslideStanceMod.png",
       "rankDescriptions": [
         null,
@@ -45296,7 +45387,8 @@
         "Stance: Bash enemies with an explosive sliding punch, repeat up to three times for a combo attack. Each hit in the three-punch combo increases the radius of the attack. Energy cost is reduced with each hit of Landslide. Install mods on the Landslide Fists to boost stats."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:LandslideModx256.png",
-      "icon": "images/mods/icons/wiki/LandslideModx256.png"
+      "icon": "images/mods/icons/wiki/LandslideModx256.png",
+      "rarity": "Common"
     },
     {
       "id": "larva-burst",
@@ -45469,7 +45561,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:LashingCoil.png",
-      "icon": "images/mods/icons/wiki/LashingCoil.png"
+      "icon": "images/mods/icons/wiki/LashingCoil.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "lashta-vak",
@@ -45561,7 +45654,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:LastHerald.png",
-      "icon": "images/mods/icons/wiki/LastHerald.png"
+      "icon": "images/mods/icons/wiki/LastHerald.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "lasting-covenant",
@@ -45874,7 +45968,8 @@
         "Consumed in the fusion process to power up existing Mods. A single Legendary Core will instantly fuse a Mod to its maximum capacity without credit cost."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:LegendaryCore.png",
-      "icon": "images/mods/icons/wiki/LegendaryCore.png"
+      "icon": "images/mods/icons/wiki/LegendaryCore.png",
+      "rarity": "Legendary"
     },
     {
       "id": "lethal-momentum",
@@ -46985,7 +47080,9 @@
         null,
         "From brooding gulfs are we beheld\r\n\r\nBy that which bears no name"
       ],
-      "iconSource": "https://wiki.warframe.com/w/File:Lohk.png"
+      "iconSource": "https://wiki.warframe.com/w/File:Lohk.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/Lohk.png"
     },
     {
       "id": "lohk-canticle",
@@ -47891,7 +47988,8 @@
         "Ensures transmuted mod is of Madurai polarity and eliminates credit cost."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:MaduraiTransmuteCore.png",
-      "icon": "images/mods/icons/wiki/MaduraiTransmuteCore.png"
+      "icon": "images/mods/icons/wiki/MaduraiTransmuteCore.png",
+      "rarity": "Rare"
     },
     {
       "id": "mafic-rain",
@@ -47935,7 +48033,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:MaficRain.png",
-      "icon": "images/mods/icons/wiki/MaficRain.png"
+      "icon": "images/mods/icons/wiki/MaficRain.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "mag-locks",
@@ -48197,7 +48296,8 @@
         "+30% Slide\r\n-30% Friction"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Maglev.png",
-      "icon": "images/mods/icons/wiki/Maglev.png"
+      "icon": "images/mods/icons/wiki/Maglev.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "magma-chamber",
@@ -49408,7 +49508,8 @@
         "Puncturing strikes and quick slashes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:MaliciousRaptor.png",
-      "icon": "images/mods/icons/wiki/MaliciousRaptor.png"
+      "icon": "images/mods/icons/wiki/MaliciousRaptor.png",
+      "rarity": "Rare"
     },
     {
       "id": "malignant-force",
@@ -50810,7 +50911,8 @@
         "+90% Status Chance"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:MeleeProwess.png",
-      "icon": "images/mods/icons/wiki/MeleeProwess.png"
+      "icon": "images/mods/icons/wiki/MeleeProwess.png",
+      "rarity": "Common"
     },
     {
       "id": "mending-shot",
@@ -50956,7 +51058,8 @@
         "Enables Tennokai."
       ],
       "icon": "images/mods/icons/wiki/Mentor_sLegacy.png",
-      "iconSource": "https://wiki.warframe.com/w/File:Mentor'sLegacy.png"
+      "iconSource": "https://wiki.warframe.com/w/File:Mentor'sLegacy.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "merciless-gunfight",
@@ -52509,7 +52612,8 @@
         "Sharp movements with wide reach."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Mountain'sEdge.png",
-      "icon": "images/mods/icons/wiki/Mountain_sEdge.png"
+      "icon": "images/mods/icons/wiki/Mountain_sEdge.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "munitions-vortex",
@@ -52555,7 +52659,8 @@
         "Vortex that absorbs incoming fire and detonates, releasing damage."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:MunitionsVortex.png",
-      "icon": "images/mods/icons/wiki/MunitionsVortex.png"
+      "icon": "images/mods/icons/wiki/MunitionsVortex.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "muzzle-flash",
@@ -52820,7 +52925,8 @@
         "Ensures transmuted mod is of Naramon polarity and eliminates credit cost."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:NaramonTransmuteCore.png",
-      "icon": "images/mods/icons/wiki/NaramonTransmuteCore.png"
+      "icon": "images/mods/icons/wiki/NaramonTransmuteCore.png",
+      "rarity": "Rare"
     },
     {
       "id": "narrow-barrel",
@@ -54573,7 +54679,8 @@
         "Scarab Swarm Augment: Scarab Armor protects Inaros from Status Effects, consuming 3% Bonus Armor for each effect resisted."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:NegationSwarm.png",
-      "icon": "images/mods/icons/wiki/NegationSwarm.png"
+      "icon": "images/mods/icons/wiki/NegationSwarm.png",
+      "rarity": "Rare"
     },
     {
       "id": "netra",
@@ -54614,7 +54721,9 @@
         null,
         "Carrion hordes trill their profane\r\n\r\nAccord with eldritch plans"
       ],
-      "iconSource": "https://wiki.warframe.com/w/File:Netra.png"
+      "iconSource": "https://wiki.warframe.com/w/File:Netra.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/Netra.png"
     },
     {
       "id": "netra-invocation",
@@ -55330,7 +55439,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:NobleCadence.png",
-      "icon": "images/mods/icons/wiki/NobleCadence.png"
+      "icon": "images/mods/icons/wiki/NobleCadence.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "noctua-swarm",
@@ -55690,7 +55800,8 @@
         "+15% Turret Damage while 100% Hull\r\n20% chance to Reflect 25% Damage while over 80% Shields\r\n+6% Battle Mod Efficiency"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:OnslaughtMatrix.png",
-      "icon": "images/mods/icons/wiki/OnslaughtMatrix.png"
+      "icon": "images/mods/icons/wiki/OnslaughtMatrix.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "opportunity-s-reach",
@@ -55783,7 +55894,8 @@
         "Ordnance weapons have a +60% chance to not consume Munitions"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:OrdnanceCheapShot.png",
-      "icon": "images/mods/icons/wiki/OrdnanceCheapShot.png"
+      "icon": "images/mods/icons/wiki/OrdnanceCheapShot.png",
+      "rarity": "Rare"
     },
     {
       "id": "ordnance-velocity",
@@ -55829,7 +55941,8 @@
         "+60% Ordnance Projectile Speed"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:OrdnanceVelocity.png",
-      "icon": "images/mods/icons/wiki/OrdnanceVelocity.png"
+      "icon": "images/mods/icons/wiki/OrdnanceVelocity.png",
+      "rarity": "Rare"
     },
     {
       "id": "ore-gaze",
@@ -56003,7 +56116,8 @@
         "+22.5% Forge Capacity\r\n-15% Forge Cooldown\r\n+15% Elemental Resistance\r\n+18% Turret Heat Capacity"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:OrgoneTuningMatrix.png",
-      "icon": "images/mods/icons/wiki/OrgoneTuningMatrix.png"
+      "icon": "images/mods/icons/wiki/OrgoneTuningMatrix.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "oull",
@@ -56045,7 +56159,8 @@
         "Through endless faces, countless forms, a multitude unfolds.\r\n\r\n(Mimics any Requiem Mod)"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Oull.png",
-      "icon": "images/mods/icons/wiki/Oull.png"
+      "icon": "images/mods/icons/wiki/Oull.png",
+      "rarity": "Rare"
     },
     {
       "id": "out-of-sight",
@@ -56271,7 +56386,8 @@
         "+50% Maximum Ordnance Munitions"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Overloader.png",
-      "icon": "images/mods/icons/wiki/Overloader.png"
+      "icon": "images/mods/icons/wiki/Overloader.png",
+      "rarity": "Common"
     },
     {
       "id": "overpressured-rounds",
@@ -56846,7 +56962,8 @@
         "+96% chance to open enemies to Finisher Attacks after Warframe blocks Melee"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Parry.png",
-      "icon": "images/mods/icons/wiki/Parry.png"
+      "icon": "images/mods/icons/wiki/Parry.png",
+      "rarity": "Common"
     },
     {
       "id": "particle-ram",
@@ -56902,7 +57019,8 @@
         "Railjack Ram that deals damage to anything it touches when moving forward."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ParticleRam.png",
-      "icon": "images/mods/icons/wiki/ParticleRam.png"
+      "icon": "images/mods/icons/wiki/ParticleRam.png",
+      "rarity": "Rare"
     },
     {
       "id": "partitioned-mallet",
@@ -57276,7 +57394,8 @@
         "Critical hits cause flowers to grow from the wounds."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:PeculiarBloom.png",
-      "icon": "images/mods/icons/wiki/PeculiarBloom.png"
+      "icon": "images/mods/icons/wiki/PeculiarBloom.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "peculiar-end",
@@ -57619,7 +57738,8 @@
         "Wreathes the Railjack in fire, increasing Turret Damage and Speed."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:PhoenixBlaze.png",
-      "icon": "images/mods/icons/wiki/PhoenixBlaze.png"
+      "icon": "images/mods/icons/wiki/PhoenixBlaze.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "phoenix-renewal",
@@ -57963,7 +58083,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:PiercingFury.png",
-      "icon": "images/mods/icons/wiki/PiercingFury.png"
+      "icon": "images/mods/icons/wiki/PiercingFury.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "piercing-hit",
@@ -58388,7 +58509,8 @@
         "Health pickups give +60% Energy. Energy pickups give +60% Health."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Equilibrium.png",
-      "icon": "images/mods/icons/wiki/Equilibrium.png"
+      "icon": "images/mods/icons/wiki/Equilibrium.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "pistol-acuity",
@@ -58648,7 +58770,8 @@
         "Converts Primary ammo pickups to 50% of Ammo Pick Up."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:PistolAmmoMutation.png",
-      "icon": "images/mods/icons/wiki/PistolAmmoMutation.png"
+      "icon": "images/mods/icons/wiki/PistolAmmoMutation.png",
+      "rarity": "Rare"
     },
     {
       "id": "pistol-amp",
@@ -59319,7 +59442,8 @@
         "Spiral strikes, lifting combos."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:PointedWind.png",
-      "icon": "images/mods/icons/wiki/PointedWind.png"
+      "icon": "images/mods/icons/wiki/PointedWind.png",
+      "rarity": "Rare"
     },
     {
       "id": "poisonous-sting",
@@ -60254,7 +60378,8 @@
         "+50% Turret Critical Chance"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Predator.png",
-      "icon": "images/mods/icons/wiki/Predator.png"
+      "icon": "images/mods/icons/wiki/Predator.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "preparation",
@@ -60567,7 +60692,8 @@
         "Stance: Summon the iron staff and unleash fury."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:PrimalFuryModx256.png",
-      "icon": "images/mods/icons/wiki/PrimalFuryModx256.png"
+      "icon": "images/mods/icons/wiki/PrimalFuryModx256.png",
+      "rarity": "Rare"
     },
     {
       "id": "primal-rage",
@@ -68446,7 +68572,8 @@
         "+30% Turret Damage when Shields are above 75%"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ProtectiveShots.png",
-      "icon": "images/mods/icons/wiki/ProtectiveShots.png"
+      "icon": "images/mods/icons/wiki/ProtectiveShots.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "protector-posture",
@@ -69096,7 +69223,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:QuakingHand.png",
-      "icon": "images/mods/icons/wiki/QuakingHand.png"
+      "icon": "images/mods/icons/wiki/QuakingHand.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "quasar-drill",
@@ -69474,7 +69602,8 @@
         "Drains Energy to stop Lethal Damage with 240% Efficiency."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:QuickThinking.png",
-      "icon": "images/mods/icons/wiki/QuickThinking.png"
+      "icon": "images/mods/icons/wiki/QuickThinking.png",
+      "rarity": "Rare"
     },
     {
       "id": "quickdraw",
@@ -69676,7 +69805,8 @@
         "-75% Ordnance Lock-On Time"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Quicklock.png",
-      "icon": "images/mods/icons/wiki/Quicklock.png"
+      "icon": "images/mods/icons/wiki/Quicklock.png",
+      "rarity": "Common"
     },
     {
       "id": "radiant-finish",
@@ -69988,7 +70118,8 @@
         "+15% Archwing Speed and Damage\r\n+24% Archwing Shield and Armor\r\n+45% Captured Crewship Speed and Damage"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:RaiderMatrix.png",
-      "icon": "images/mods/icons/wiki/RaiderMatrix.png"
+      "icon": "images/mods/icons/wiki/RaiderMatrix.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "rail-guards",
@@ -70330,7 +70461,8 @@
         "Stance: When the Death Well fills, Sevagoth's Shadow form is ready to be released. Tear the enemy asunder with a collection of melee-focused abilties."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:RavenousWraith.png",
-      "icon": "images/mods/icons/wiki/RavenousWraith.png"
+      "icon": "images/mods/icons/wiki/RavenousWraith.png",
+      "rarity": "Common"
     },
     {
       "id": "razor-mortar",
@@ -70811,7 +70943,8 @@
         "Far flung attacks and multi-hit combos."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ReapingSpiral.png",
-      "icon": "images/mods/icons/wiki/ReapingSpiral.png"
+      "icon": "images/mods/icons/wiki/ReapingSpiral.png",
+      "rarity": "Rare"
     },
     {
       "id": "reawaken",
@@ -71325,7 +71458,8 @@
         "+60% Heavy Attack Efficiency"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ReflexCoil.png",
-      "icon": "images/mods/icons/wiki/ReflexCoil.png"
+      "icon": "images/mods/icons/wiki/ReflexCoil.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "reflex-denial",
@@ -71872,7 +72006,8 @@
         "Downward cuts with an impact combo."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:RendingCrane.png",
-      "icon": "images/mods/icons/wiki/RendingCrane.png"
+      "icon": "images/mods/icons/wiki/RendingCrane.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "rending-strike",
@@ -72095,7 +72230,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:RendingWind.png",
-      "icon": "images/mods/icons/wiki/RendingWind.png"
+      "icon": "images/mods/icons/wiki/RendingWind.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "repair-dispensary",
@@ -72580,7 +72716,8 @@
         "Sound Quake Augment: Forgoes channeling to create a shockwave that deals 20x Damage at the epicenter, gradually weakening as it expands out."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ResonatingQuake.png",
-      "icon": "images/mods/icons/wiki/ResonatingQuake.png"
+      "icon": "images/mods/icons/wiki/ResonatingQuake.png",
+      "rarity": "Rare"
     },
     {
       "id": "resourceful-retriever",
@@ -72980,7 +73117,8 @@
         "-40.5% Omni Revolite Consumption"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:RevoReducer.png",
-      "icon": "images/mods/icons/wiki/RevoReducer.png"
+      "icon": "images/mods/icons/wiki/RevoReducer.png",
+      "rarity": "Rare"
     },
     {
       "id": "rhythm-guard",
@@ -73074,7 +73212,8 @@
         "Converts Secondary ammo pickups to 50% of Ammo Pick Up."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:RifleAmmoMutation.png",
-      "icon": "images/mods/icons/wiki/RifleAmmoMutation.png"
+      "icon": "images/mods/icons/wiki/RifleAmmoMutation.png",
+      "rarity": "Rare"
     },
     {
       "id": "rifle-amp",
@@ -73237,7 +73376,8 @@
         "+90% Status Chance"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:RifleAptitude.png",
-      "icon": "images/mods/icons/wiki/RifleAptitude.png"
+      "icon": "images/mods/icons/wiki/RifleAptitude.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "rifle-elementalist",
@@ -73655,7 +73795,8 @@
         "Ice FX on Bullet Jump"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:RimeVault.png",
-      "icon": "images/mods/icons/wiki/RimeVault.png"
+      "icon": "images/mods/icons/wiki/RimeVault.png",
+      "rarity": "Rare"
     },
     {
       "id": "ripload",
@@ -73701,7 +73842,8 @@
         "-42% Ordnance Reload Time"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Ripload.png",
-      "icon": "images/mods/icons/wiki/Ripload.png"
+      "icon": "images/mods/icons/wiki/Ripload.png",
+      "rarity": "Common"
     },
     {
       "id": "ripper-rounds",
@@ -73789,7 +73931,9 @@
         null,
         "In luminous space blackened stars\r\n\r\nThey gaze, accuse, deny"
       ],
-      "iconSource": "https://wiki.warframe.com/w/File:Ris.png"
+      "iconSource": "https://wiki.warframe.com/w/File:Ris.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/Ris.png"
     },
     {
       "id": "ris-invocation",
@@ -73932,7 +74076,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:RisingSteel.png",
-      "icon": "images/mods/icons/wiki/RisingSteel.png"
+      "icon": "images/mods/icons/wiki/RisingSteel.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "rising-storm",
@@ -75687,7 +75832,8 @@
         "Reveals hotspots within 100m and applies Luminous Dye to fish within 40m."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ScanAquaticLifeforms.png",
-      "icon": "images/mods/icons/wiki/ScanAquaticLifeforms.png"
+      "icon": "images/mods/icons/wiki/ScanAquaticLifeforms.png",
+      "rarity": "Common"
     },
     {
       "id": "scan-matter",
@@ -75775,7 +75921,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ScarletHurricane.png",
-      "icon": "images/mods/icons/wiki/ScarletHurricane.png"
+      "icon": "images/mods/icons/wiki/ScarletHurricane.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "scattered-justice",
@@ -76114,7 +76261,8 @@
         "51% chance for Ordnance to ignore enemy Shields"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ScourgingWarheads.png",
-      "icon": "images/mods/icons/wiki/ScourgingWarheads.png"
+      "icon": "images/mods/icons/wiki/ScourgingWarheads.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "searing-leap",
@@ -76150,7 +76298,8 @@
         "Fire FX on Bullet Jump"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SearingLeap.png",
-      "icon": "images/mods/icons/wiki/SearingLeap.png"
+      "icon": "images/mods/icons/wiki/SearingLeap.png",
+      "rarity": "Rare"
     },
     {
       "id": "searing-steel",
@@ -76352,7 +76501,8 @@
         "+50% Turret Critical Damage"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SectionDensity.png",
-      "icon": "images/mods/icons/wiki/SectionDensity.png"
+      "icon": "images/mods/icons/wiki/SectionDensity.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "security-override",
@@ -76539,7 +76689,8 @@
         "Fires a volley of homing missiles."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SeekerVolley.png",
-      "icon": "images/mods/icons/wiki/SeekerVolley.png"
+      "icon": "images/mods/icons/wiki/SeekerVolley.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "seeking-force",
@@ -76867,7 +77018,8 @@
         "Methodical strikes with reaching combos."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SeismicPalm.png",
-      "icon": "images/mods/icons/wiki/SeismicPalm.png"
+      "icon": "images/mods/icons/wiki/SeismicPalm.png",
+      "rarity": "Rare"
     },
     {
       "id": "seismic-wave",
@@ -77332,7 +77484,8 @@
         "x1.27 Turret Damage vs Sentients"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SentientScalpel.png",
-      "icon": "images/mods/icons/wiki/SentientScalpel.png"
+      "icon": "images/mods/icons/wiki/SentientScalpel.png",
+      "rarity": "Rare"
     },
     {
       "id": "sentient-surge",
@@ -77636,7 +77789,8 @@
         "Stance: With his Restraint eroded, Baruuk commands the Desert Wind to deliver powerful radial strikes with his fists and feet. Each moment commanding the storm restores his Restraint."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SereneStorm.png",
-      "icon": "images/mods/icons/wiki/SereneStorm.png"
+      "icon": "images/mods/icons/wiki/SereneStorm.png",
+      "rarity": "Common"
     },
     {
       "id": "serrated-edges",
@@ -77895,7 +78049,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ShadowHarvest.png",
-      "icon": "images/mods/icons/wiki/ShadowHarvest.png"
+      "icon": "images/mods/icons/wiki/ShadowHarvest.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "shadow-haze",
@@ -78219,7 +78374,8 @@
         "Delivers a barrage of explosions across a large area."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ShatterBurst.png",
-      "icon": "images/mods/icons/wiki/ShatterBurst.png"
+      "icon": "images/mods/icons/wiki/ShatterBurst.png",
+      "rarity": "Common"
     },
     {
       "id": "shattered-lash",
@@ -78252,7 +78408,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Shattered_Lash_(Stance)",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/mod-ShatteredLashStanceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:ShatteredLashStanceMod.png",
       "rankDescriptions": [
         null,
@@ -78261,7 +78417,8 @@
         "Stance: Lash out with stream of shattered glass, or hold for an arcing strike. Stats are boosted by the equipped mods on Shattered Lash."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ShatteredLashModx256.png",
-      "icon": "images/mods/icons/wiki/ShatteredLashModx256.png"
+      "icon": "images/mods/icons/wiki/ShatteredLashModx256.png",
+      "rarity": "Common"
     },
     {
       "id": "shattered-storm",
@@ -78466,7 +78623,8 @@
         "Methodical strikes and high impact combos."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ShatteringStorm.png",
-      "icon": "images/mods/icons/wiki/ShatteringStorm.png"
+      "icon": "images/mods/icons/wiki/ShatteringStorm.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "shell-compression",
@@ -79047,7 +79205,8 @@
         "Fast spinning attacks and staggering strikes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ShimmeringBlight.png",
-      "icon": "images/mods/icons/wiki/ShimmeringBlight.png"
+      "icon": "images/mods/icons/wiki/ShimmeringBlight.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "shivering-contagion",
@@ -79659,7 +79818,8 @@
         "Converts Secondary ammo pickups to 50% of Ammo Pick Up."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ShotgunAmmoMutation.png",
-      "icon": "images/mods/icons/wiki/ShotgunAmmoMutation.png"
+      "icon": "images/mods/icons/wiki/ShotgunAmmoMutation.png",
+      "rarity": "Rare"
     },
     {
       "id": "shotgun-amp",
@@ -80915,7 +81075,8 @@
         "Strong, focused attacks with multi-hit spins."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SinkingTalon.png",
-      "icon": "images/mods/icons/wiki/SinkingTalon.png"
+      "icon": "images/mods/icons/wiki/SinkingTalon.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "skull-shots",
@@ -81048,7 +81209,8 @@
         "Twirling, acrobatic slashes with a refined touch."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SlicingFeathers.png",
-      "icon": "images/mods/icons/wiki/SlicingFeathers.png"
+      "icon": "images/mods/icons/wiki/SlicingFeathers.png",
+      "rarity": "Rare"
     },
     {
       "id": "slip-magazine",
@@ -81777,7 +81939,8 @@
         "Converts Secondary ammo pickups to 50% of Ammo Pick Up."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SniperAmmoMutation.png",
-      "icon": "images/mods/icons/wiki/SniperAmmoMutation.png"
+      "icon": "images/mods/icons/wiki/SniperAmmoMutation.png",
+      "rarity": "Rare"
     },
     {
       "id": "sniper-scavenger",
@@ -82007,7 +82170,8 @@
         "Keeping software safe by ALWAYS WATCHING"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SoftSafe.png",
-      "icon": "images/mods/icons/wiki/SoftSafe.png"
+      "icon": "images/mods/icons/wiki/SoftSafe.png",
+      "rarity": "Rare"
     },
     {
       "id": "sonic-boost",
@@ -82183,7 +82347,8 @@
         "An outlandish style with sweeping attacks."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SovereignOutcast.png",
-      "icon": "images/mods/icons/wiki/SovereignOutcast.png"
+      "icon": "images/mods/icons/wiki/SovereignOutcast.png",
+      "rarity": "Rare"
     },
     {
       "id": "spare-parts",
@@ -82661,7 +82826,8 @@
         "Swift stabs, twisting slashes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SpinningNeedle.png",
-      "icon": "images/mods/icons/wiki/SpinningNeedle.png"
+      "icon": "images/mods/icons/wiki/SpinningNeedle.png",
+      "rarity": "Rare"
     },
     {
       "id": "split-chamber",
@@ -83294,7 +83460,8 @@
         "Heal all Railjack squad members by 75%.\r\nCooldown: 300s"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SquadRenew.png",
-      "icon": "images/mods/icons/wiki/SquadRenew.png"
+      "icon": "images/mods/icons/wiki/SquadRenew.png",
+      "rarity": "Rare"
     },
     {
       "id": "stabilizer",
@@ -83513,7 +83680,8 @@
         "Lunging spirals and shattering combos."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:StalkingFan.png",
-      "icon": "images/mods/icons/wiki/StalkingFan.png"
+      "icon": "images/mods/icons/wiki/StalkingFan.png",
+      "rarity": "Rare"
     },
     {
       "id": "stand-ground",
@@ -83653,7 +83821,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:StarDivide.png",
-      "icon": "images/mods/icons/wiki/StarDivide.png"
+      "icon": "images/mods/icons/wiki/StarDivide.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "stasis-field",
@@ -84157,7 +84326,8 @@
         "Vigorous slashes with forceful stabs."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:StingingThorn.png",
-      "icon": "images/mods/icons/wiki/StingingThorn.png"
+      "icon": "images/mods/icons/wiki/StingingThorn.png",
+      "rarity": "Rare"
     },
     {
       "id": "stinging-truth",
@@ -85187,7 +85357,8 @@
         "Steady chopping strikes with focused damage."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SunderingWeave.png",
-      "icon": "images/mods/icons/wiki/SunderingWeave.png"
+      "icon": "images/mods/icons/wiki/SunderingWeave.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "superior-defenses",
@@ -85277,7 +85448,8 @@
         "Reduces the chance an enemy will hear gunfire by 100%."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Suppress.png",
-      "icon": "images/mods/icons/wiki/Suppress.png"
+      "icon": "images/mods/icons/wiki/Suppress.png",
+      "rarity": "Common"
     },
     {
       "id": "sure-footed",
@@ -85409,7 +85581,8 @@
         "+90% Status Chance"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SureShot.png",
-      "icon": "images/mods/icons/wiki/SureShot.png"
+      "icon": "images/mods/icons/wiki/SureShot.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "surging-blades",
@@ -85936,7 +86109,8 @@
         "Fanning, multi-hit strikes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SwirlingTiger.png",
-      "icon": "images/mods/icons/wiki/SwirlingTiger.png"
+      "icon": "images/mods/icons/wiki/SwirlingTiger.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "swooping-falcon",
@@ -85980,7 +86154,8 @@
         "Quick slashes with spinning lunges."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:SwoopingFalcon.png",
-      "icon": "images/mods/icons/wiki/SwoopingFalcon.png"
+      "icon": "images/mods/icons/wiki/SwoopingFalcon.png",
+      "rarity": "Rare"
     },
     {
       "id": "sword-alone",
@@ -86667,7 +86842,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:TaintedHydra.png",
-      "icon": "images/mods/icons/wiki/TaintedHydra.png"
+      "icon": "images/mods/icons/wiki/TaintedHydra.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "tainted-mag",
@@ -87953,7 +88129,8 @@
         "Sweeping strikes and twisting slashes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:TempoRoyale.png",
-      "icon": "images/mods/icons/wiki/TempoRoyale.png"
+      "icon": "images/mods/icons/wiki/TempoRoyale.png",
+      "rarity": "Rare"
     },
     {
       "id": "temporal-artillery",
@@ -88292,7 +88469,8 @@
         "Ensnares enemies, increasing vulnerability to Railjack weaponry."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Tether.png",
-      "icon": "images/mods/icons/wiki/Tether.png"
+      "icon": "images/mods/icons/wiki/Tether.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "tether-grenades",
@@ -89670,7 +89848,8 @@
         "Powerful arcs with frenzied combo."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:TranquilCleave.png",
-      "icon": "images/mods/icons/wiki/TranquilCleave.png"
+      "icon": "images/mods/icons/wiki/TranquilCleave.png",
+      "rarity": "Rare"
     },
     {
       "id": "transfusion",
@@ -90056,7 +90235,8 @@
         "Eliminating sneaky viruses since 1989"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:TrojanTracker.png",
-      "icon": "images/mods/icons/wiki/TrojanTracker.png"
+      "icon": "images/mods/icons/wiki/TrojanTracker.png",
+      "rarity": "Rare"
     },
     {
       "id": "true-punishment",
@@ -90368,7 +90548,8 @@
         "+25.3% Turret Range\r\n+55% Turret Projectile Speed"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:TurretVelocity.png",
-      "icon": "images/mods/icons/wiki/TurretVelocity.png"
+      "icon": "images/mods/icons/wiki/TurretVelocity.png",
+      "rarity": "Rare"
     },
     {
       "id": "twirling-spire",
@@ -90412,7 +90593,8 @@
         "A mix of sweeping attacks with precise strikes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:TwirlingSpire.png",
-      "icon": "images/mods/icons/wiki/TwirlingSpire.png"
+      "icon": "images/mods/icons/wiki/TwirlingSpire.png",
+      "rarity": "Rare"
     },
     {
       "id": "twitch",
@@ -91432,7 +91614,8 @@
         "Ensures transmuted mod is of Vazarin polarity and eliminates credit cost."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:VazarinTransmuteCore.png",
-      "icon": "images/mods/icons/wiki/VazarinTransmuteCore.png"
+      "icon": "images/mods/icons/wiki/VazarinTransmuteCore.png",
+      "rarity": "Rare"
     },
     {
       "id": "archgun-riven-mod",
@@ -91477,7 +91660,8 @@
         "You will need to prove yourself before I reveal the beauty within this work."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ArchgunRivenMod.png",
-      "icon": "images/mods/icons/wiki/ArchgunRivenMod.png"
+      "icon": "images/mods/icons/wiki/ArchgunRivenMod.png",
+      "rarity": "Rare"
     },
     {
       "id": "companion-weapon-riven-mod",
@@ -91522,7 +91706,8 @@
         "You will need to prove yourself before I reveal the beauty within this work."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:CompanionWeaponRivenMod.png",
-      "icon": "images/mods/icons/wiki/CompanionWeaponRivenMod.png"
+      "icon": "images/mods/icons/wiki/CompanionWeaponRivenMod.png",
+      "rarity": "Rare"
     },
     {
       "id": "kitgun-riven-mod",
@@ -91567,7 +91752,8 @@
         "You will need to prove yourself before I reveal the beauty within this work."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:KitgunRivenMod.png",
-      "icon": "images/mods/icons/wiki/KitgunRivenMod.png"
+      "icon": "images/mods/icons/wiki/KitgunRivenMod.png",
+      "rarity": "Rare"
     },
     {
       "id": "kumihimo-loading",
@@ -91656,7 +91842,8 @@
         "You will need to prove yourself before I reveal the beauty within this work."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:MeleeRivenMod.png",
-      "icon": "images/mods/icons/wiki/MeleeRivenMod.png"
+      "icon": "images/mods/icons/wiki/MeleeRivenMod.png",
+      "rarity": "Rare"
     },
     {
       "id": "pistol-riven-mod",
@@ -91701,7 +91888,8 @@
         "You will need to prove yourself before I reveal the beauty within this work."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:PistolRivenMod.png",
-      "icon": "images/mods/icons/wiki/PistolRivenMod.png"
+      "icon": "images/mods/icons/wiki/PistolRivenMod.png",
+      "rarity": "Rare"
     },
     {
       "id": "rifle-riven-mod",
@@ -91746,7 +91934,8 @@
         "You will need to prove yourself before I reveal the beauty within this work."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:RifleRivenMod.png",
-      "icon": "images/mods/icons/wiki/RifleRivenMod.png"
+      "icon": "images/mods/icons/wiki/RifleRivenMod.png",
+      "rarity": "Rare"
     },
     {
       "id": "shotgun-riven-mod",
@@ -91791,7 +91980,8 @@
         "You will need to prove yourself before I reveal the beauty within this work."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ShotgunRivenMod.png",
-      "icon": "images/mods/icons/wiki/ShotgunRivenMod.png"
+      "icon": "images/mods/icons/wiki/ShotgunRivenMod.png",
+      "rarity": "Rare"
     },
     {
       "id": "zaw-riven-mod",
@@ -91836,7 +92026,8 @@
         "You will need to prove yourself before I reveal the beauty within this work."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ZawRivenMod.png",
-      "icon": "images/mods/icons/wiki/ZawRivenMod.png"
+      "icon": "images/mods/icons/wiki/ZawRivenMod.png",
+      "rarity": "Rare"
     },
     {
       "id": "velox-conclusion",
@@ -92020,7 +92211,8 @@
         "Hate... Dread... Despair..."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:VengefulRevenant.png",
-      "icon": "images/mods/icons/wiki/VengefulRevenant.png"
+      "icon": "images/mods/icons/wiki/VengefulRevenant.png",
+      "rarity": "Rare"
     },
     {
       "id": "venom-dose",
@@ -92270,7 +92462,8 @@
         "Toxin FX on Bullet Jump"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:VenomousRise.png",
-      "icon": "images/mods/icons/wiki/VenomousRise.png"
+      "icon": "images/mods/icons/wiki/VenomousRise.png",
+      "rarity": "Rare"
     },
     {
       "id": "vermillion-storm",
@@ -92314,7 +92507,8 @@
         "Kicks woven between spinning slashes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:VermillionStorm.png",
-      "icon": "images/mods/icons/wiki/VermillionStorm.png"
+      "icon": "images/mods/icons/wiki/VermillionStorm.png",
+      "rarity": "Rare"
     },
     {
       "id": "vexing-retaliation",
@@ -92402,7 +92596,8 @@
         "Fighting form devised for Conclave."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:ViciousApproach.png",
-      "icon": "images/mods/icons/wiki/ViciousApproach.png"
+      "icon": "images/mods/icons/wiki/ViciousApproach.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "vicious-bond",
@@ -93977,7 +94172,8 @@
         "Cloak from Enemies for 35s\r\nEngine Speed reduced to 30%\r\nCooldown: 120s"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:VoidCloak.png",
-      "icon": "images/mods/icons/wiki/VoidCloak.png"
+      "icon": "images/mods/icons/wiki/VoidCloak.png",
+      "rarity": "Common"
     },
     {
       "id": "void-hole",
@@ -94033,7 +94229,8 @@
         "A black hole that draws in enemies, dealing damage."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:VoidHole.png",
-      "icon": "images/mods/icons/wiki/VoidHole.png"
+      "icon": "images/mods/icons/wiki/VoidHole.png",
+      "rarity": "Rare"
     },
     {
       "id": "volatile-parasite",
@@ -94461,7 +94658,8 @@
         "Electrical FX on Bullet Jump"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:VoltaicLance.png",
-      "icon": "images/mods/icons/wiki/VoltaicLance.png"
+      "icon": "images/mods/icons/wiki/VoltaicLance.png",
+      "rarity": "Rare"
     },
     {
       "id": "voltaic-strike",
@@ -94590,7 +94788,8 @@
         "To cosmic madness laws submit\r\n\r\nThough stalwart minds entreat"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Vome.png",
-      "icon": "images/mods/icons/wiki/Vome.png"
+      "icon": "images/mods/icons/wiki/Vome.png",
+      "rarity": "Rare"
     },
     {
       "id": "vome-invocation",
@@ -94682,7 +94881,8 @@
         "Precise, focused arcs and cuts not hampered by pity."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:VotiveOnslaught.png",
-      "icon": "images/mods/icons/wiki/VotiveOnslaught.png"
+      "icon": "images/mods/icons/wiki/VotiveOnslaught.png",
+      "rarity": "Rare"
     },
     {
       "id": "vulcan-blitz",
@@ -94776,7 +94976,8 @@
         "Swift cuts, lancing strikes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:VulpineMask.png",
-      "icon": "images/mods/icons/wiki/VulpineMask.png"
+      "icon": "images/mods/icons/wiki/VulpineMask.png",
+      "rarity": "Rare"
     },
     {
       "id": "ward-recovery",
@@ -94920,7 +95121,8 @@
         "+100% Ordnance Damage"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:WarheadModIcon.png",
-      "icon": "images/mods/icons/wiki/WarheadModIcon.png"
+      "icon": "images/mods/icons/wiki/WarheadModIcon.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "warm-coat",
@@ -95058,7 +95260,8 @@
         "+51% chance for Turret Critical Hits to ignore enemy Shields"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:WavebandDisruptor.png",
-      "icon": "images/mods/icons/wiki/WavebandDisruptor.png"
+      "icon": "images/mods/icons/wiki/WavebandDisruptor.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "weeping-wounds",
@@ -95176,7 +95379,7 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Whipclaw_(Stance)",
-      "image": "images/placeholder.svg",
+      "image": "images/mods/mod-WhipclawStanceMod.png",
       "imageSource": "https://wiki.warframe.com/w/File:WhipclawStanceMod.png",
       "rankDescriptions": [
         null,
@@ -95185,7 +95388,8 @@
         "Stance: Send enemies reeling with a deafening whipcrack. Stats are boosted by the equipped mods on Whipclaw."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:WhipclawModx256.png",
-      "icon": "images/mods/icons/wiki/WhipclawModx256.png"
+      "icon": "images/mods/icons/wiki/WhipclawModx256.png",
+      "rarity": "Common"
     },
     {
       "id": "whiplash-mine",
@@ -95537,7 +95741,8 @@
         "Deftly executed sweeps and slashes."
       ],
       "iconSource": "https://wiki.warframe.com/w/File:WiseRazor.png",
-      "icon": "images/mods/icons/wiki/WiseRazor.png"
+      "icon": "images/mods/icons/wiki/WiseRazor.png",
+      "rarity": "Uncommon"
     },
     {
       "id": "worm-away",
@@ -95579,7 +95784,8 @@
         "Get rid of malware, spyware, wetware and worms"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:WormAway.png",
-      "icon": "images/mods/icons/wiki/WormAway.png"
+      "icon": "images/mods/icons/wiki/WormAway.png",
+      "rarity": "Rare"
     },
     {
       "id": "worm-s-torment",
@@ -95625,7 +95831,8 @@
         "x1.27 Turret Damage vs Grineer"
       ],
       "iconSource": "https://wiki.warframe.com/w/File:Worm'sTorment.png",
-      "icon": "images/mods/icons/wiki/Worm_sTorment.png"
+      "icon": "images/mods/icons/wiki/Worm_sTorment.png",
+      "rarity": "Rare"
     },
     {
       "id": "worthy-comradery",
@@ -95835,7 +96042,9 @@
         null,
         "Its heralds are the stars it fells\r\n\r\nThe sky and Earth aflame"
       ],
-      "iconSource": "https://wiki.warframe.com/w/File:Xata.png"
+      "iconSource": "https://wiki.warframe.com/w/File:Xata.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/Xata.png"
     },
     {
       "id": "xata-invocation",
@@ -96129,8 +96338,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Blazing_Glory",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:BlazingGloryMod.png"
+      "image": "images/mods/mod-BlazingGloryMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:BlazingGloryMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/BlazingGlory.jpg"
     },
     {
       "id": "caustic-ruinate",
@@ -96207,8 +96418,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Caustic_Ruinate",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CausticRuinateMod.png"
+      "image": "images/mods/mod-CausticRuinateMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CausticRuinateMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/CausticRuinate.jpg"
     },
     {
       "id": "caustic-induction",
@@ -96285,8 +96498,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Caustic_Induction",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CausticInductionMod.png"
+      "image": "images/mods/mod-CausticInductionMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CausticInductionMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/CausticInduction.jpg"
     },
     {
       "id": "caustic-fortuity",
@@ -96363,8 +96578,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Caustic_Fortuity",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CausticFortuityMod.png"
+      "image": "images/mods/mod-CausticFortuityMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CausticFortuityMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/CausticFortuity.jpg"
     },
     {
       "id": "caustic-span",
@@ -96441,8 +96658,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Caustic_Span",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CausticSpanMod.png"
+      "image": "images/mods/mod-CausticSpanMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CausticSpanMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/CausticSpan.jpg"
     },
     {
       "id": "caustic-barillet",
@@ -96519,8 +96738,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Caustic_Barillet",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CausticBarilletMod.png"
+      "image": "images/mods/mod-CausticBarilletMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CausticBarilletMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/CausticBarillet.jpg"
     },
     {
       "id": "caustic-severity",
@@ -96597,8 +96818,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Caustic_Severity",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CausticSeverityMod.png"
+      "image": "images/mods/mod-CausticSeverityMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CausticSeverityMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/CausticSeverity.jpg"
     },
     {
       "id": "caustic-bloodlust",
@@ -96675,13 +96898,15 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Caustic_Bloodlust",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CausticBloodlustMod.png"
+      "image": "images/mods/mod-CausticBloodlustMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CausticBloodlustMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/CausticBloodlust.jpg"
     },
     {
       "id": "crack-shot",
       "name": "Crack Shot",
-      "type": "Rifle",
+      "type": "Pistol",
       "description": "+180% Weak Point Damage\r\n+60% Cold",
       "maxRank": 5,
       "baseDrain": 6,
@@ -96690,7 +96915,7 @@
       "incompatible": [],
       "compatibilityTags": [],
       "incompatibilityTags": [],
-      "compatibility": "Rifle",
+      "compatibility": "Pistol",
       "handler": "",
       "maxStacks": 1,
       "effects": [
@@ -96773,8 +96998,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Crack_Shot",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:CrackShotMod.png"
+      "image": "images/mods/mod-CrackShotMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:CrackShotMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/CrackShot.jpg"
     },
     {
       "id": "death-sender",
@@ -96808,8 +97035,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Death_Sender",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:DeathSenderMod.png"
+      "image": "images/mods/mod-DeathSenderMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:DeathSenderMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/DeathSender.jpg"
     },
     {
       "id": "detonation-injector",
@@ -96840,8 +97069,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Detonation_Injector",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:DetonationInjectorMod.png"
+      "image": "images/mods/mod-DetonationInjectorMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:DetonationInjectorMod.png",
+      "rarity": "Common",
+      "icon": "images/mods/icons/wiki/DetonationInjector.jpg"
     },
     {
       "id": "elemental-focus",
@@ -96877,8 +97108,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Elemental_Focus",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:ElementalFocusMod.png"
+      "image": "images/mods/mod-ElementalFocusMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:ElementalFocusMod.png",
+      "rarity": "Uncommon",
+      "icon": "images/mods/icons/wiki/ElementalFocus.jpg"
     },
     {
       "id": "essence-siphon",
@@ -96909,8 +97142,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Essence_Siphon",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:EssenceSiphonMod.png"
+      "image": "images/mods/mod-EssenceSiphonMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:EssenceSiphonMod.png",
+      "rarity": "Common",
+      "icon": "images/mods/icons/wiki/EssenceSiphon.jpg"
     },
     {
       "id": "evasive-recovery",
@@ -96946,8 +97181,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Evasive_Recovery",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:EvasiveRecoveryMod.png"
+      "image": "images/mods/mod-EvasiveRecoveryMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:EvasiveRecoveryMod.png",
+      "rarity": "Uncommon",
+      "icon": "images/mods/icons/wiki/EvasiveRecovery.jpg"
     },
     {
       "id": "exploitation",
@@ -96981,8 +97218,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Exploitation",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:ExploitationMod.png"
+      "image": "images/mods/mod-ExploitationMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:ExploitationMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/Exploitation.jpg"
     },
     {
       "id": "final-mercy",
@@ -97016,8 +97255,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Final_Mercy",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:FinalMercyMod.png"
+      "image": "images/mods/mod-FinalMercyMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:FinalMercyMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/FinalMercy.jpg"
     },
     {
       "id": "focus-fire",
@@ -97114,8 +97355,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Focus_Fire",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:FocusFireMod.png"
+      "image": "images/mods/mod-FocusFireMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:FocusFireMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/FocusFire.jpg"
     },
     {
       "id": "kinbound-gunslinger",
@@ -97265,8 +97508,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Kinbound_Gunslinger",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:KinboundGunslingerMod.png"
+      "image": "images/mods/mod-KinboundGunslingerMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:KinboundGunslingerMod.png",
+      "rarity": "Legendary",
+      "icon": "images/mods/icons/wiki/KinboundGunslinger.png"
     },
     {
       "id": "kinbound-hornet-strike",
@@ -97416,13 +97661,15 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Kinbound_Hornet_Strike",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:KinboundHornetStrikeMod.png"
+      "image": "images/mods/mod-KinboundHornetStrikeMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:KinboundHornetStrikeMod.png",
+      "rarity": "Legendary",
+      "icon": "images/mods/icons/wiki/KinboundHornetStrike.png"
     },
     {
       "id": "overkill",
       "name": "Overkill",
-      "type": "Rifle",
+      "type": "Shotgun",
       "description": "+180% Weak Point Damage\r\n+60% Toxin",
       "maxRank": 5,
       "baseDrain": 6,
@@ -97431,7 +97678,7 @@
       "incompatible": [],
       "compatibilityTags": [],
       "incompatibilityTags": [],
-      "compatibility": "Rifle",
+      "compatibility": "Shotgun",
       "handler": "",
       "maxStacks": 1,
       "effects": [
@@ -97514,8 +97761,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Overkill",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:OverkillMod.png"
+      "image": "images/mods/mod-OverkillMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:OverkillMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/Overkill.jpg"
     },
     {
       "id": "point-attraction",
@@ -97549,8 +97798,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Point_Attraction",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:PointAttractionMod.png"
+      "image": "images/mods/mod-PointAttractionMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:PointAttractionMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/PointAttraction.jpg"
     },
     {
       "id": "rakhali-s-charge",
@@ -97584,8 +97835,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Rakhali's_Charge",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:Rakhali'sChargeMod.png"
+      "image": "images/mods/mod-RakhalisChargeMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:Rakhali'sChargeMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/RakhalisCharge.jpg"
     },
     {
       "id": "redline-barrage",
@@ -97619,8 +97872,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Redline_Barrage",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:RedlineBarrageMod.png"
+      "image": "images/mods/mod-RedlineBarrageMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:RedlineBarrageMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/RedlineBarrage.jpg"
     },
     {
       "id": "regenerating-vitality",
@@ -97667,8 +97922,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Regenerating_Vitality",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:RegeneratingVitalityMod.png"
+      "image": "images/mods/mod-RegeneratingVitalityMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:RegeneratingVitalityMod.png",
+      "rarity": "Uncommon",
+      "icon": "images/mods/icons/wiki/RegeneratingVitality.jpg"
     },
     {
       "id": "sensate-barrel",
@@ -97737,8 +97994,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sensate_Barrel",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SensateBarrelMod.png"
+      "image": "images/mods/mod-SensateBarrelMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SensateBarrelMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/SensateBarrel.png"
     },
     {
       "id": "sensate-claws",
@@ -97807,8 +98066,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sensate_Claws",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SensateClawsMod.png"
+      "image": "images/mods/mod-SensateClawsMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SensateClawsMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/SensateClaws.png"
     },
     {
       "id": "sensate-edge",
@@ -97877,8 +98138,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sensate_Edge",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SensateEdgeMod.png"
+      "image": "images/mods/mod-SensateEdgeMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SensateEdgeMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/SensateEdge.png"
     },
     {
       "id": "sensate-rounds",
@@ -97947,8 +98210,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sensate_Rounds",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SensateRoundsMod.png"
+      "image": "images/mods/mod-SensateRoundsMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SensateRoundsMod.png",
+      "rarity": "Uncommon",
+      "icon": "images/mods/icons/wiki/SensateRounds.png"
     },
     {
       "id": "sensate-shell",
@@ -98017,8 +98282,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sensate_Shell",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SensateShellMod.png"
+      "image": "images/mods/mod-SensateShellMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SensateShellMod.png",
+      "rarity": "Uncommon",
+      "icon": "images/mods/icons/wiki/SensateShell.png"
     },
     {
       "id": "sensate-shot",
@@ -98087,8 +98354,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sensate_Shot",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SensateShotMod.png"
+      "image": "images/mods/mod-SensateShotMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SensateShotMod.png",
+      "rarity": "Uncommon",
+      "icon": "images/mods/icons/wiki/SensateShot.png"
     },
     {
       "id": "sensate-strike",
@@ -98157,8 +98426,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sensate_Strike",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SensateStrikeMod.png"
+      "image": "images/mods/mod-SensateStrikeMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SensateStrikeMod.png",
+      "rarity": "Uncommon",
+      "icon": "images/mods/icons/wiki/SensateStrike.png"
     },
     {
       "id": "sentient-training",
@@ -98194,8 +98465,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Sentient_Training",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:SentientTrainingMod.png"
+      "image": "images/mods/mod-SentientTrainingMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:SentientTrainingMod.png",
+      "rarity": "Uncommon",
+      "icon": "images/mods/icons/wiki/SentientTraining.jpg"
     },
     {
       "id": "undying-rampage",
@@ -98229,8 +98502,10 @@
         "license": "CC BY-NC-SA 3.0"
       },
       "wiki": "https://wiki.warframe.com/w/Undying_Rampage",
-      "image": "images/placeholder.svg",
-      "imageSource": "https://wiki.warframe.com/w/File:UndyingRampageMod.png"
+      "image": "images/mods/mod-UndyingRampageMod.png",
+      "imageSource": "https://wiki.warframe.com/w/File:UndyingRampageMod.png",
+      "rarity": "Rare",
+      "icon": "images/mods/icons/wiki/UndyingRampage.jpg"
     }
   ],
   "onlineReference": {
@@ -194250,7 +194525,9 @@
       "limitations": "741638a5",
       "source": "97ff2b2f",
       "image": "07d4dc79",
-      "imageSource": "7da8a504"
+      "imageSource": "7da8a504",
+      "type": "443194e9",
+      "compatibility": "443194e9"
     },
     "death-sender": {
       "id": "995206c1",
@@ -194327,7 +194604,9 @@
       "limitations": "741638a5",
       "source": "97ff2b2f",
       "image": "07d4dc79",
-      "imageSource": "5ee58936"
+      "imageSource": "5ee58936",
+      "type": "443194e9",
+      "compatibility": "443194e9"
     },
     "point-attraction": {
       "id": "d43b6d8d",

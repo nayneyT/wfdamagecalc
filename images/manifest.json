@@ -74099,6 +74099,2305 @@
       "bytes": 0,
       "sourcePage": "https://wiki.warframe.com/w/File:TornadoIcon(xWhite).png",
       "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Landslide130xWhite.png",
+      "local": "images/weapons/weapon-Landslide130xWhite.png",
+      "owners": [
+        "weapons/landslide-fists"
+      ],
+      "url": "https://wiki.warframe.com/images/Landslide130xWhite.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Landslide130xWhite.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeStorm130xWhite.png",
+      "local": "images/weapons/weapon-BladeStorm130xWhite.png",
+      "owners": [
+        "weapons/shadow-clones"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeStorm130xWhite.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeStorm130xWhite.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "ShatteredLash130xWhite.png",
+      "local": "images/weapons/weapon-ShatteredLash130xWhite.png",
+      "owners": [
+        "weapons/shattered-lash"
+      ],
+      "url": "https://wiki.warframe.com/images/ShatteredLash130xWhite.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:ShatteredLash130xWhite.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Whipclaw130xWhite.png",
+      "local": "images/weapons/weapon-Whipclaw130xWhite.png",
+      "owners": [
+        "weapons/whipclaw"
+      ],
+      "url": "https://wiki.warframe.com/images/Whipclaw130xWhite.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Whipclaw130xWhite.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BeastClaws.png",
+      "local": "images/weapons/weapon-BeastClaws.png",
+      "owners": [
+        "weapons/adarza-claws"
+      ],
+      "url": "https://wiki.warframe.com/images/BeastClaws.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BeastClaws.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "HandGrenade.png",
+      "local": "images/weapons/weapon-HandGrenade.png",
+      "owners": [
+        "weapons/hand-grenade"
+      ],
+      "url": "https://wiki.warframe.com/images/HandGrenade.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:HandGrenade.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "RautaPrime.png",
+      "local": "images/weapons/weapon-RautaPrime.png",
+      "owners": [
+        "weapons/rauta-prime"
+      ],
+      "url": "https://wiki.warframe.com/images/RautaPrime.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:RautaPrime.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Vondar.png",
+      "local": "images/weapons/weapon-Vondar.png",
+      "owners": [
+        "weapons/vondar"
+      ],
+      "url": "https://wiki.warframe.com/images/Vondar.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Vondar.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CorecrackerWeapon.png",
+      "local": "images/weapons/weapon-CorecrackerWeapon.png",
+      "owners": [
+        "weapons/corecracker"
+      ],
+      "url": "https://wiki.warframe.com/images/CorecrackerWeapon.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CorecrackerWeapon.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Dabormu.png",
+      "local": "images/weapons/weapon-Dabormu.png",
+      "owners": [
+        "weapons/dabormu"
+      ],
+      "url": "https://wiki.warframe.com/images/Dabormu.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Dabormu.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Rain&Shine.png",
+      "local": "images/weapons/weapon-RainShine.png",
+      "owners": [
+        "weapons/rain-shine"
+      ],
+      "url": "https://wiki.warframe.com/images/Rain%26Shine.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Rain%26Shine.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "VitricaPrime.png",
+      "local": "images/weapons/weapon-VitricaPrime.png",
+      "owners": [
+        "weapons/vitrica-prime"
+      ],
+      "url": "https://wiki.warframe.com/images/VitricaPrime.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:VitricaPrime.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Stena-Zix.png",
+      "local": "images/weapons/weapon-Stena-Zix.png",
+      "owners": [
+        "weapons/stena-zix"
+      ],
+      "url": "https://wiki.warframe.com/images/Stena-Zix.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Stena-Zix.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Arcata.png",
+      "local": "images/weapons/weapon-Arcata.png",
+      "owners": [
+        "weapons/arcata"
+      ],
+      "url": "https://wiki.warframe.com/images/Arcata.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Arcata.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "AncientFusionCore(Common).png",
+      "local": "images/mods/icons/wiki/AncientFusionCoreCommon.png",
+      "owners": [
+        "mods/ancient-fusion-core-common/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/AncientFusionCore%28Common%29.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:AncientFusionCore(Common).png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "AncientFusionCore(Rare).png",
+      "local": "images/mods/icons/wiki/AncientFusionCoreRare.png",
+      "owners": [
+        "mods/ancient-fusion-core-rare/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/AncientFusionCore%28Rare%29.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:AncientFusionCore(Rare).png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeStormStanceMod.png",
+      "local": "images/mods/mod-BladeStormStanceMod.png",
+      "owners": [
+        "mods/blade-storm"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeStormStanceMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeStormStanceMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "FusionCore.png",
+      "local": "images/mods/icons/wiki/FusionCore.png",
+      "owners": [
+        "mods/fusion-core/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/FusionCore.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:FusionCore.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Jahu.png",
+      "local": "images/mods/icons/wiki/Jahu.png",
+      "owners": [
+        "mods/jahu/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/Jahu.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Jahu.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Khra.png",
+      "local": "images/mods/icons/wiki/Khra.png",
+      "owners": [
+        "mods/khra/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/Khra.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Khra.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "LandslideStanceMod.png",
+      "local": "images/mods/mod-LandslideStanceMod.png",
+      "owners": [
+        "mods/landslide"
+      ],
+      "url": "https://wiki.warframe.com/images/LandslideStanceMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:LandslideStanceMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Lohk.png",
+      "local": "images/mods/icons/wiki/Lohk.png",
+      "owners": [
+        "mods/lohk/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/Lohk.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Lohk.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Netra.png",
+      "local": "images/mods/icons/wiki/Netra.png",
+      "owners": [
+        "mods/netra/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/Netra.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Netra.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Ris.png",
+      "local": "images/mods/icons/wiki/Ris.png",
+      "owners": [
+        "mods/ris/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/Ris.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Ris.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "ShatteredLashStanceMod.png",
+      "local": "images/mods/mod-ShatteredLashStanceMod.png",
+      "owners": [
+        "mods/shattered-lash"
+      ],
+      "url": "https://wiki.warframe.com/images/ShatteredLashStanceMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:ShatteredLashStanceMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "WhipclawStanceMod.png",
+      "local": "images/mods/mod-WhipclawStanceMod.png",
+      "owners": [
+        "mods/whipclaw"
+      ],
+      "url": "https://wiki.warframe.com/images/WhipclawStanceMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:WhipclawStanceMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Xata.png",
+      "local": "images/mods/icons/wiki/Xata.png",
+      "owners": [
+        "mods/xata/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/Xata.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Xata.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BlazingGloryMod.png",
+      "local": "images/mods/mod-BlazingGloryMod.png",
+      "owners": [
+        "mods/blazing-glory"
+      ],
+      "url": "https://wiki.warframe.com/images/BlazingGloryMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BlazingGloryMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BlazingGlory.jpg",
+      "local": "images/mods/icons/wiki/BlazingGlory.jpg",
+      "owners": [
+        "mods/blazing-glory/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/BlazingGlory.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BlazingGlory.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CausticRuinateMod.png",
+      "local": "images/mods/mod-CausticRuinateMod.png",
+      "owners": [
+        "mods/caustic-ruinate"
+      ],
+      "url": "https://wiki.warframe.com/images/CausticRuinateMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CausticRuinateMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CausticRuinate.jpg",
+      "local": "images/mods/icons/wiki/CausticRuinate.jpg",
+      "owners": [
+        "mods/caustic-ruinate/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/CausticRuinate.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CausticRuinate.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CausticInductionMod.png",
+      "local": "images/mods/mod-CausticInductionMod.png",
+      "owners": [
+        "mods/caustic-induction"
+      ],
+      "url": "https://wiki.warframe.com/images/CausticInductionMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CausticInductionMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CausticInduction.jpg",
+      "local": "images/mods/icons/wiki/CausticInduction.jpg",
+      "owners": [
+        "mods/caustic-induction/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/CausticInduction.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CausticInduction.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CausticFortuityMod.png",
+      "local": "images/mods/mod-CausticFortuityMod.png",
+      "owners": [
+        "mods/caustic-fortuity"
+      ],
+      "url": "https://wiki.warframe.com/images/CausticFortuityMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CausticFortuityMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CausticFortuity.jpg",
+      "local": "images/mods/icons/wiki/CausticFortuity.jpg",
+      "owners": [
+        "mods/caustic-fortuity/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/CausticFortuity.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CausticFortuity.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CausticSpanMod.png",
+      "local": "images/mods/mod-CausticSpanMod.png",
+      "owners": [
+        "mods/caustic-span"
+      ],
+      "url": "https://wiki.warframe.com/images/CausticSpanMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CausticSpanMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CausticSpan.jpg",
+      "local": "images/mods/icons/wiki/CausticSpan.jpg",
+      "owners": [
+        "mods/caustic-span/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/CausticSpan.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CausticSpan.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CausticBarilletMod.png",
+      "local": "images/mods/mod-CausticBarilletMod.png",
+      "owners": [
+        "mods/caustic-barillet"
+      ],
+      "url": "https://wiki.warframe.com/images/CausticBarilletMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CausticBarilletMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CausticBarillet.jpg",
+      "local": "images/mods/icons/wiki/CausticBarillet.jpg",
+      "owners": [
+        "mods/caustic-barillet/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/CausticBarillet.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CausticBarillet.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CausticSeverityMod.png",
+      "local": "images/mods/mod-CausticSeverityMod.png",
+      "owners": [
+        "mods/caustic-severity"
+      ],
+      "url": "https://wiki.warframe.com/images/CausticSeverityMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CausticSeverityMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CausticSeverity.jpg",
+      "local": "images/mods/icons/wiki/CausticSeverity.jpg",
+      "owners": [
+        "mods/caustic-severity/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/CausticSeverity.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CausticSeverity.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CausticBloodlustMod.png",
+      "local": "images/mods/mod-CausticBloodlustMod.png",
+      "owners": [
+        "mods/caustic-bloodlust"
+      ],
+      "url": "https://wiki.warframe.com/images/CausticBloodlustMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CausticBloodlustMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CausticBloodlust.jpg",
+      "local": "images/mods/icons/wiki/CausticBloodlust.jpg",
+      "owners": [
+        "mods/caustic-bloodlust/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/CausticBloodlust.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CausticBloodlust.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CrackShotMod.png",
+      "local": "images/mods/mod-CrackShotMod.png",
+      "owners": [
+        "mods/crack-shot"
+      ],
+      "url": "https://wiki.warframe.com/images/CrackShotMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CrackShotMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CrackShot.jpg",
+      "local": "images/mods/icons/wiki/CrackShot.jpg",
+      "owners": [
+        "mods/crack-shot/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/CrackShot.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CrackShot.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DeathSenderMod.png",
+      "local": "images/mods/mod-DeathSenderMod.png",
+      "owners": [
+        "mods/death-sender"
+      ],
+      "url": "https://wiki.warframe.com/images/DeathSenderMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DeathSenderMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DeathSender.jpg",
+      "local": "images/mods/icons/wiki/DeathSender.jpg",
+      "owners": [
+        "mods/death-sender/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/DeathSender.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DeathSender.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DetonationInjectorMod.png",
+      "local": "images/mods/mod-DetonationInjectorMod.png",
+      "owners": [
+        "mods/detonation-injector"
+      ],
+      "url": "https://wiki.warframe.com/images/DetonationInjectorMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DetonationInjectorMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DetonationInjector.jpg",
+      "local": "images/mods/icons/wiki/DetonationInjector.jpg",
+      "owners": [
+        "mods/detonation-injector/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/DetonationInjector.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DetonationInjector.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "ElementalFocusMod.png",
+      "local": "images/mods/mod-ElementalFocusMod.png",
+      "owners": [
+        "mods/elemental-focus"
+      ],
+      "url": "https://wiki.warframe.com/images/ElementalFocusMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:ElementalFocusMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "ElementalFocus.jpg",
+      "local": "images/mods/icons/wiki/ElementalFocus.jpg",
+      "owners": [
+        "mods/elemental-focus/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/ElementalFocus.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:ElementalFocus.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "EssenceSiphonMod.png",
+      "local": "images/mods/mod-EssenceSiphonMod.png",
+      "owners": [
+        "mods/essence-siphon"
+      ],
+      "url": "https://wiki.warframe.com/images/EssenceSiphonMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:EssenceSiphonMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "EssenceSiphon.jpg",
+      "local": "images/mods/icons/wiki/EssenceSiphon.jpg",
+      "owners": [
+        "mods/essence-siphon/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/EssenceSiphon.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:EssenceSiphon.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "EvasiveRecoveryMod.png",
+      "local": "images/mods/mod-EvasiveRecoveryMod.png",
+      "owners": [
+        "mods/evasive-recovery"
+      ],
+      "url": "https://wiki.warframe.com/images/EvasiveRecoveryMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:EvasiveRecoveryMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "EvasiveRecovery.jpg",
+      "local": "images/mods/icons/wiki/EvasiveRecovery.jpg",
+      "owners": [
+        "mods/evasive-recovery/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/EvasiveRecovery.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:EvasiveRecovery.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "ExploitationMod.png",
+      "local": "images/mods/mod-ExploitationMod.png",
+      "owners": [
+        "mods/exploitation"
+      ],
+      "url": "https://wiki.warframe.com/images/ExploitationMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:ExploitationMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Exploitation.jpg",
+      "local": "images/mods/icons/wiki/Exploitation.jpg",
+      "owners": [
+        "mods/exploitation/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/Exploitation.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Exploitation.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "FinalMercyMod.png",
+      "local": "images/mods/mod-FinalMercyMod.png",
+      "owners": [
+        "mods/final-mercy"
+      ],
+      "url": "https://wiki.warframe.com/images/FinalMercyMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:FinalMercyMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "FinalMercy.jpg",
+      "local": "images/mods/icons/wiki/FinalMercy.jpg",
+      "owners": [
+        "mods/final-mercy/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/FinalMercy.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:FinalMercy.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "FocusFireMod.png",
+      "local": "images/mods/mod-FocusFireMod.png",
+      "owners": [
+        "mods/focus-fire"
+      ],
+      "url": "https://wiki.warframe.com/images/FocusFireMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:FocusFireMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "FocusFire.jpg",
+      "local": "images/mods/icons/wiki/FocusFire.jpg",
+      "owners": [
+        "mods/focus-fire/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/FocusFire.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:FocusFire.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "KinboundGunslingerMod.png",
+      "local": "images/mods/mod-KinboundGunslingerMod.png",
+      "owners": [
+        "mods/kinbound-gunslinger"
+      ],
+      "url": "https://wiki.warframe.com/images/KinboundGunslingerMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:KinboundGunslingerMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "KinboundGunslinger.png",
+      "local": "images/mods/icons/wiki/KinboundGunslinger.png",
+      "owners": [
+        "mods/kinbound-gunslinger/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/KinboundGunslinger.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:KinboundGunslinger.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "KinboundHornetStrikeMod.png",
+      "local": "images/mods/mod-KinboundHornetStrikeMod.png",
+      "owners": [
+        "mods/kinbound-hornet-strike"
+      ],
+      "url": "https://wiki.warframe.com/images/KinboundHornetStrikeMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:KinboundHornetStrikeMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "KinboundHornetStrike.png",
+      "local": "images/mods/icons/wiki/KinboundHornetStrike.png",
+      "owners": [
+        "mods/kinbound-hornet-strike/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/KinboundHornetStrike.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:KinboundHornetStrike.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "OverkillMod.png",
+      "local": "images/mods/mod-OverkillMod.png",
+      "owners": [
+        "mods/overkill"
+      ],
+      "url": "https://wiki.warframe.com/images/OverkillMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:OverkillMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Overkill.jpg",
+      "local": "images/mods/icons/wiki/Overkill.jpg",
+      "owners": [
+        "mods/overkill/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/Overkill.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Overkill.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "PointAttractionMod.png",
+      "local": "images/mods/mod-PointAttractionMod.png",
+      "owners": [
+        "mods/point-attraction"
+      ],
+      "url": "https://wiki.warframe.com/images/PointAttractionMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:PointAttractionMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "PointAttraction.jpg",
+      "local": "images/mods/icons/wiki/PointAttraction.jpg",
+      "owners": [
+        "mods/point-attraction/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/PointAttraction.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:PointAttraction.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Rakhali'sChargeMod.png",
+      "local": "images/mods/mod-RakhalisChargeMod.png",
+      "owners": [
+        "mods/rakhali-s-charge"
+      ],
+      "url": "https://wiki.warframe.com/images/Rakhali%27sChargeMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Rakhali'sChargeMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Rakhali'sCharge.jpg",
+      "local": "images/mods/icons/wiki/RakhalisCharge.jpg",
+      "owners": [
+        "mods/rakhali-s-charge/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/Rakhali%27sCharge.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Rakhali'sCharge.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "RedlineBarrageMod.png",
+      "local": "images/mods/mod-RedlineBarrageMod.png",
+      "owners": [
+        "mods/redline-barrage"
+      ],
+      "url": "https://wiki.warframe.com/images/RedlineBarrageMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:RedlineBarrageMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "RedlineBarrage.jpg",
+      "local": "images/mods/icons/wiki/RedlineBarrage.jpg",
+      "owners": [
+        "mods/redline-barrage/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/RedlineBarrage.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:RedlineBarrage.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "RegeneratingVitalityMod.png",
+      "local": "images/mods/mod-RegeneratingVitalityMod.png",
+      "owners": [
+        "mods/regenerating-vitality"
+      ],
+      "url": "https://wiki.warframe.com/images/RegeneratingVitalityMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:RegeneratingVitalityMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "RegeneratingVitality.jpg",
+      "local": "images/mods/icons/wiki/RegeneratingVitality.jpg",
+      "owners": [
+        "mods/regenerating-vitality/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/RegeneratingVitality.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:RegeneratingVitality.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SensateBarrelMod.png",
+      "local": "images/mods/mod-SensateBarrelMod.png",
+      "owners": [
+        "mods/sensate-barrel"
+      ],
+      "url": "https://wiki.warframe.com/images/SensateBarrelMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SensateBarrelMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SensateBarrel.png",
+      "local": "images/mods/icons/wiki/SensateBarrel.png",
+      "owners": [
+        "mods/sensate-barrel/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/SensateBarrel.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SensateBarrel.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SensateClawsMod.png",
+      "local": "images/mods/mod-SensateClawsMod.png",
+      "owners": [
+        "mods/sensate-claws"
+      ],
+      "url": "https://wiki.warframe.com/images/SensateClawsMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SensateClawsMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SensateClaws.png",
+      "local": "images/mods/icons/wiki/SensateClaws.png",
+      "owners": [
+        "mods/sensate-claws/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/SensateClaws.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SensateClaws.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SensateEdgeMod.png",
+      "local": "images/mods/mod-SensateEdgeMod.png",
+      "owners": [
+        "mods/sensate-edge"
+      ],
+      "url": "https://wiki.warframe.com/images/SensateEdgeMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SensateEdgeMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SensateEdge.png",
+      "local": "images/mods/icons/wiki/SensateEdge.png",
+      "owners": [
+        "mods/sensate-edge/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/SensateEdge.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SensateEdge.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SensateRoundsMod.png",
+      "local": "images/mods/mod-SensateRoundsMod.png",
+      "owners": [
+        "mods/sensate-rounds"
+      ],
+      "url": "https://wiki.warframe.com/images/SensateRoundsMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SensateRoundsMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SensateRounds.png",
+      "local": "images/mods/icons/wiki/SensateRounds.png",
+      "owners": [
+        "mods/sensate-rounds/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/SensateRounds.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SensateRounds.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SensateShellMod.png",
+      "local": "images/mods/mod-SensateShellMod.png",
+      "owners": [
+        "mods/sensate-shell"
+      ],
+      "url": "https://wiki.warframe.com/images/SensateShellMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SensateShellMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SensateShell.png",
+      "local": "images/mods/icons/wiki/SensateShell.png",
+      "owners": [
+        "mods/sensate-shell/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/SensateShell.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SensateShell.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SensateShotMod.png",
+      "local": "images/mods/mod-SensateShotMod.png",
+      "owners": [
+        "mods/sensate-shot"
+      ],
+      "url": "https://wiki.warframe.com/images/SensateShotMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SensateShotMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SensateShot.png",
+      "local": "images/mods/icons/wiki/SensateShot.png",
+      "owners": [
+        "mods/sensate-shot/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/SensateShot.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SensateShot.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SensateStrikeMod.png",
+      "local": "images/mods/mod-SensateStrikeMod.png",
+      "owners": [
+        "mods/sensate-strike"
+      ],
+      "url": "https://wiki.warframe.com/images/SensateStrikeMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SensateStrikeMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SensateStrike.png",
+      "local": "images/mods/icons/wiki/SensateStrike.png",
+      "owners": [
+        "mods/sensate-strike/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/SensateStrike.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SensateStrike.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SentientTrainingMod.png",
+      "local": "images/mods/mod-SentientTrainingMod.png",
+      "owners": [
+        "mods/sentient-training"
+      ],
+      "url": "https://wiki.warframe.com/images/SentientTrainingMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SentientTrainingMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SentientTraining.jpg",
+      "local": "images/mods/icons/wiki/SentientTraining.jpg",
+      "owners": [
+        "mods/sentient-training/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/SentientTraining.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SentientTraining.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "UndyingRampageMod.png",
+      "local": "images/mods/mod-UndyingRampageMod.png",
+      "owners": [
+        "mods/undying-rampage"
+      ],
+      "url": "https://wiki.warframe.com/images/UndyingRampageMod.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:UndyingRampageMod.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "UndyingRampage.jpg",
+      "local": "images/mods/icons/wiki/UndyingRampage.jpg",
+      "owners": [
+        "mods/undying-rampage/icon"
+      ],
+      "url": "https://wiki.warframe.com/images/UndyingRampage.jpg",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:UndyingRampage.jpg",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "ArcaneBarricade.png",
+      "local": "images/mods/arcane-ArcaneBarricade.png",
+      "owners": [
+        "arcanes/arcane-barricade"
+      ],
+      "url": "https://wiki.warframe.com/images/ArcaneBarricade.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:ArcaneBarricade.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "ArcaneExcision.png",
+      "local": "images/mods/arcane-ArcaneExcision.png",
+      "owners": [
+        "arcanes/arcane-excision"
+      ],
+      "url": "https://wiki.warframe.com/images/ArcaneExcision.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:ArcaneExcision.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "ArcaneGlacier.png",
+      "local": "images/mods/arcane-ArcaneGlacier.png",
+      "owners": [
+        "arcanes/arcane-glacier"
+      ],
+      "url": "https://wiki.warframe.com/images/ArcaneGlacier.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:ArcaneGlacier.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "ArcaneInvestment.png",
+      "local": "images/mods/arcane-ArcaneInvestment.png",
+      "owners": [
+        "arcanes/arcane-investment"
+      ],
+      "url": "https://wiki.warframe.com/images/ArcaneInvestment.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:ArcaneInvestment.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "ArcaneRapport.png",
+      "local": "images/mods/arcane-ArcaneRapport.png",
+      "owners": [
+        "arcanes/arcane-rapport"
+      ],
+      "url": "https://wiki.warframe.com/images/ArcaneRapport.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:ArcaneRapport.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "ArcaneThermodynamic.png",
+      "local": "images/mods/arcane-ArcaneThermodynamic.png",
+      "owners": [
+        "arcanes/arcane-thermodynamic"
+      ],
+      "url": "https://wiki.warframe.com/images/ArcaneThermodynamic.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:ArcaneThermodynamic.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "ArcaneTransposition.png",
+      "local": "images/mods/arcane-ArcaneTransposition.png",
+      "owners": [
+        "arcanes/arcane-transposition"
+      ],
+      "url": "https://wiki.warframe.com/images/ArcaneTransposition.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:ArcaneTransposition.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "MagusPhase.png",
+      "local": "images/mods/arcane-MagusPhase.png",
+      "owners": [
+        "arcanes/magus-phase"
+      ],
+      "url": "https://wiki.warframe.com/images/MagusPhase.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:MagusPhase.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "MeleeScourge.png",
+      "local": "images/mods/arcane-MeleeScourge.png",
+      "owners": [
+        "arcanes/melee-scourge"
+      ],
+      "url": "https://wiki.warframe.com/images/MeleeScourge.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:MeleeScourge.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "PrimaryDarkshot.png",
+      "local": "images/mods/arcane-PrimaryDarkshot.png",
+      "owners": [
+        "arcanes/primary-darkshot"
+      ],
+      "url": "https://wiki.warframe.com/images/PrimaryDarkshot.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:PrimaryDarkshot.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SecondaryDauntless.png",
+      "local": "images/mods/arcane-SecondaryDauntless.png",
+      "owners": [
+        "arcanes/secondary-dauntless"
+      ],
+      "url": "https://wiki.warframe.com/images/SecondaryDauntless.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SecondaryDauntless.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "SecondaryTarge.png",
+      "local": "images/mods/arcane-SecondaryTarge.png",
+      "owners": [
+        "arcanes/secondary-targe"
+      ],
+      "url": "https://wiki.warframe.com/images/SecondaryTarge.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:SecondaryTarge.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "ShotgunChipflip.png",
+      "local": "images/mods/arcane-ShotgunChipflip.png",
+      "owners": [
+        "arcanes/shotgun-chipflip"
+      ],
+      "url": "https://wiki.warframe.com/images/ShotgunChipflip.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:ShotgunChipflip.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "VorPortrait d.png",
+      "local": "images/enemies/VorPortrait_d.png",
+      "owners": [
+        "enemies/captain-vor"
+      ],
+      "url": "https://wiki.warframe.com/images/VorPortrait_d.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:VorPortrait%20d.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BlowtorchSawmanAvatar.png",
+      "local": "images/enemies/BlowtorchSawmanAvatar.png",
+      "owners": [
+        "enemies/flameblade"
+      ],
+      "url": "https://wiki.warframe.com/images/BlowtorchSawmanAvatar.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BlowtorchSawmanAvatar.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Frontier Trooper.png",
+      "local": "images/enemies/Frontier_Trooper.png",
+      "owners": [
+        "enemies/frontier-trooper"
+      ],
+      "url": "https://wiki.warframe.com/images/Frontier_Trooper.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Frontier%20Trooper.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "InstigatorGhoul.png",
+      "local": "images/enemies/InstigatorGhoul.png",
+      "owners": [
+        "enemies/instigator-ghoul"
+      ],
+      "url": "https://wiki.warframe.com/images/InstigatorGhoul.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:InstigatorGhoul.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Tusk Bombard.png",
+      "local": "images/enemies/Tusk_Bombard.png",
+      "owners": [
+        "enemies/tusk-bombard"
+      ],
+      "url": "https://wiki.warframe.com/images/Tusk_Bombard.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Tusk%20Bombard.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BuzzardDropship.png",
+      "local": "images/enemies/BuzzardDropship.png",
+      "owners": [
+        "enemies/buzzard-dropship"
+      ],
+      "url": "https://wiki.warframe.com/images/BuzzardDropship.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BuzzardDropship.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Security camera.png",
+      "local": "images/enemies/Security_camera.png",
+      "owners": [
+        "enemies/security-camera"
+      ],
+      "url": "https://wiki.warframe.com/images/Security_camera.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Security%20camera.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "TaroShieldOsprey.png",
+      "local": "images/enemies/TaroShieldOsprey.png",
+      "owners": [
+        "enemies/taro-shield-osprey"
+      ],
+      "url": "https://wiki.warframe.com/images/TaroShieldOsprey.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:TaroShieldOsprey.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DEHarvester.png",
+      "local": "images/enemies/DEHarvester.png",
+      "owners": [
+        "enemies/zanuka-hunter"
+      ],
+      "url": "https://wiki.warframe.com/images/DEHarvester.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DEHarvester.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DisrupterAncientDE.png",
+      "local": "images/enemies/DisrupterAncientDE.png",
+      "owners": [
+        "enemies/ancient-disruptor"
+      ],
+      "url": "https://wiki.warframe.com/images/DisrupterAncientDE.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DisrupterAncientDE.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Ancient Infested WB.png",
+      "local": "images/enemies/Ancient_Infested_WB.png",
+      "owners": [
+        "enemies/ancient-infested"
+      ],
+      "url": "https://wiki.warframe.com/images/Ancient_Infested_WB.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Ancient%20Infested%20WB.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Attack Mutalist.png",
+      "local": "images/enemies/Attack_Mutalist.png",
+      "owners": [
+        "enemies/attack-mutalist"
+      ],
+      "url": "https://wiki.warframe.com/images/Attack_Mutalist.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Attack%20Mutalist.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "QuadrupedAvatar.png",
+      "local": "images/enemies/QuadrupedAvatar.png",
+      "owners": [
+        "enemies/charger"
+      ],
+      "url": "https://wiki.warframe.com/images/QuadrupedAvatar.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:QuadrupedAvatar.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "AshenAvatar.png",
+      "local": "images/enemies/AshenAvatar.png",
+      "owners": [
+        "enemies/deimos-carnis"
+      ],
+      "url": "https://wiki.warframe.com/images/AshenAvatar.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:AshenAvatar.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "AshenBigAvatar.png",
+      "local": "images/enemies/AshenBigAvatar.png",
+      "owners": [
+        "enemies/deimos-carnis-rex"
+      ],
+      "url": "https://wiki.warframe.com/images/AshenBigAvatar.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:AshenBigAvatar.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "QuadrupedMicroPlanetAvatar.png",
+      "local": "images/enemies/QuadrupedMicroPlanetAvatar.png",
+      "owners": [
+        "enemies/deimos-charger"
+      ],
+      "url": "https://wiki.warframe.com/images/QuadrupedMicroPlanetAvatar.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:QuadrupedMicroPlanetAvatar.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "InfestedBigDropShipAvatar.png",
+      "local": "images/enemies/InfestedBigDropShipAvatar.png",
+      "owners": [
+        "enemies/deimos-genetrix"
+      ],
+      "url": "https://wiki.warframe.com/images/InfestedBigDropShipAvatar.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:InfestedBigDropShipAvatar.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BoneBladeAvatar.png",
+      "local": "images/enemies/BoneBladeAvatar.png",
+      "owners": [
+        "enemies/deimos-jugulus"
+      ],
+      "url": "https://wiki.warframe.com/images/BoneBladeAvatar.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BoneBladeAvatar.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BoneBladeBossAvatar.png",
+      "local": "images/enemies/BoneBladeBossAvatar.png",
+      "owners": [
+        "enemies/deimos-jugulus-rex"
+      ],
+      "url": "https://wiki.warframe.com/images/BoneBladeBossAvatar.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BoneBladeBossAvatar.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "AncientTankMicroPlanetAvatar.png",
+      "local": "images/enemies/AncientTankMicroPlanetAvatar.png",
+      "owners": [
+        "enemies/deimos-leaping-thrasher"
+      ],
+      "url": "https://wiki.warframe.com/images/AncientTankMicroPlanetAvatar.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:AncientTankMicroPlanetAvatar.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "RunnerMicroPlanetAvatar.png",
+      "local": "images/enemies/RunnerMicroPlanetAvatar.png",
+      "owners": [
+        "enemies/deimos-runner"
+      ],
+      "url": "https://wiki.warframe.com/images/RunnerMicroPlanetAvatar.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:RunnerMicroPlanetAvatar.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "InfestedFemurAvatar.png",
+      "local": "images/enemies/InfestedFemurAvatar.png",
+      "owners": [
+        "enemies/deimos-saxum"
+      ],
+      "url": "https://wiki.warframe.com/images/InfestedFemurAvatar.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:InfestedFemurAvatar.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "FemurAssassinateTargetAvatar.png",
+      "local": "images/enemies/FemurAssassinateTargetAvatar.png",
+      "owners": [
+        "enemies/deimos-saxum-rex"
+      ],
+      "url": "https://wiki.warframe.com/images/FemurAssassinateTargetAvatar.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:FemurAssassinateTargetAvatar.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "AncientShellAvatar.png",
+      "local": "images/enemies/AncientShellAvatar.png",
+      "owners": [
+        "enemies/deimos-therid"
+      ],
+      "url": "https://wiki.warframe.com/images/AncientShellAvatar.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:AncientShellAvatar.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Infested Corpus WB.png",
+      "local": "images/enemies/Infested_Corpus_WB.png",
+      "owners": [
+        "enemies/infested-corpus"
+      ],
+      "url": "https://wiki.warframe.com/images/Infested_Corpus_WB.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Infested%20Corpus%20WB.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Infested Grineer WB.png",
+      "local": "images/enemies/Infested_Grineer_WB.png",
+      "owners": [
+        "enemies/infested-grineer"
+      ],
+      "url": "https://wiki.warframe.com/images/Infested_Grineer_WB.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Infested%20Grineer%20WB.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Splintrix.png",
+      "local": "images/enemies/Splintrix.png",
+      "owners": [
+        "enemies/splintrix"
+      ],
+      "url": "https://wiki.warframe.com/images/Splintrix.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Splintrix.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "StrikerAcolyte.png",
+      "local": "images/enemies/StrikerAcolyte.png",
+      "owners": [
+        "enemies/angst"
+      ],
+      "url": "https://wiki.warframe.com/images/StrikerAcolyte.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:StrikerAcolyte.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "HeavyAcolyte.png",
+      "local": "images/enemies/HeavyAcolyte.png",
+      "owners": [
+        "enemies/malice"
+      ],
+      "url": "https://wiki.warframe.com/images/HeavyAcolyte.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:HeavyAcolyte.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "RogueAcolyte.png",
+      "local": "images/enemies/RogueAcolyte.png",
+      "owners": [
+        "enemies/mania"
+      ],
+      "url": "https://wiki.warframe.com/images/RogueAcolyte.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:RogueAcolyte.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "AreaCasterAcolyte.png",
+      "local": "images/enemies/AreaCasterAcolyte.png",
+      "owners": [
+        "enemies/misery"
+      ],
+      "url": "https://wiki.warframe.com/images/AreaCasterAcolyte.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:AreaCasterAcolyte.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Stalker cdx.png",
+      "local": "images/enemies/Stalker_cdx.png",
+      "owners": [
+        "enemies/stalker"
+      ],
+      "url": "https://wiki.warframe.com/images/Stalker_cdx.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Stalker%20cdx.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "ControlAcolyte.png",
+      "local": "images/enemies/ControlAcolyte.png",
+      "owners": [
+        "enemies/torment"
+      ],
+      "url": "https://wiki.warframe.com/images/ControlAcolyte.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:ControlAcolyte.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DuellistAcolyte.png",
+      "local": "images/enemies/DuellistAcolyte.png",
+      "owners": [
+        "enemies/violence"
+      ],
+      "url": "https://wiki.warframe.com/images/DuellistAcolyte.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DuellistAcolyte.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "NarmerPowerCarrierOrbVallis.png",
+      "local": "images/enemies/NarmerPowerCarrierOrbVallis.png",
+      "owners": [
+        "enemies/narmer-power-carrier-orb-vallis"
+      ],
+      "url": "https://wiki.warframe.com/images/NarmerPowerCarrierOrbVallis.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:NarmerPowerCarrierOrbVallis.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DeathScuttlers.png",
+      "local": "images/enemies/DeathScuttlers.png",
+      "owners": [
+        "enemies/death-scuttler"
+      ],
+      "url": "https://wiki.warframe.com/images/DeathScuttlers.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DeathScuttlers.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "InfestedRamsled.png",
+      "local": "images/enemies/InfestedRamsled.png",
+      "owners": [
+        "enemies/techrot-ramsled"
+      ],
+      "url": "https://wiki.warframe.com/images/InfestedRamsled.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:InfestedRamsled.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Scuttlers.png",
+      "local": "images/enemies/Scuttlers.png",
+      "owners": [
+        "enemies/scuttlers"
+      ],
+      "url": "https://wiki.warframe.com/images/Scuttlers.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Scuttlers.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "AncientMaggot.png",
+      "local": "images/enemies/AncientMaggot.png",
+      "owners": [
+        "enemies/ancient-maggot"
+      ],
+      "url": "https://wiki.warframe.com/images/AncientMaggot.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:AncientMaggot.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "AncientMutalist.png",
+      "local": "images/enemies/AncientMutalist.png",
+      "owners": [
+        "enemies/ancient-mutalist"
+      ],
+      "url": "https://wiki.warframe.com/images/AncientMutalist.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:AncientMutalist.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "UndyingFlyer.png",
+      "local": "images/enemies/UndyingFlyer.png",
+      "owners": [
+        "enemies/ancient-undying-flyer"
+      ],
+      "url": "https://wiki.warframe.com/images/UndyingFlyer.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:UndyingFlyer.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "CorpusRamsled.png",
+      "local": "images/enemies/CorpusRamsled.png",
+      "owners": [
+        "enemies/infested-ramsled"
+      ],
+      "url": "https://wiki.warframe.com/images/CorpusRamsled.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:CorpusRamsled.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "AllianceClotholyst.png",
+      "local": "images/enemies/AllianceClotholyst.png",
+      "owners": [
+        "enemies/alliance-clotholyst"
+      ],
+      "url": "https://wiki.warframe.com/images/AllianceClotholyst.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:AllianceClotholyst.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DrownerAerofolis.png",
+      "local": "images/enemies/DrownerAerofolis.png",
+      "owners": [
+        "enemies/drowner-aerofolis"
+      ],
+      "url": "https://wiki.warframe.com/images/DrownerAerofolis.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DrownerAerofolis.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DrownerAeroglabe.png",
+      "local": "images/enemies/DrownerAeroglabe.png",
+      "owners": [
+        "enemies/drowner-aeroglabe"
+      ],
+      "url": "https://wiki.warframe.com/images/DrownerAeroglabe.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DrownerAeroglabe.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DrownerAerospira.png",
+      "local": "images/enemies/DrownerAerospira.png",
+      "owners": [
+        "enemies/drowner-aerospira"
+      ],
+      "url": "https://wiki.warframe.com/images/DrownerAerospira.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DrownerAerospira.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DrownerAlkonost.png",
+      "local": "images/enemies/DrownerAlkonost.png",
+      "owners": [
+        "enemies/drowner-alkonost"
+      ],
+      "url": "https://wiki.warframe.com/images/DrownerAlkonost.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DrownerAlkonost.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DrownerBrachiolyst.png",
+      "local": "images/enemies/DrownerBrachiolyst.png",
+      "owners": [
+        "enemies/drowner-brachiolyst"
+      ],
+      "url": "https://wiki.warframe.com/images/DrownerBrachiolyst.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DrownerBrachiolyst.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DrownerClotholyst.png",
+      "local": "images/enemies/DrownerClotholyst.png",
+      "owners": [
+        "enemies/drowner-clotholyst"
+      ],
+      "url": "https://wiki.warframe.com/images/DrownerClotholyst.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DrownerClotholyst.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DrownerDowager.png",
+      "local": "images/enemies/DrownerDowager.png",
+      "owners": [
+        "enemies/drowner-dowager"
+      ],
+      "url": "https://wiki.warframe.com/images/DrownerDowager.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DrownerDowager.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DrownerRaknolyst.png",
+      "local": "images/enemies/DrownerRaknolyst.png",
+      "owners": [
+        "enemies/drowner-raknolyst"
+      ],
+      "url": "https://wiki.warframe.com/images/DrownerRaknolyst.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DrownerRaknolyst.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DrownerSoldato.png",
+      "local": "images/enemies/DrownerSoldato.png",
+      "owners": [
+        "enemies/drowner-soldato"
+      ],
+      "url": "https://wiki.warframe.com/images/DrownerSoldato.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DrownerSoldato.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DrownerStevidact.png",
+      "local": "images/enemies/DrownerStevidact.png",
+      "owners": [
+        "enemies/drowner-stevidact"
+      ],
+      "url": "https://wiki.warframe.com/images/DrownerStevidact.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DrownerStevidact.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DrownerSummulyst.png",
+      "local": "images/enemies/DrownerSummulyst.png",
+      "owners": [
+        "enemies/drowner-summulyst"
+      ],
+      "url": "https://wiki.warframe.com/images/DrownerSummulyst.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DrownerSummulyst.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "DrownerVomvalyst.png",
+      "local": "images/enemies/DrownerVomvalyst.png",
+      "owners": [
+        "enemies/drowner-vomvalyst"
+      ],
+      "url": "https://wiki.warframe.com/images/DrownerVomvalyst.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:DrownerVomvalyst.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "FornaxVulchie.png",
+      "local": "images/enemies/FornaxVulchie.png",
+      "owners": [
+        "enemies/fornax-vulchie"
+      ],
+      "url": "https://wiki.warframe.com/images/FornaxVulchie.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:FornaxVulchie.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "HokraRuuv.png",
+      "local": "images/enemies/HokraRuuv.png",
+      "owners": [
+        "enemies/hokra-ruuv"
+      ],
+      "url": "https://wiki.warframe.com/images/HokraRuuv.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:HokraRuuv.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "HokraSkoth.png",
+      "local": "images/enemies/HokraSkoth.png",
+      "owners": [
+        "enemies/hokra-skoth"
+      ],
+      "url": "https://wiki.warframe.com/images/HokraSkoth.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:HokraSkoth.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "HokraSten.png",
+      "local": "images/enemies/HokraSten.png",
+      "owners": [
+        "enemies/hokra-sten"
+      ],
+      "url": "https://wiki.warframe.com/images/HokraSten.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:HokraSten.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "HokraVekk.png",
+      "local": "images/enemies/HokraVekk.png",
+      "owners": [
+        "enemies/hokra-vekk"
+      ],
+      "url": "https://wiki.warframe.com/images/HokraVekk.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:HokraVekk.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "HokraZef.png",
+      "local": "images/enemies/HokraZef.png",
+      "owners": [
+        "enemies/hokra-zef"
+      ],
+      "url": "https://wiki.warframe.com/images/HokraZef.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:HokraZef.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "HokraZefDrone.png",
+      "local": "images/enemies/HokraZefDrone.png",
+      "owners": [
+        "enemies/hokra-zef-s-drone"
+      ],
+      "url": "https://wiki.warframe.com/images/HokraZefDrone.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:HokraZefDrone.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Jeldrin.png",
+      "local": "images/enemies/Jeldrin.png",
+      "owners": [
+        "enemies/jeldrin"
+      ],
+      "url": "https://wiki.warframe.com/images/Jeldrin.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Jeldrin.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Jeldrin&Zoff.png",
+      "local": "images/enemies/JeldrinZoff.png",
+      "owners": [
+        "enemies/jeldrin-zoff"
+      ],
+      "url": "https://wiki.warframe.com/images/Jeldrin%26Zoff.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Jeldrin%26Zoff.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Raspos.png",
+      "local": "images/enemies/Raspos.png",
+      "owners": [
+        "enemies/raspos"
+      ],
+      "url": "https://wiki.warframe.com/images/Raspos.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Raspos.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "Zoff.png",
+      "local": "images/enemies/Zoff.png",
+      "owners": [
+        "enemies/zoff"
+      ],
+      "url": "https://wiki.warframe.com/images/Zoff.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:Zoff.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmBailiff.png",
+      "local": "images/enemies/BladeswarmBailiff.png",
+      "owners": [
+        "enemies/bladeswarm-bailiff"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmBailiff.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmBailiff.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmBasilisk.png",
+      "local": "images/enemies/BladeswarmBasilisk.png",
+      "owners": [
+        "enemies/bladeswarm-basilisk"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmBasilisk.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmBasilisk.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmCrewship.png",
+      "local": "images/enemies/BladeswarmCrewship.png",
+      "owners": [
+        "enemies/bladeswarm-crewship"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmCrewship.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmCrewship.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmDerivator.png",
+      "local": "images/enemies/BladeswarmDerivator.png",
+      "owners": [
+        "enemies/bladeswarm-derivator"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmDerivator.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmDerivator.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmDreg.png",
+      "local": "images/enemies/BladeswarmDreg.png",
+      "owners": [
+        "enemies/bladeswarm-dreg"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmDreg.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmDreg.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmEviscerator.png",
+      "local": "images/enemies/BladeswarmEviscerator.png",
+      "owners": [
+        "enemies/bladeswarm-eviscerator"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmEviscerator.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmEviscerator.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmGox.png",
+      "local": "images/enemies/BladeswarmGox.png",
+      "owners": [
+        "enemies/bladeswarm-gox"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmGox.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmGox.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmLich.png",
+      "local": "images/enemies/BladeswarmLich.png",
+      "owners": [
+        "enemies/bladeswarm-lich"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmLich.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmLich.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmNullifierCrewman.png",
+      "local": "images/enemies/BladeswarmNullifierCrewman.png",
+      "owners": [
+        "enemies/bladeswarm-nullifier-crewman"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmNullifierCrewman.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmNullifierCrewman.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmOutrider.png",
+      "local": "images/enemies/BladeswarmOutrider.png",
+      "owners": [
+        "enemies/bladeswarm-outrider"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmOutrider.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmOutrider.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmRamsled.png",
+      "local": "images/enemies/BladeswarmRamsled.png",
+      "owners": [
+        "enemies/bladeswarm-ramsled"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmRamsled.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmRamsled.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmRoller.png",
+      "local": "images/enemies/BladeswarmRoller.png",
+      "owners": [
+        "enemies/bladeswarm-roller"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmRoller.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmRoller.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmRollerSentry.png",
+      "local": "images/enemies/BladeswarmRollerSentry.png",
+      "owners": [
+        "enemies/bladeswarm-roller-sentry"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmRollerSentry.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmRollerSentry.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmScrambus.png",
+      "local": "images/enemies/BladeswarmScrambus.png",
+      "owners": [
+        "enemies/bladeswarm-scrambus"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmScrambus.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmScrambus.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmShieldOsprey.png",
+      "local": "images/enemies/BladeswarmShieldOsprey.png",
+      "owners": [
+        "enemies/bladeswarm-shield-osprey"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmShieldOsprey.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmShieldOsprey.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmShockwaveMoa.png",
+      "local": "images/enemies/BladeswarmShockwaveMoa.png",
+      "owners": [
+        "enemies/bladeswarm-shockwave-moa"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmShockwaveMoa.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmShockwaveMoa.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmSniperCrewman.png",
+      "local": "images/enemies/BladeswarmSniperCrewman.png",
+      "owners": [
+        "enemies/bladeswarm-sniper-crewman"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmSniperCrewman.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmSniperCrewman.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BladeswarmWeaver.png",
+      "local": "images/enemies/BladeswarmWeaver.png",
+      "owners": [
+        "enemies/bladeswarm-weaver"
+      ],
+      "url": "https://wiki.warframe.com/images/BladeswarmWeaver.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BladeswarmWeaver.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyBailiff.png",
+      "local": "images/enemies/BloodfrenzyBailiff.png",
+      "owners": [
+        "enemies/bloodfrenzy-bailiff"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyBailiff.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyBailiff.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyDreg.png",
+      "local": "images/enemies/BloodfrenzyDreg.png",
+      "owners": [
+        "enemies/bloodfrenzy-dreg"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyDreg.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyDreg.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyEliteOutrider.png",
+      "local": "images/enemies/BloodfrenzyEliteOutrider.png",
+      "owners": [
+        "enemies/bloodfrenzy-elite-outrider"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyEliteOutrider.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyEliteOutrider.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyExoCutter.png",
+      "local": "images/enemies/BloodfrenzyExoCutter.png",
+      "owners": [
+        "enemies/bloodfrenzy-exo-cutter"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyExoCutter.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyExoCutter.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyExpired.png",
+      "local": "images/enemies/BloodfrenzyExpired.png",
+      "owners": [
+        "enemies/bloodfrenzy-expired"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyExpired.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyExpired.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyGox.png",
+      "local": "images/enemies/BloodfrenzyGox.png",
+      "owners": [
+        "enemies/bloodfrenzy-gox"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyGox.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyGox.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyHarpi.png",
+      "local": "images/enemies/BloodfrenzyHarpi.png",
+      "owners": [
+        "enemies/bloodfrenzy-harpi"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyHarpi.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyHarpi.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyHyena.png",
+      "local": "images/enemies/BloodfrenzyHyena.png",
+      "owners": [
+        "enemies/bloodfrenzy-hyena"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyHyena.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyHyena.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyLatcher.png",
+      "local": "images/enemies/BloodfrenzyLatcher.png",
+      "owners": [
+        "enemies/bloodfrenzy-latcher"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyLatcher.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyLatcher.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyMachinist.png",
+      "local": "images/enemies/BloodfrenzyMachinist.png",
+      "owners": [
+        "enemies/bloodfrenzy-machinist"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyMachinist.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyMachinist.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyOptio.png",
+      "local": "images/enemies/BloodfrenzyOptio.png",
+      "owners": [
+        "enemies/bloodfrenzy-optio"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyOptio.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyOptio.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyOrmGox.png",
+      "local": "images/enemies/BloodfrenzyOrmGox.png",
+      "owners": [
+        "enemies/bloodfrenzy-orm-gox"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyOrmGox.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyOrmGox.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyPowerclaw.png",
+      "local": "images/enemies/BloodfrenzyPowerclaw.png",
+      "owners": [
+        "enemies/bloodfrenzy-powerclaw"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyPowerclaw.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyPowerclaw.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyRaptor.png",
+      "local": "images/enemies/BloodfrenzyRaptor.png",
+      "owners": [
+        "enemies/bloodfrenzy-raptor"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyRaptor.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyRaptor.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzySister.png",
+      "local": "images/enemies/BloodfrenzySister.png",
+      "owners": [
+        "enemies/bloodfrenzy-sister"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzySister.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzySister.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyTrencher.png",
+      "local": "images/enemies/BloodfrenzyTrencher.png",
+      "owners": [
+        "enemies/bloodfrenzy-trencher"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyTrencher.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyTrencher.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "BloodfrenzyVertec.png",
+      "local": "images/enemies/BloodfrenzyVertec.png",
+      "owners": [
+        "enemies/bloodfrenzy-vertec"
+      ],
+      "url": "https://wiki.warframe.com/images/BloodfrenzyVertec.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:BloodfrenzyVertec.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "EliteBladeswarmBasilisk.png",
+      "local": "images/enemies/EliteBladeswarmBasilisk.png",
+      "owners": [
+        "enemies/elite-bladeswarm-basilisk"
+      ],
+      "url": "https://wiki.warframe.com/images/EliteBladeswarmBasilisk.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:EliteBladeswarmBasilisk.png",
+      "provider": "Warframe Wiki"
+    },
+    {
+      "file": "EliteBladeswarmWeaver.png",
+      "local": "images/enemies/EliteBladeswarmWeaver.png",
+      "owners": [
+        "enemies/elite-bladeswarm-weaver"
+      ],
+      "url": "https://wiki.warframe.com/images/EliteBladeswarmWeaver.png",
+      "bytes": 0,
+      "sourcePage": "https://wiki.warframe.com/w/File:EliteBladeswarmWeaver.png",
+      "provider": "Warframe Wiki"
     }
   ],
   "missing": [

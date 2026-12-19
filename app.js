@@ -18478,6 +18478,61 @@ return module.exports;})();
       db['archon-shards'] ||= clone(bundled['archon-shards']);
       db['progenitor-library'] ||= clone(bundled['progenitor-library']);
       db.warframes ||= clone(bundled.warframes);
+      if (hasIndexedCatalogue || legacyDatabase) {
+        for (const cat of [
+          'weapons',
+          'mods',
+          'arcanes',
+          'warframes',
+          'factions',
+          'enemies',
+          'stances',
+          'modular-parts',
+        ]) {
+          if (!db[cat]?.records || !bundled[cat]?.records) continue;
+          const existingIds = new Set(db[cat].records.map((r) => r.id));
+          let merged = false;
+          for (const rec of bundled[cat].records) {
+            if (!existingIds.has(rec.id)) {
+              db[cat].records.push(clone(rec));
+              existingIds.add(rec.id);
+              merged = true;
+            }
+          }
+          if (merged) {
+            if ((bundled[cat].snapshot || '') > (db[cat].snapshot || ''))
+              db[cat].snapshot = bundled[cat].snapshot;
+            databaseDirty = true;
+          }
+        }
+        for (const [modId, fixedType] of [
+          ['overkill', 'Shotgun'],
+          ['crack-shot', 'Pistol'],
+        ]) {
+          const rec = get(db, 'mods', modId);
+          if (rec && rec.type !== fixedType) {
+            rec.type = fixedType;
+            rec.compatibility = fixedType;
+            databaseDirty = true;
+          }
+        }
+        if (
+          db['riven-tables']?.records &&
+          bundled['riven-tables']?.records &&
+          (bundled['riven-tables'].snapshot || '') > (db['riven-tables'].snapshot || '')
+        ) {
+          for (const statId of ['element:impact', 'element:puncture', 'element:slash']) {
+            const oldRec = get(db, 'riven-tables', statId),
+              freshRec = get(bundled, 'riven-tables', statId);
+            if (oldRec && freshRec) {
+              oldRec.values = clone(freshRec.values);
+              oldRec.source = clone(freshRec.source);
+            }
+          }
+          db['riven-tables'].snapshot = bundled['riven-tables'].snapshot;
+          databaseDirty = true;
+        }
+      }
       const savedRules = ruleOf(db),
         bundledIcons = ruleOf(bundled)?.statusIcons || {};
       if (savedRules) {
@@ -18612,14 +18667,23 @@ return module.exports;})();
       for (const c of ['weapons', 'mods', 'arcanes', 'enemies'])
         for (const r of records(db, c)) {
           const fresh = get(bundled, c, r.id);
-          if (!Object.hasOwn(r, 'image') && fresh?.image) {
+          if (
+            fresh?.image &&
+            fresh.image !== 'images/placeholder.svg' &&
+            (!r.image || r.image === 'images/placeholder.svg')
+          ) {
             r.image = fresh.image;
             r.imageSource = fresh.imageSource;
+            databaseDirty = hasIndexedCatalogue || !!legacyDatabase;
           }
           if (c !== 'mods' || !fresh) continue;
-          if (fresh.iconSource && !r.iconSource) {
-            r.iconSource = fresh.iconSource;
-            r.icon = fresh.icon;
+          if (fresh.rarity && !r.rarity) {
+            r.rarity = fresh.rarity;
+            databaseDirty = hasIndexedCatalogue || !!legacyDatabase;
+          }
+          if ((fresh.icon && !r.icon) || (fresh.iconSource && !r.iconSource)) {
+            r.icon = fresh.icon || r.icon;
+            r.iconSource = fresh.iconSource || r.iconSource;
             r.iconFallback = fresh.iconFallback;
             databaseDirty = hasIndexedCatalogue || !!legacyDatabase;
           } else if (

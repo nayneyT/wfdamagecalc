@@ -45,6 +45,21 @@ const wikiImageURL = (file) =>
     .replaceAll(')', '%29')
     .replaceAll("'", '%27');
 
+const sanitizeFilename = (file) =>
+  String(file || '')
+    .replaceAll(' ', '_')
+    .replace(/[^a-zA-Z0-9_.-]/g, '');
+
+const wikiFileFromSource = (src) => {
+  const prefix = 'https://wiki.warframe.com/w/File:';
+  if (!src || !src.startsWith(prefix)) return '';
+  try {
+    return decodeURIComponent(src.slice(prefix.length));
+  } catch {
+    return src.slice(prefix.length);
+  }
+};
+
 const slug = (s) =>
   String(s)
     .toLowerCase()
@@ -762,6 +777,78 @@ async function main() {
   const online = await normalizeOnlineModules(rawPages, localDb, today);
   const { candidate, summary } = mergeOnlineCatalogue(localDb, online, localDb);
 
+  // Fix Wiki Module:Mods/data copy-paste Type typos confirmed by InternalName
+  const modTypeFixes = {
+    overkill: 'Shotgun',
+    'crack-shot': 'Pistol',
+  };
+  const modWikiRaw = lua(rawPages['Module:Mods/data']).Mods || {};
+  for (const rec of candidate.mods?.records || []) {
+    if (modTypeFixes[rec.id]) {
+      rec.type = modTypeFixes[rec.id];
+      rec.compatibility = modTypeFixes[rec.id];
+    }
+    if (!rec.rarity && modWikiRaw[rec.name]?.Rarity) {
+      rec.rarity = modWikiRaw[rec.name].Rarity;
+    }
+  }
+
+  // Register new weapon, mod, arcane, and enemy artwork from imageSource/iconSource
+  const manifestPath = path.join(ROOT, 'images', 'manifest.json');
+  const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+  const manifestByLocal = new Map(manifest.assets.map((a) => [a.local, a]));
+  const extraImageSources = {};
+  const registerAsset = (local, wikiFile, owner) => {
+    if (!local || !wikiFile) return;
+    const url = wikiImageURL(wikiFile);
+    extraImageSources[local] = url;
+    const existing = manifestByLocal.get(local);
+    if (existing) {
+      existing.url = url;
+    } else {
+      const entry = {
+        file: wikiFile,
+        local,
+        owners: [owner],
+        url,
+        bytes: 0,
+        sourcePage: 'https://wiki.warframe.com/w/File:' + encodeURIComponent(wikiFile),
+        provider: 'Warframe Wiki',
+      };
+      manifest.assets.push(entry);
+      manifestByLocal.set(local, entry);
+    }
+  };
+
+  const catImagePrefix = {
+    weapons: 'images/weapons/weapon-',
+    mods: 'images/mods/mod-',
+    arcanes: 'images/mods/arcane-',
+    enemies: 'images/enemies/',
+  };
+  for (const [cat, prefix] of Object.entries(catImagePrefix)) {
+    for (const rec of candidate[cat]?.records || []) {
+      const imgFile = wikiFileFromSource(rec.imageSource);
+      if (imgFile && (!rec.image || rec.image === 'images/placeholder.svg')) {
+        const clean = sanitizeFilename(imgFile);
+        if (clean) {
+          rec.image = prefix + clean;
+          registerAsset(rec.image, imgFile, `${cat}/${rec.id}`);
+        }
+      }
+      if (cat === 'mods') {
+        const iconFile = wikiFileFromSource(rec.iconSource);
+        if (iconFile && !rec.icon) {
+          const clean = sanitizeFilename(iconFile);
+          if (clean) {
+            rec.icon = 'images/mods/icons/wiki/' + clean;
+            registerAsset(rec.icon, iconFile, `mods/${rec.id}/icon`);
+          }
+        }
+      }
+    }
+  }
+
   // Update snapshot dates on synced categories
   const syncedCats = ['weapons', 'mods', 'arcanes', 'enemies', 'factions', 'modular-parts', 'stances'];
   for (const cat of syncedCats) {
@@ -807,11 +894,9 @@ async function main() {
   // Build data/warframes.json (including Warframe Augments from mods.json)
   const warframes = buildWarframesCategory(rawPages, candidate.mods?.records || localDb.mods.records, today);
 
-  // Register Warframe ability icons in images/manifest.json and index.html image-sources
-  const manifestPath = path.join(ROOT, 'images', 'manifest.json');
-  const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
-  const existingLocals = new Set(manifest.assets.map((a) => a.local));
+  // Register Warframe ability icons and status icons in images/manifest.json and index.html image-sources
   const abilityIconMap = {
+    ...extraImageSources,
     'images/status/IconBind.png': wikiImageURL('IconBind(xWhite).png'),
     'images/status/IconMarrow.png': wikiImageURL('IconMarrow(xWhite).png'),
     'images/status/IconRend.png': wikiImageURL('IconRend(xWhite).png'),
@@ -820,23 +905,7 @@ async function main() {
     for (const ab of wf.abilities) {
       if (ab.icon && ab.iconSource) {
         abilityIconMap[ab.icon] = ab.iconSource;
-        const existing = manifest.assets.find((a) => a.local === ab.icon);
-        if (existing) {
-          existing.url = ab.iconSource;
-        } else {
-          existingLocals.add(ab.icon);
-          manifest.assets.push({
-            file: ab.iconFile || path.basename(ab.icon),
-            local: ab.icon,
-            owners: [`warframes/${wf.id}/abilities/${ab.id}`],
-            url: ab.iconSource,
-            bytes: 0,
-            sourcePage: ab.iconFile
-              ? 'https://wiki.warframe.com/w/File:' + encodeURIComponent(ab.iconFile)
-              : ab.wiki,
-            provider: 'Warframe Wiki',
-          });
-        }
+        registerAsset(ab.icon, ab.iconFile || path.basename(ab.icon), `warframes/${wf.id}/abilities/${ab.id}`);
       }
       delete ab.iconFile;
     }
