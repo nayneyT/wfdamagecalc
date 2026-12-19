@@ -4407,3 +4407,155 @@ details.faction-database-panel > summary.faction-database-toggle .badge {
   color: var(--muted);
   font-size: 11px;
 }
+
+/* Weapon Build Wizard controls & dialog */
+.wizard-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.wizard-preview-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 0;
+}
+.wizard-preview-banner[hidden] {
+  display: none;
+}
+.build-wizard-dialog {
+  width: min(980px, 94vw);
+  max-height: 88vh;
+  overflow: auto;
+}
+.wizard-dialog-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.wizard-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.wizard-tab {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line, rgba(255, 255, 255, 0.14));
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+}
+.wizard-tab[aria-selected='true'] {
+  border-color: var(--accent, #55d6b0);
+  background: rgba(85, 214, 176, 0.16);
+  color: #b7fae4;
+}
+.wizard-build-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 12px;
+}
+.wizard-build-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--line, rgba(255, 255, 255, 0.12));
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.025);
+}
+.wizard-build-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.wizard-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.wizard-metric {
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.03);
+}
+.wizard-metric small {
+  display: block;
+  font-size: 10.5px;
+  color: var(--muted);
+}
+.wizard-metric strong {
+  font-size: 13px;
+}
+.wizard-status-chips,
+.wizard-mod-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.wizard-status-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  background: rgba(167, 139, 232, 0.16);
+  border: 1px solid rgba(167, 139, 232, 0.35);
+}
+.wizard-status-chip img {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+}
+.wizard-mod-chip {
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 11px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.wizard-exilus-chip {
+  border-color: rgba(134, 181, 190, 0.45);
+  background: rgba(134, 181, 190, 0.14);
+  color: #bce4ec;
+}
+.wizard-arcane-chip {
+  border-color: rgba(244, 174, 120, 0.45);
+  background: rgba(244, 174, 120, 0.14);
+  color: #ffd3a8;
+}
+
+.wizard-shard-card {
+  border-color: rgba(167, 139, 232, 0.45);
+  background: rgba(167, 139, 232, 0.06);
+}
+.wizard-shard-chip {
+  border-color: rgba(167, 139, 232, 0.5);
+  background: rgba(167, 139, 232, 0.18);
+  color: #e2d8ff;
+}
+
+.wizard-options {
+  font-size: 12px;
+}
+.wizard-options summary {
+  cursor: pointer;
+  color: var(--muted);
+  font-weight: 600;
+}
+.wizard-options-grid {
+  display: grid;
+  gap: 5px;
+  margin-top: 8px;
+  padding-left: 4px;
+}

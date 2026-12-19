@@ -7705,6 +7705,608 @@ return module.exports;})();
     return { records: output, pageHashes };
   }
 
+  const WIZARD_BUILD_TYPES = [
+    { id: 'raw-damage', label: 'Raw Damage', desc: 'Prioritizes direct hit damage and raw weapon DPS.' },
+    {
+      id: 'crit-damage',
+      label: 'Critical Damage',
+      desc: 'Prioritizes critical scaling and crit-driven DPS, blending elemental/status mods when they boost output.',
+    },
+    {
+      id: 'status-damage',
+      label: 'Status Damage',
+      desc: 'Prioritizes damaging status DoTs (Slash, Heat, Toxin, Electricity, Gas, Blast) and combined enemy DPS.',
+    },
+    {
+      id: 'status-primer',
+      label: 'Status Primer',
+      desc: 'Prioritizes status chance, procs/sec, and distinct debuffs applied.',
+    },
+  ];
+  const WIZARD_OFFENSIVE_STATS = new Set([
+    'damage',
+    'critChance',
+    'critDamage',
+    'statusChance',
+    'statusDamage',
+    'statusDuration',
+    'multishot',
+    'fireRate',
+    'reload',
+    'magazine',
+    'weakCrit',
+    'weakDamage',
+    'headshot',
+    'flatCrit',
+    'comboCrit',
+    'comboStatus',
+    'conditionDamage',
+    'hunterMunitions',
+    'impactBleed',
+    'galvanizedAptitude',
+    'windUp',
+  ]);
+  function wizardModConditionalBlock(m, options = {}) {
+    const desc = String(m?.description || '');
+    if (!options.includeInvisible && /\bwhile invisible\b|\binvisible\b/i.test(desc)) return true;
+    if (!options.includeAiming && /\bwhen aiming\b|\bwhile aiming\b/i.test(desc)) return true;
+    if (
+      !options.includeMobility &&
+      /\bairborne\b|\baim glid|\bwall latch\b|\bwhen sliding\b|\bwhile sliding\b|\bslide attack\b/i.test(
+        desc,
+      )
+    )
+      return true;
+    if (
+      !options.includeWeakpoint &&
+      (m.handler === 'acuity' ||
+        /\bon headshot\b|\bon weak point\b|\bweak point hit\b|\bweak point kill\b/i.test(desc))
+    )
+      return true;
+    return false;
+  }
+  function wizardCandidateMods(db, w, baseDamage, options = {}) {
+    const includeBanes = !!options.includeFactionBanes,
+      raw = records(db, 'mods').filter((m) => {
+        if (!compatible(m, w)) return false;
+        if (/^Flawed /i.test(m.name)) return false;
+        if (wizardModConditionalBlock(m, options)) return false;
+        const effs = arr(m.rankEffects?.[m.maxRank] || m.effects);
+        if (!effs.length) return false;
+        if (!includeBanes && effs.some((e) => e.stat?.startsWith('faction:'))) return false;
+        const hasUseful = effs.some(
+          (e) =>
+            e.value > 0 &&
+            (WIZARD_OFFENSIVE_STATS.has(e.stat) ||
+              (e.stat?.startsWith('element:') &&
+                (!PHYSICAL.includes(e.stat.slice(8)) || (baseDamage?.[e.stat.slice(8)] || 0) > 0))),
+        );
+        return hasUseful;
+      });
+    // Group by primary stat bucket and keep top candidates so optimization stays fast (<300ms)
+    const buckets = new Map();
+    const addBucket = (key, mod, score) => {
+      if (!buckets.has(key)) buckets.set(key, []);
+      buckets.get(key).push({ mod, score });
+    };
+    for (const m of raw) {
+      const effs = arr(m.rankEffects?.[m.maxRank] || m.effects);
+      for (const e of effs) {
+        if (!(e.value > 0)) continue;
+        if (e.stat?.startsWith('element:')) {
+          const el = e.stat.slice(8);
+          const hasStatus = effs.some((x) => x.stat === 'statusChance' && x.value > 0);
+          addBucket('el:' + el + (hasStatus ? ':sc' : ''), m, e.value);
+        } else if (WIZARD_OFFENSIVE_STATS.has(e.stat)) {
+          const stacks = e.conditional ? modStackCap(m) : 1;
+          addBucket('st:' + e.stat, m, e.value * stacks);
+        }
+      }
+    }
+    const chosen = new Map();
+    for (const [key, list] of buckets) {
+      list.sort((a, b) => b.score - a.score);
+      const limit = key.startsWith('el:') ? 3 : 4;
+      for (const item of list.slice(0, limit)) chosen.set(item.mod.id, item.mod);
+    }
+    return [...chosen.values()];
+  }
+  function wizardModsConflict(a, b) {
+    if (!a || !b) return false;
+    if (a.id === b.id) return true;
+    return !!(a.incompatible?.includes(b.id) || b.incompatible?.includes(a.id));
+  }
+  function wizardMakeSlot(m, polarity = '') {
+    const cap = modStackCap(m),
+      hasCond = arr(m.rankEffects?.[m.maxRank] || m.effects).some((e) => e.conditional) ||
+        m.name === 'Galvanized Aptitude';
+    return {
+      id: m.id,
+      rank: m.maxRank ?? 0,
+      polarity,
+      stacks: hasCond ? cap : 0,
+      uptime: 100,
+    };
+  }
+  function wizardScoreResult(typeId, wRes, eRes) {
+    const burst = wRes.burstDps || 0,
+      sustain = wRes.sustainedDps ?? burst,
+      baseDps = burst * 0.65 + sustain * 0.35;
+    if (typeId === 'raw-damage') {
+      return baseDps + (eRes?.layers?.health?.dps || 0) * 0.15;
+    }
+    if (typeId === 'crit-damage') {
+      const critFactor = 1 + Math.max(0, wRes.cc) * Math.max(0, wRes.cd - 1) * 0.35;
+      return baseDps * critFactor + (eRes?.combined || 0) * 0.25;
+    }
+    if (typeId === 'status-damage') {
+      const statusDps = eRes?.statusDps || 0,
+        combined = eRes?.combined || baseDps;
+      return statusDps * 3.0 + combined * 0.55 + (wRes.sc || 0) * baseDps * 0.12;
+    }
+    // status-primer
+    const procsPerSec = (wRes.sc || 0) * (wRes.ms || 1) * (wRes.rate || 1),
+      totalDmg = wRes.total || 1,
+      distinct = Object.entries(wRes.damage || {}).filter(
+        ([t, v]) => STATUS_EFFECT_TYPES.includes(t) && v / totalDmg >= 0.04,
+      ).length +
+        new Set(
+          arr(wRes.forcedProcs)
+            .map((p) => PROCS[p] || p)
+            .filter((t) => STATUS_EFFECT_TYPES.includes(t) && !(wRes.damage?.[t] > 0)),
+        ).size;
+    return procsPerSec * (1 + 0.45 * distinct) + (wRes.sc || 0) * 12 + distinct * 4;
+  }
+  function wizardDescribeElements(wRes) {
+    const total = wRes.total || 0;
+    if (!total) return 'Physical';
+    const order = [
+      'viral',
+      'corrosive',
+      'blast',
+      'gas',
+      'magnetic',
+      'radiation',
+      'bind',
+      'marrow',
+      'rend',
+      'heat',
+      'cold',
+      'electricity',
+      'toxin',
+      'tau',
+      'void',
+    ];
+    const active = order
+      .filter((t) => (wRes.damage?.[t] || 0) / total >= 0.05)
+      .sort((a, b) => (wRes.damage[b] || 0) - (wRes.damage[a] || 0))
+      .map((t) => t[0].toUpperCase() + t.slice(1));
+    if (active.length) return active.slice(0, 3).join(' + ');
+    const topPhys = PHYSICAL.filter((t) => (wRes.damage?.[t] || 0) > 0)
+      .sort((a, b) => (wRes.damage[b] || 0) - (wRes.damage[a] || 0))
+      .map((t) => t[0].toUpperCase() + t.slice(1));
+    return topPhys[0] ? topPhys[0] + ' (Physical)' : 'Physical';
+  }
+  function analyzeWeaponBuilds(db, inputState, options = {}) {
+    const baseState = clone(inputState);
+    baseState.slots = Array.from({ length: 8 }, (_, i) => ({
+      id: '',
+      rank: 0,
+      polarity: baseState.slots?.[i]?.polarity || '',
+      stacks: 0,
+      uptime: 100,
+    }));
+    const { w } = configureWeapon(db, baseState),
+      attack = w.attacks.find((a) => a.id === baseState.attackId) || w.attacks[0],
+      components = [attack, ...w.attacks.filter((p) => p.componentOf === attack.id)],
+      baseDamage = components.reduce((acc, part) => {
+        for (const [t, v] of Object.entries(part.damage || {})) acc[t] = (acc[t] || 0) + v;
+        return acc;
+      }, {}),
+      enemy =
+        get(db, 'enemies', baseState.enemyId) ||
+        records(db, 'enemies').find((e) => e.name === 'Lancer') ||
+        records(db, 'enemies')[0],
+      candidates = wizardCandidateMods(db, w, baseDamage, options);
+
+    const dominantPhys = PHYSICAL.filter((t) => (baseDamage[t] || 0) > 0).sort(
+      (a, b) => (baseDamage[b] || 0) - (baseDamage[a] || 0),
+    )[0];
+    const templates = [
+      { id: 'best', label: 'Best Overall', elements: [] },
+      { id: 'viral-heat', label: 'Viral + Heat', elements: ['cold', 'toxin', 'heat'] },
+      { id: 'corrosive-heat', label: 'Corrosive + Heat', elements: ['electricity', 'toxin', 'heat'] },
+      { id: 'corrosive-cold', label: 'Corrosive + Cold', elements: ['electricity', 'toxin', 'cold'] },
+      { id: 'blast-toxin', label: 'Blast + Toxin', elements: ['heat', 'cold', 'toxin'] },
+      { id: 'gas-electricity', label: 'Gas + Electricity', elements: ['heat', 'toxin', 'electricity'] },
+    ];
+    if (dominantPhys) {
+      const comboName = TAU_RECIPES[dominantPhys];
+      templates.push({
+        id: 'tau-' + comboName,
+        label: comboName[0].toUpperCase() + comboName.slice(1) + ' (Tau + ' + dominantPhys[0].toUpperCase() + dominantPhys.slice(1) + ')',
+        elements: ['tau', dominantPhys],
+      });
+    }
+
+    const pickSeedMod = (el, typeId, picked) => {
+      const preferStatus = typeId === 'status-damage' || typeId === 'status-primer';
+      const matching = candidates.filter((m) => {
+        if (picked.some((p) => wizardModsConflict(p, m))) return false;
+        const effs = arr(m.rankEffects?.[m.maxRank] || m.effects);
+        return effs.some((e) => e.stat === 'element:' + el && e.value > 0);
+      });
+      if (!matching.length) return null;
+      matching.sort((a, b) => {
+        const ea = arr(a.rankEffects?.[a.maxRank] || a.effects),
+          eb = arr(b.rankEffects?.[b.maxRank] || b.effects),
+          sa = ea.some((e) => e.stat === 'statusChance' && e.value > 0) ? 1 : 0,
+          sb = eb.some((e) => e.stat === 'statusChance' && e.value > 0) ? 1 : 0,
+          va = ea.find((e) => e.stat === 'element:' + el)?.value || 0,
+          vb = eb.find((e) => e.stat === 'element:' + el)?.value || 0;
+        if (preferStatus && sa !== sb) return sb - sa;
+        return vb - va;
+      });
+      return matching[0];
+    };
+
+    const evalMods = (modList, typeId, exilusMod = null, weaponArcanes = [], shardList = null) => {
+      const st = clone(baseState);
+      for (let i = 0; i < 8; i++) {
+        st.slots[i] = modList[i]
+          ? wizardMakeSlot(modList[i], baseState.slots[i]?.polarity || '')
+          : { id: '', rank: 0, polarity: baseState.slots[i]?.polarity || '', stacks: 0, uptime: 100 };
+      }
+      if (hasExilus(w)) {
+        st.exilus = exilusMod
+          ? wizardMakeSlot(exilusMod, baseState.exilus?.polarity || '')
+          : { id: '', rank: 0, polarity: baseState.exilus?.polarity || '', stacks: 0, uptime: 100 };
+      }
+      for (let slotIdx = 0; slotIdx < (twoWeaponArcanes(w) ? 2 : 1); slotIdx++) {
+        const arc = weaponArcanes[slotIdx];
+        st.arcanes[slotIdx] = arc
+          ? { id: arc.id, rank: arc.maxRank ?? 5, stacks: arcaneStackCap(arc), uptime: 100 }
+          : { id: '', rank: 5, stacks: 0, uptime: 100 };
+      }
+      if (Array.isArray(shardList)) {
+        st.shards = Array.from({ length: 5 }, (_, i) => {
+          const sh = shardList[i];
+          return sh
+            ? { id: sh.id, tauforged: true, stacks: sh.tauMaxStacks ?? sh.maxStacks ?? 1 }
+            : { id: '', tauforged: false, stacks: 0 };
+        });
+      }
+      const wRes = calculateWeapon(db, st),
+        eRes = enemy ? calculateEnemy(db, st, wRes, enemy) : null;
+      return { score: wizardScoreResult(typeId, wRes, eRes), wRes, eRes, state: st };
+    };
+    const shardCandidates = records(db, 'archon-shards').filter(
+      (sh) =>
+        arr(sh.effects).length > 0 &&
+        (!sh.weaponCategories?.length || sh.weaponCategories.includes(w.category)),
+    );
+    const exilusCandidates = hasExilus(w)
+      ? records(db, 'mods').filter((m) => {
+          if (!compatible(m, w) || !m.isExilus || /^Flawed /i.test(m.name)) return false;
+          if (wizardModConditionalBlock(m, options)) return false;
+          const effs = arr(m.rankEffects?.[m.maxRank] || m.effects);
+          return effs.some((e) => e.value > 0);
+        })
+      : [];
+    const arcaneCandidatesForSlot = (slotIdx) =>
+      records(db, 'arcanes').filter((a) => {
+        if (!arcaneCompatible(a, w, slotIdx)) return false;
+        const effs = arr(a.rankEffects?.[a.maxRank] || a.effects);
+        return effs.length > 0;
+      });
+    const weaponArcaneSlots = twoWeaponArcanes(w) ? [0, 1] : [0];
+    const arcanePools = weaponArcaneSlots.map((slotIdx) => arcaneCandidatesForSlot(slotIdx));
+
+    const resultsByType = {};
+    const rules = ruleOf(db);
+    for (const bt of WIZARD_BUILD_TYPES) {
+      const seen = new Set(),
+        builds = [];
+      const typeCandidates =
+        bt.id === 'status-primer'
+          ? candidates.filter((m) => m.handler !== 'acuity')
+          : candidates;
+
+      for (const tpl of templates) {
+        const picked = [];
+        let seedOk = true;
+        for (const el of tpl.elements) {
+          const seed = pickSeedMod(el, bt.id, picked);
+          if (!seed) {
+            seedOk = false;
+            break;
+          }
+          picked.push(seed);
+        }
+        if (!seedOk) continue;
+
+        const seedCount = picked.length;
+        // Greedy fill remaining slots up to 8
+        while (picked.length < 8) {
+          let bestMod = null,
+            bestScore = -Infinity;
+          for (const cand of typeCandidates) {
+            if (picked.some((p) => wizardModsConflict(p, cand))) continue;
+            // For seeded elemental templates, avoid adding extra stray primary elements that break the recipe
+            if (seedCount > 0) {
+              const effs = arr(cand.rankEffects?.[cand.maxRank] || cand.effects);
+              const addsUnwantedPrimary = effs.some(
+                (e) =>
+                  e.stat?.startsWith('element:') &&
+                  PRIMARY.includes(e.stat.slice(8)) &&
+                  !tpl.elements.includes(e.stat.slice(8)),
+              );
+              if (addsUnwantedPrimary) continue;
+            }
+            const trial = evalMods([...picked, cand], bt.id);
+            if (trial.score > bestScore) {
+              bestScore = trial.score;
+              bestMod = cand;
+            }
+          }
+          if (!bestMod) break;
+          picked.push(bestMod);
+        }
+
+        const key = picked
+          .map((m) => m.id)
+          .slice()
+          .sort()
+          .join('|');
+        if (seen.has(key)) continue;
+        seen.add(key);
+
+        // Pick best compatible Weapon Arcane(s) for this build type
+        const pickedArcanes = [];
+        for (let slotIdx = 0; slotIdx < weaponArcaneSlots.length; slotIdx++) {
+          let bestArc = null,
+            bestArcScore = evalMods(picked, bt.id, null, pickedArcanes).score;
+          for (const arc of arcanePools[slotIdx]) {
+            if (pickedArcanes.some((a) => a && a.id === arc.id)) continue;
+            const trial = evalMods(picked, bt.id, null, [...pickedArcanes, arc]);
+            if (trial.score > bestArcScore + 1e-6) {
+              bestArcScore = trial.score;
+              bestArc = arc;
+            }
+          }
+          pickedArcanes.push(bestArc);
+        }
+
+        // Pick best compatible Exilus mod (if weapon has an Exilus slot)
+        let pickedExilus = null;
+        if (exilusCandidates.length) {
+          let bestExScore = evalMods(picked, bt.id, null, pickedArcanes).score,
+            bestExPriority = -1;
+          const exPriority = (m) => {
+            const effs = arr(m.rankEffects?.[m.maxRank] || m.effects);
+            if (effs.some((e) => ['fireRate', 'reload', 'multishot', 'damage', 'critChance', 'statusChance'].includes(e.stat)))
+              return 4;
+            if (effs.some((e) => e.stat === 'projectileSpeed')) return 3;
+            if (effs.some((e) => e.stat === 'recoil')) return 2;
+            if (effs.some((e) => e.stat === 'ammo')) return 1;
+            return 0;
+          };
+          for (const ex of exilusCandidates) {
+            if (picked.some((p) => wizardModsConflict(p, ex))) continue;
+            const trial = evalMods(picked, bt.id, ex, pickedArcanes),
+              prio = exPriority(ex);
+            if (
+              trial.score > bestExScore + 1e-6 ||
+              (Math.abs(trial.score - bestExScore) <= 1e-6 && prio > bestExPriority)
+            ) {
+              bestExScore = trial.score;
+              bestExPriority = prio;
+              pickedExilus = ex;
+            }
+          }
+        }
+
+        const finalEval = evalMods(picked, bt.id, pickedExilus, pickedArcanes),
+          wRes = finalEval.wRes,
+          eRes = finalEval.eRes,
+          totalDmg = wRes.total || 1,
+          procsPerSecond = (wRes.sc || 0) * (wRes.ms || 1) * (wRes.rate || 1),
+          statusesApplied = [
+            ...new Set([
+              ...Object.entries(wRes.damage || {})
+                .filter(([t, v]) => STATUS_EFFECT_TYPES.includes(t) && v / totalDmg >= 0.03)
+                .sort((a, b) => b[1] - a[1])
+                .map(([t]) => t),
+              ...arr(wRes.forcedProcs)
+                .map((p) => PROCS[p] || p)
+                .filter((t) => STATUS_EFFECT_TYPES.includes(t)),
+            ]),
+          ].map((type) => ({
+            type,
+            weight: (wRes.damage?.[type] || 0) / totalDmg,
+            icon: statusIconPath(rules, type),
+          }));
+
+        builds.push({
+          id: bt.id + '-' + tpl.id,
+          typeId: bt.id,
+          templateLabel: tpl.label,
+          elementsLabel: wizardDescribeElements(wRes),
+          score: finalEval.score,
+          expectedHit: wRes.expected || 0,
+          burstDps: wRes.burstDps || 0,
+          sustainedDps: wRes.sustainedDps ?? wRes.burstDps ?? 0,
+          statusDps: eRes?.statusDps || 0,
+          combinedDps: eRes?.combined || wRes.burstDps || 0,
+          critChance: wRes.cc || 0,
+          critMultiplier: wRes.cd || 1,
+          statusChance: wRes.sc || 0,
+          procsPerSecond,
+          statusesApplied,
+          forma: wRes.build?.resources?.forma || 0,
+          exilus: pickedExilus
+            ? (() => {
+                const slot = wizardMakeSlot(pickedExilus);
+                return {
+                  id: pickedExilus.id,
+                  name: pickedExilus.name,
+                  rank: slot.rank,
+                  stacks: slot.stacks,
+                  uptime: slot.uptime,
+                };
+              })()
+            : null,
+          arcanes: pickedArcanes
+            .filter(Boolean)
+            .map((a) => ({
+              id: a.id,
+              name: a.name,
+              rank: a.maxRank ?? 5,
+              stacks: arcaneStackCap(a),
+              uptime: 100,
+            })),
+          mods: picked.map((m) => {
+            const slot = wizardMakeSlot(m);
+            return {
+              id: m.id,
+              name: m.name,
+              rank: slot.rank,
+              stacks: slot.stacks,
+              uptime: slot.uptime,
+            };
+          }),
+        });
+      }
+
+      builds.sort((a, b) => b.score - a.score);
+      // Keep top 4 distinct elemental strategies per build type (plus optional + Archon Shards card)
+      const distinctBuilds = [],
+        seenElem = new Set(),
+        usedIds = new Set();
+      for (const b of builds) {
+        if (seenElem.has(b.elementsLabel)) continue;
+        seenElem.add(b.elementsLabel);
+        usedIds.add(b.id);
+        distinctBuilds.push(b);
+        if (distinctBuilds.length >= 4) break;
+      }
+      if (distinctBuilds.length < 4) {
+        for (const b of builds) {
+          if (usedIds.has(b.id)) continue;
+          usedIds.add(b.id);
+          distinctBuilds.push(b);
+          if (distinctBuilds.length >= 4) break;
+        }
+      }
+
+      if (options.includeArchonShards && distinctBuilds.length && shardCandidates.length) {
+        const topBuild = distinctBuilds[0],
+          topMods = topBuild.mods.map((m) => get(db, 'mods', m.id)).filter(Boolean),
+          topExilus = topBuild.exilus ? get(db, 'mods', topBuild.exilus.id) : null,
+          topArcanes = arr(topBuild.arcanes).map((a) => get(db, 'arcanes', a.id)).filter(Boolean),
+          pickedShards = [];
+        const baseNoShards = evalMods(topMods, bt.id, topExilus, topArcanes, []),
+          hasCorrosive = (baseNoShards.wRes.damage?.corrosive || 0) > 0,
+          hasToxin = (baseNoShards.wRes.damage?.toxin || 0) > 0;
+        let currentScore = baseNoShards.score;
+
+        for (let slotIdx = 0; slotIdx < 5; slotIdx++) {
+          let bestShard = null,
+            bestShardScore = currentScore;
+          for (const sh of shardCandidates) {
+            if (sh.id === 'archon-emerald-toxin-status-damage' && !hasToxin) continue;
+            if (
+              sh.id === 'archon-emerald-corrosive-status-stack-limit' &&
+              (!hasCorrosive || pickedShards.filter((x) => x.id === sh.id).length >= 2)
+            )
+              continue;
+            const trial = evalMods(topMods, bt.id, topExilus, topArcanes, [...pickedShards, sh]);
+            // Reward up to 2 Emerald Corrosive cap shards on corrosive builds (enables 14-stack full strip)
+            const corBonus =
+              sh.id === 'archon-emerald-corrosive-status-stack-limit' && hasCorrosive
+                ? Math.max(1, currentScore * 0.04)
+                : 0;
+            if (trial.score + corBonus > bestShardScore + 1e-6) {
+              bestShardScore = trial.score + corBonus;
+              bestShard = sh;
+            }
+          }
+          if (!bestShard) break;
+          pickedShards.push(bestShard);
+          currentScore = bestShardScore;
+        }
+
+        if (pickedShards.length) {
+          const shardEval = evalMods(topMods, bt.id, topExilus, topArcanes, pickedShards),
+            sw = shardEval.wRes,
+            se = shardEval.eRes,
+            sTotal = sw.total || 1,
+            sProcs = (sw.sc || 0) * (sw.ms || 1) * (sw.rate || 1),
+            sStatuses = [
+              ...new Set([
+                ...Object.entries(sw.damage || {})
+                  .filter(([t, v]) => STATUS_EFFECT_TYPES.includes(t) && v / sTotal >= 0.03)
+                  .sort((a, b) => b[1] - a[1])
+                  .map(([t]) => t),
+                ...arr(sw.forcedProcs)
+                  .map((p) => PROCS[p] || p)
+                  .filter((t) => STATUS_EFFECT_TYPES.includes(t)),
+              ]),
+            ].map((type) => ({
+              type,
+              weight: (sw.damage?.[type] || 0) / sTotal,
+              icon: statusIconPath(rules, type),
+            }));
+          distinctBuilds.unshift({
+            ...clone(topBuild),
+            id: bt.id + '-archon-shards',
+            isShardBuild: true,
+            templateLabel: 'With Archon Shards',
+            elementsLabel: wizardDescribeElements(sw),
+            score: shardEval.score,
+            expectedHit: sw.expected || 0,
+            burstDps: sw.burstDps || 0,
+            sustainedDps: sw.sustainedDps ?? sw.burstDps ?? 0,
+            statusDps: se?.statusDps || 0,
+            combinedDps: se?.combined || sw.burstDps || 0,
+            critChance: sw.cc || 0,
+            critMultiplier: sw.cd || 1,
+            statusChance: sw.sc || 0,
+            procsPerSecond: sProcs,
+            statusesApplied: sStatuses,
+            shards: pickedShards.map((sh) => ({
+              id: sh.id,
+              name: sh.name,
+              color: sh.color,
+              tauforged: true,
+              stacks: sh.tauMaxStacks ?? sh.maxStacks ?? 1,
+            })),
+          });
+        }
+      }
+      resultsByType[bt.id] = distinctBuilds;
+    }
+
+    return {
+      weaponId: w.id,
+      weaponName: w.name,
+      attackId: attack.id,
+      attackName: attack.name,
+      incarnonEnabled: !!baseState.incarnonEnabled,
+      analyzedAt: new Date().toISOString(),
+      enemyName: enemy?.name || 'Enemy',
+      options: {
+        includeFactionBanes: !!options.includeFactionBanes,
+        includeInvisible: !!options.includeInvisible,
+        includeAiming: !!options.includeAiming,
+        includeMobility: !!options.includeMobility,
+        includeWeakpoint: !!options.includeWeakpoint,
+        includeArchonShards: !!options.includeArchonShards,
+      },
+      builds: resultsByType,
+    };
+  }
+
   // Public diagnostic interface; this is a classic browser script, not a module.
   const API = {
     mergeOnlineCatalogue,
@@ -7726,6 +8328,7 @@ return module.exports;})();
     rivenQualityClass,
     weaponBaseAnalysis,
     analyzeWeaponAttack,
+    analyzeWeaponBuilds,
     rivenWeaponForDraft,
     rivenTraitGrade,
     compatibleSplices,
@@ -9972,9 +10575,402 @@ return module.exports;})();
         renderArsenalUI();
       };
   }
+  const WIZARD_STORAGE_KEY = 'void-arsenal-build-wizard-v1';
+  let wizardPreview = null,
+    wizardActiveTab = 'raw-damage';
+  function wizardKey(s = state) {
+    return [s?.weaponId || '', s?.attackId || '', s?.incarnonEnabled ? 'incarnon' : 'base'].join(
+      '::',
+    );
+  }
+  function loadWizardCache() {
+    try {
+      return JSON.parse(localStorage.getItem(WIZARD_STORAGE_KEY) || '{}') || {};
+    } catch {
+      return {};
+    }
+  }
+  function getSavedWizardAnalysis(s = state) {
+    const cache = loadWizardCache();
+    return cache[wizardKey(s)] || null;
+  }
+  function saveWizardAnalysis(analysis, s = state) {
+    try {
+      const cache = loadWizardCache();
+      cache[wizardKey(s)] = analysis;
+      localStorage.setItem(WIZARD_STORAGE_KEY, JSON.stringify(cache));
+    } catch (error) {
+      reportOptionalFailure('Unable to cache build wizard analysis', error);
+    }
+  }
+  function renderWizardControls() {
+    const analyseBtn = $('wizard-analyse-btn'),
+      suggestedBtn = $('wizard-suggested-btn'),
+      reanalyseBtn = $('wizard-reanalyse-btn'),
+      banner = $('wizard-preview-banner'),
+      bannerText = $('wizard-preview-text');
+    if (!analyseBtn || !suggestedBtn) return;
+    const savedAnalysis = getSavedWizardAnalysis(state);
+    analyseBtn.hidden = !!savedAnalysis;
+    suggestedBtn.hidden = !savedAnalysis;
+    if (reanalyseBtn) reanalyseBtn.hidden = !savedAnalysis;
+    if (banner && bannerText) {
+      const showing =
+        !!wizardPreview &&
+        wizardPreview.weaponId === state.weaponId &&
+        wizardPreview.attackId === state.attackId;
+      banner.hidden = !showing;
+      if (showing)
+        bannerText.textContent =
+          'Previewing suggested build: ' +
+          wizardPreview.label +
+          ' (your custom build is preserved until you save).';
+    }
+  }
+  function applyWizardBuild(build, typeLabel) {
+    if (!build || !arr(build.mods).length) return;
+    if (
+      !wizardPreview ||
+      wizardPreview.weaponId !== state.weaponId ||
+      wizardPreview.attackId !== state.attackId
+    ) {
+      wizardPreview = {
+        weaponId: state.weaponId,
+        attackId: state.attackId,
+        label: typeLabel + ' · ' + build.elementsLabel + (build.isShardBuild ? ' (+ Shards)' : ''),
+        slots: clone(state.slots),
+        exilus: clone(state.exilus),
+        weaponArcanes: [clone(state.arcanes[0]), clone(state.arcanes[1])],
+        shards: clone(state.shards),
+      };
+    } else {
+      wizardPreview.label =
+        typeLabel + ' · ' + build.elementsLabel + (build.isShardBuild ? ' (+ Shards)' : '');
+    }
+    state.slots = Array.from({ length: 8 }, (_, i) => {
+      const item = build.mods[i],
+        polarity = state.slots?.[i]?.polarity || '';
+      if (!item) return { id: '', rank: 0, polarity, stacks: 0, uptime: 100 };
+      return {
+        id: item.id,
+        rank: item.rank ?? 0,
+        polarity,
+        stacks: item.stacks ?? 0,
+        uptime: item.uptime ?? 100,
+      };
+    });
+    const w = chosenWeapon();
+    if (hasExilus(w)) {
+      const pol = state.exilus?.polarity || '';
+      state.exilus = build.exilus
+        ? {
+            id: build.exilus.id,
+            rank: build.exilus.rank ?? 0,
+            polarity: pol,
+            stacks: build.exilus.stacks ?? 0,
+            uptime: build.exilus.uptime ?? 100,
+          }
+        : { id: '', rank: 0, polarity: pol, stacks: 0, uptime: 100 };
+    }
+    const maxWeaponArcanes = twoWeaponArcanes(w) ? 2 : 1;
+    for (let i = 0; i < maxWeaponArcanes; i++) {
+      const arc = arr(build.arcanes)[i];
+      state.arcanes[i] = arc
+        ? { id: arc.id, rank: arc.rank ?? 5, stacks: arc.stacks ?? 0, uptime: arc.uptime ?? 100 }
+        : { id: '', rank: 5, stacks: 0, uptime: 100 };
+    }
+    if (build.isShardBuild && arr(build.shards).length) {
+      state.shards = Array.from({ length: 5 }, (_, i) => {
+        const sh = build.shards[i];
+        return sh
+          ? { id: sh.id, tauforged: !!sh.tauforged, stacks: sh.stacks ?? 0 }
+          : { id: '', tauforged: false, stacks: 0 };
+      });
+    }
+    $('build-wizard-dialog')?.close();
+    renderMods();
+    renderArcanes();
+    renderArchonShards();
+    renderWizardControls();
+    schedule();
+    notify(
+      'Previewing ' +
+        wizardPreview.label +
+        '. Click "Revert to custom build" to restore your original mods, exilus, arcanes, and shards, or Save build to overwrite.',
+    );
+  }
+  function revertWizardPreview() {
+    if (!wizardPreview || wizardPreview.weaponId !== state.weaponId) return;
+    state.slots = clone(wizardPreview.slots);
+    if (wizardPreview.exilus) state.exilus = clone(wizardPreview.exilus);
+    if (Array.isArray(wizardPreview.weaponArcanes)) {
+      if (wizardPreview.weaponArcanes[0]) state.arcanes[0] = clone(wizardPreview.weaponArcanes[0]);
+      if (wizardPreview.weaponArcanes[1]) state.arcanes[1] = clone(wizardPreview.weaponArcanes[1]);
+    }
+    if (Array.isArray(wizardPreview.shards)) state.shards = clone(wizardPreview.shards);
+    wizardPreview = null;
+    renderMods();
+    renderArcanes();
+    renderArchonShards();
+    renderWizardControls();
+    schedule();
+    notify('Reverted to your custom build.');
+  }
+  function renderBuildWizardDialog(analysis, tabId) {
+    if (!analysis) return;
+    const tabsEl = $('build-wizard-tabs'),
+      contentEl = $('build-wizard-content'),
+      titleEl = $('build-wizard-title'),
+      metaEl = $('build-wizard-meta'),
+      descEl = $('build-wizard-type-desc');
+    if (!tabsEl || !contentEl) return;
+    wizardActiveTab =
+      WIZARD_BUILD_TYPES.some((t) => t.id === tabId) ? tabId : WIZARD_BUILD_TYPES[0].id;
+    titleEl.textContent = 'Suggested Builds · ' + analysis.weaponName;
+    metaEl.textContent =
+      analysis.attackName +
+      (analysis.incarnonEnabled ? ' (Incarnon)' : '') +
+      ' · vs ' +
+      (analysis.enemyName || 'Enemy') +
+      ' · Saved ' +
+      new Date(analysis.analyzedAt).toLocaleString();
+    const activeType = WIZARD_BUILD_TYPES.find((t) => t.id === wizardActiveTab);
+    if (descEl) descEl.textContent = activeType?.desc || '';
+    tabsEl.innerHTML = WIZARD_BUILD_TYPES.map((t) => {
+      const count = arr(analysis.builds?.[t.id]).length;
+      return (
+        '<button type="button" class="wizard-tab" role="tab" data-wizard-tab="' +
+        escape(t.id) +
+        '" aria-selected="' +
+        (t.id === wizardActiveTab ? 'true' : 'false') +
+        '">' +
+        escape(t.label) +
+        ' (' +
+        count +
+        ')</button>'
+      );
+    }).join('');
+    tabsEl.querySelectorAll('[data-wizard-tab]').forEach((btn) => {
+      btn.onclick = () => renderBuildWizardDialog(analysis, btn.dataset.wizardTab);
+    });
+    const list = arr(analysis.builds?.[wizardActiveTab]);
+    if (!list.length) {
+      contentEl.innerHTML = '<p class="hint">No builds found for this category.</p>';
+      return;
+    }
+    contentEl.innerHTML = list
+      .map((b, idx) => {
+        const isPrimer = wizardActiveTab === 'status-primer',
+          metricsHTML = isPrimer
+            ? '<div class="wizard-metric"><small>Status Chance</small><strong>' +
+              pct(b.statusChance) +
+              '</strong></div>' +
+              '<div class="wizard-metric"><small>Procs / sec</small><strong>' +
+              fmt(b.procsPerSecond, 1) +
+              '</strong></div>' +
+              '<div class="wizard-metric"><small>Statuses Applied</small><strong>' +
+              arr(b.statusesApplied).length +
+              ' types</strong></div>' +
+              '<div class="wizard-metric"><small>Burst DPS</small><strong>' +
+              fmt(b.burstDps, 0) +
+              '</strong></div>'
+            : '<div class="wizard-metric"><small>Burst DPS</small><strong>' +
+              fmt(b.burstDps, 0) +
+              '</strong></div>' +
+              '<div class="wizard-metric"><small>Sustained DPS</small><strong>' +
+              fmt(b.sustainedDps, 0) +
+              '</strong></div>' +
+              '<div class="wizard-metric"><small>' +
+              (wizardActiveTab === 'status-damage' ? 'Status DoT DPS' : 'Expected Hit') +
+              '</small><strong>' +
+              fmt(wizardActiveTab === 'status-damage' ? b.statusDps : b.expectedHit, 0) +
+              '</strong></div>' +
+              '<div class="wizard-metric"><small>Crit / Status</small><strong>' +
+              pct(b.critChance) +
+              ' (' +
+              fmt(b.critMultiplier, 1) +
+              '×) · ' +
+              pct(b.statusChance) +
+              '</strong></div>';
+        const statusChips = arr(b.statusesApplied).length
+          ? '<div class="wizard-status-chips">' +
+            b.statusesApplied
+              .map(
+                (st) =>
+                  '<span class="wizard-status-chip">' +
+                  (st.icon
+                    ? '<img src="' +
+                      escape(assetURL(st.icon)) +
+                      '" alt="" onerror="this.hidden=true" />'
+                    : '') +
+                  escape(st.type[0].toUpperCase() + st.type.slice(1)) +
+                  '</span>',
+              )
+              .join('') +
+            '</div>'
+          : '';
+        const modChips =
+          '<div class="wizard-mod-chips">' +
+          arr(b.mods)
+            .map((m) => '<span class="wizard-mod-chip">' + escape(m.name) + '</span>')
+            .join('') +
+          (b.exilus
+            ? '<span class="wizard-mod-chip wizard-exilus-chip">Exilus: ' +
+              escape(b.exilus.name) +
+              '</span>'
+            : '') +
+          arr(b.arcanes)
+            .map(
+              (a) =>
+                '<span class="wizard-mod-chip wizard-arcane-chip">Arcane: ' +
+                escape(a.name) +
+                '</span>',
+            )
+            .join('') +
+          '</div>';
+        const shardCounts = new Map();
+        for (const sh of arr(b.shards)) {
+          const label = (sh.tauforged ? 'Tauforged ' : '') + sh.name.replace(/ Archon Shard/i, '');
+          shardCounts.set(label, (shardCounts.get(label) || 0) + 1);
+        }
+        const shardChips = shardCounts.size
+          ? '<div class="wizard-mod-chips">' +
+            [...shardCounts.entries()]
+              .map(
+                ([label, count]) =>
+                  '<span class="wizard-mod-chip wizard-shard-chip">' +
+                  count +
+                  '× ' +
+                  escape(label) +
+                  '</span>',
+              )
+              .join('') +
+            '</div>'
+          : '';
+        return (
+          '<article class="wizard-build-card' +
+          (b.isShardBuild ? ' wizard-shard-card' : '') +
+          '">' +
+          '<div class="wizard-build-head">' +
+          '<div><strong>' +
+          escape(b.elementsLabel) +
+          '</strong> <small class="hint">· ' +
+          escape(b.templateLabel) +
+          '</small></div>' +
+          '<span class="badge">' +
+          (b.isShardBuild ? 'ARCHON SHARDS' : b.forma ? '~' + b.forma + ' Forma' : '0 Forma') +
+          '</span>' +
+          '</div>' +
+          '<div class="wizard-metrics">' +
+          metricsHTML +
+          '</div>' +
+          statusChips +
+          modChips +
+          shardChips +
+          '<button type="button" class="primary" data-wizard-apply="' +
+          idx +
+          '">Apply build</button>' +
+          '</article>'
+        );
+      })
+      .join('');
+    contentEl.querySelectorAll('[data-wizard-apply]').forEach((btn) => {
+      btn.onclick = () => {
+        const chosen = list[Number(btn.dataset.wizardApply)];
+        if (chosen) applyWizardBuild(chosen, activeType?.label || wizardActiveTab);
+      };
+    });
+  }
+  function defaultWizardTabForWeapon(w) {
+    const role = analyzeWeaponAttack(w, state.attackId)?.roleKey;
+    return role === 'crit'
+      ? 'crit-damage'
+      : role === 'status-damage'
+        ? 'status-damage'
+        : role === 'status-primer'
+          ? 'status-primer'
+          : 'raw-damage';
+  }
+  function openBuildWizardDialog(tabId) {
+    const analysis = getSavedWizardAnalysis(state);
+    if (!analysis) {
+      runBuildWizardAnalysis();
+      return;
+    }
+    const w = chosenWeapon();
+    if (analysis.options) syncWizardOptionInputs(analysis.options);
+    renderBuildWizardDialog(analysis, tabId || defaultWizardTabForWeapon(w));
+    const dialog = $('build-wizard-dialog');
+    if (dialog && !dialog.open) dialog.showModal();
+  }
+  function wizardOptionsFromUI() {
+    const opts = {
+      includeFactionBanes: false,
+      includeInvisible: false,
+      includeAiming: false,
+      includeMobility: false,
+      includeWeakpoint: false,
+      includeArchonShards: false,
+    };
+    for (const key of Object.keys(opts)) {
+      const el = document.querySelector('[data-wizard-opt="' + key + '"]');
+      if (el) opts[key] = !!el.checked;
+    }
+    return opts;
+  }
+  function syncWizardOptionInputs(opts) {
+    if (!opts) return;
+    for (const [key, val] of Object.entries(opts)) {
+      document.querySelectorAll('[data-wizard-opt="' + key + '"]').forEach((el) => {
+        el.checked = !!val;
+      });
+    }
+  }
+  function runBuildWizardAnalysis() {
+    const btn = $('wizard-analyse-btn'),
+      reBtn = $('wizard-reanalyse-btn'),
+      dlgReBtn = $('wizard-dialog-reanalyse');
+    const opts = wizardOptionsFromUI();
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = 'Analysing…';
+    }
+    if (reBtn) reBtn.disabled = true;
+    if (dlgReBtn) dlgReBtn.disabled = true;
+    setTimeout(() => {
+      try {
+        const analysis = analyzeWeaponBuilds(db, state, opts);
+        saveWizardAnalysis(analysis, state);
+        renderWizardControls();
+        openBuildWizardDialog(defaultWizardTabForWeapon(chosenWeapon()));
+      } catch (error) {
+        notify('Build analysis failed: ' + error.message, true);
+      } finally {
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = 'Analyse';
+        }
+        if (reBtn) reBtn.disabled = false;
+        if (dlgReBtn) dlgReBtn.disabled = false;
+      }
+    }, 20);
+  }
   function saveArsenalBuild(asNew = false) {
     if (!draftOpen) return;
     try {
+      if (!asNew && wizardPreview && wizardPreview.weaponId === state.weaponId) {
+        const existingName = get(db, 'arsenal', activeBuildId)?.name || 'your custom build';
+        if (
+          !confirm(
+            'You are currently previewing a suggested build (' +
+              wizardPreview.label +
+              '). Saving will permanently overwrite ' +
+              existingName +
+              '. Continue? (Use "Save as new" to keep both.)',
+          )
+        )
+          return;
+      }
       const candidate = normalizeBuild(db, state),
         existing = asNew ? null : get(db, 'arsenal', activeBuildId),
         name = existing?.name || prompt('Name this arsenal build:', chosenWeapon().name + ' build');
@@ -9999,8 +10995,10 @@ return module.exports;})();
       state = candidate;
       activeBuildId = build.id;
       savedFingerprint = JSON.stringify(state);
+      wizardPreview = null;
       indexData();
       renderArsenalUI();
+      renderWizardControls();
       persist();
       notify('Saved ' + build.name + '. Use Backup Everything for a portable backup.');
     } catch (e) {
@@ -10556,6 +11554,7 @@ return module.exports;})();
       .map((t) => '<span class="badge">' + escape(t) + '</span>')
       .join('');
     renderWeaponSuggestedUse(w);
+    renderWizardControls();
     $('weapon-source').innerHTML =
       '<a href="' +
       escape(safeURL(w.wiki)) +
@@ -18352,10 +19351,27 @@ return module.exports;})();
     $('attack-select').onchange = () => {
       state.attackId = $('attack-select').value;
       renderWeaponSuggestedUse(chosenWeapon());
+      renderWizardControls();
       renderEvolutionControls();
       renderMods();
       schedule();
     };
+    if ($('wizard-analyse-btn')) $('wizard-analyse-btn').onclick = () => runBuildWizardAnalysis();
+    if ($('wizard-suggested-btn')) $('wizard-suggested-btn').onclick = () => openBuildWizardDialog();
+    if ($('wizard-reanalyse-btn')) $('wizard-reanalyse-btn').onclick = () => runBuildWizardAnalysis();
+    if ($('wizard-dialog-reanalyse'))
+      $('wizard-dialog-reanalyse').onclick = () => runBuildWizardAnalysis();
+    if ($('wizard-revert-btn')) $('wizard-revert-btn').onclick = () => revertWizardPreview();
+    if ($('close-build-wizard'))
+      $('close-build-wizard').onclick = () => $('build-wizard-dialog')?.close();
+    document.querySelectorAll('[data-wizard-opt]').forEach((el) => {
+      el.onchange = () => {
+        const key = el.dataset.wizardOpt;
+        document.querySelectorAll('[data-wizard-opt="' + key + '"]').forEach((other) => {
+          other.checked = el.checked;
+        });
+      };
+    });
     $('mod-picker-search').oninput = renderModPicker;
     $('mod-picker-list').onscroll = hideModPickerPreview;
     $('close-mod-picker').onclick = () => $('mod-picker').close();

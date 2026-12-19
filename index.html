@@ -161,6 +161,26 @@
                   <span class="badge">Riven 1.25×</span>
                 </div>
                 <div id="weapon-suggested-use" class="weapon-suggested-use spacer"></div>
+                <details id="wizard-options-panel" class="wizard-options spacer">
+                  <summary>Analysis options (conditionals &amp; faction mods)</summary>
+                  <div class="wizard-options-grid">
+                    <label class="check"><input type="checkbox" data-wizard-opt="includeFactionBanes" /> Faction Bane mods</label>
+                    <label class="check"><input type="checkbox" data-wizard-opt="includeInvisible" /> While Invisible (e.g. Spectral Serration)</label>
+                    <label class="check"><input type="checkbox" data-wizard-opt="includeAiming" /> While Aiming (e.g. Bladed Rounds, Argon Scope)</label>
+                    <label class="check"><input type="checkbox" data-wizard-opt="includeMobility" /> Airborne / Sliding / Wall Latch</label>
+                    <label class="check"><input type="checkbox" data-wizard-opt="includeWeakpoint" /> Weak Point / Headshot triggers (e.g. Acuity)</label>
+                    <label class="check"><input type="checkbox" data-wizard-opt="includeArchonShards" /> Include Archon Shards suggestion</label>
+                  </div>
+                </details>
+                <div id="wizard-actions" class="wizard-actions spacer">
+                  <button id="wizard-analyse-btn" type="button" class="primary">Analyse</button>
+                  <button id="wizard-suggested-btn" type="button" class="primary" hidden>Suggested Builds</button>
+                  <button id="wizard-reanalyse-btn" type="button" hidden>Re-analyse</button>
+                </div>
+                <div id="wizard-preview-banner" class="warning wizard-preview-banner spacer" hidden>
+                  <span id="wizard-preview-text"></span>
+                  <button id="wizard-revert-btn" type="button">Revert to custom build</button>
+                </div>
                 <section id="progenitor-controls" class="panel spacer" hidden>
                   <h3>Progenitor bonus · temporary test override</h3>
                   <div class="fieldgrid">
@@ -7280,6 +7300,27 @@ python scripts/download_images.py</code></pre>
         <button id="close-ttk-graph-dialog" type="button">Close</button>
       </div>
       <div id="ttk-graph-dialog-content"></div>
+    </dialog>
+    <dialog id="build-wizard-dialog" class="dialog build-wizard-dialog">
+      <div class="panelhead">
+        <h2 id="build-wizard-title">Suggested Builds</h2>
+        <button id="close-build-wizard" type="button">Close</button>
+      </div>
+      <div class="wizard-dialog-bar">
+        <p id="build-wizard-meta" class="hint"></p>
+        <div class="toolbar">
+          <label class="check"><input type="checkbox" data-wizard-opt="includeFactionBanes" /> Faction Banes</label>
+          <label class="check"><input type="checkbox" data-wizard-opt="includeInvisible" /> Invisible</label>
+          <label class="check"><input type="checkbox" data-wizard-opt="includeAiming" /> Aiming</label>
+          <label class="check"><input type="checkbox" data-wizard-opt="includeMobility" /> Airborne/Slide</label>
+          <label class="check"><input type="checkbox" data-wizard-opt="includeWeakpoint" /> Weak Point</label>
+          <label class="check"><input type="checkbox" data-wizard-opt="includeArchonShards" /> Archon Shards</label>
+          <button id="wizard-dialog-reanalyse" type="button">Re-analyse</button>
+        </div>
+      </div>
+      <div id="build-wizard-tabs" class="wizard-tabs" role="tablist"></div>
+      <p id="build-wizard-type-desc" class="hint spacer"></p>
+      <div id="build-wizard-content" class="wizard-build-grid spacer"></div>
     </dialog>
     <dialog id="guide" class="dialog">
       <div class="panelhead">
